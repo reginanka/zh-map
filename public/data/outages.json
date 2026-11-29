@@ -1,25 +1,14 @@
 {
-  "updated_at": "2026-11-29T11:05:34.560604+00:00",
-  "data": {
-    "зеремля": 10.0
-  },
+  "updated_at": "2026-11-29T11:23:31.823286+00:00",
+  "data": {},
   "summary": {
     "off_percent": 0.0,
-    "off_streets": 2,
+    "off_streets": 0,
     "total_streets": 20239,
-    "off_settlements": 1
+    "off_settlements": 0
   },
-  "raions": [
-    {
-      "name": "Баранівський",
-      "off_percent": 0.2,
-      "off_streets": 2,
-      "off_settlements": 1,
-      "off_settlements_percent": 1.6
-    }
-  ],
   "repairs": {
-    "updated_at": "2026-11-29T11:05:34.560589+00:00",
+    "updated_at": "2026-11-29T11:23:31.823266+00:00",
     "summary": {
       "off_percent": 0.7,
       "off_streets": 137,
