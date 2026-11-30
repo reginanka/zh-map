@@ -1,13 +1,14 @@
 {
-  "updated_at": "2026-11-30T08:23:37.077215+00:00",
+  "updated_at": "2026-11-30T08:41:40.844208+00:00",
   "data": {
-    "волиця": 12.5
+    "волиця": 12.5,
+    "житомир": 0.1
   },
   "summary": {
     "off_percent": 0.0,
-    "off_streets": 1,
+    "off_streets": 2,
     "total_streets": 20239,
-    "off_settlements": 1
+    "off_settlements": 2
   },
   "raions": [
     {
@@ -16,10 +17,17 @@
       "off_streets": 1,
       "off_settlements": 1,
       "off_settlements_percent": 2.8
+    },
+    {
+      "name": "Житомирський",
+      "off_percent": 0.0,
+      "off_streets": 1,
+      "off_settlements": 1,
+      "off_settlements_percent": 1.2
     }
   ],
   "repairs": {
-    "updated_at": "2026-11-30T08:23:37.077192+00:00",
+    "updated_at": "2026-11-30T08:41:40.844181+00:00",
     "summary": {
       "off_percent": 7.0,
       "off_streets": 1419,
@@ -77,18 +85,18 @@
         "off_settlements_percent": 16.5
       },
       {
-        "name": "Коростишівський",
-        "off_percent": 2.1,
-        "off_streets": 12,
-        "off_settlements": 3,
-        "off_settlements_percent": 5.2
-      },
-      {
         "name": "Романівський",
         "off_percent": 2.1,
         "off_streets": 12,
         "off_settlements": 3,
         "off_settlements_percent": 5.0
+      },
+      {
+        "name": "Коростишівський",
+        "off_percent": 2.1,
+        "off_streets": 12,
+        "off_settlements": 3,
+        "off_settlements_percent": 5.2
       },
       {
         "name": "Попільнянський",
@@ -182,6 +190,8 @@
       "сингаї": 68.2,
       "нивки": 100.0,
       "субине": 100.0,
+      "биківка": 25.0,
+      "врублівка": 21.1,
       "вільнянка": 20.0,
       "віленька": 100.0,
       "онишпіль": 100.0,
@@ -246,8 +256,6 @@
       "вільшка": 100.0,
       "соловіївка": 11.1,
       "хочине": 30.8,
-      "врублівка": 21.1,
-      "биківка": 25.0,
       "барвінки": 10.0,
       "дриглів": 30.0
     }
