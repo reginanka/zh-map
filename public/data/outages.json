@@ -1,38 +1,33 @@
 {
-  "updated_at": "2026-11-30T06:53:38.675545+00:00",
-  "data": {
-    "хорошів": 6.3,
-    "солодирі": 100.0,
-    "дворище": 100.0,
-    "зубринка": 8.3,
-    "давидівка": 93.3,
-    "заздрівка": 100.0,
-    "сколобів": 100.0
-  },
+  "updated_at": "2026-11-30T07:11:37.426212+00:00",
+  "data": {},
   "summary": {
-    "off_percent": 0.3,
-    "off_streets": 55,
+    "off_percent": 0.0,
+    "off_streets": 0,
     "total_streets": 20239,
-    "off_settlements": 7
+    "off_settlements": 0
   },
-  "raions": [
-    {
-      "name": "Хорошівський",
-      "off_percent": 8.7,
-      "off_streets": 55,
-      "off_settlements": 7,
-      "off_settlements_percent": 10.0
-    }
-  ],
   "repairs": {
-    "updated_at": "2026-11-30T06:53:38.675524+00:00",
+    "updated_at": "2026-11-30T07:11:37.426195+00:00",
     "summary": {
-      "off_percent": 0.0,
-      "off_streets": 0,
+      "off_percent": 0.1,
+      "off_streets": 12,
       "total_streets": 20239,
-      "off_settlements": 0
+      "off_settlements": 3
     },
-    "raions": [],
-    "data": {}
+    "raions": [
+      {
+        "name": "Коростишівський",
+        "off_percent": 2.1,
+        "off_streets": 12,
+        "off_settlements": 3,
+        "off_settlements_percent": 5.2
+      }
+    ],
+    "data": {
+      "вільнянка": 20.0,
+      "віленька": 100.0,
+      "онишпіль": 100.0
+    }
   }
 }
