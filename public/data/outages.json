@@ -1,8 +1,7 @@
 {
-  "updated_at": "2026-11-30T14:05:40.589092+00:00",
+  "updated_at": "2026-11-30T14:23:41.489648+00:00",
   "data": {
     "житомир": 0.1,
-    "кочерів": 28.6,
     "кожухівка": 100.0,
     "коростень": 5.2,
     "купище": 11.1,
@@ -10,9 +9,9 @@
   },
   "summary": {
     "off_percent": 0.2,
-    "off_streets": 41,
+    "off_streets": 37,
     "total_streets": 20239,
-    "off_settlements": 7
+    "off_settlements": 6
   },
   "raions": [
     {
@@ -30,13 +29,6 @@
       "off_settlements_percent": 3.3
     },
     {
-      "name": "Радомишльський",
-      "off_percent": 0.6,
-      "off_streets": 4,
-      "off_settlements": 1,
-      "off_settlements_percent": 1.3
-    },
-    {
       "name": "Житомирський",
       "off_percent": 0.0,
       "off_streets": 1,
@@ -45,12 +37,12 @@
     }
   ],
   "repairs": {
-    "updated_at": "2026-11-30T14:05:40.589067+00:00",
+    "updated_at": "2026-11-30T14:23:41.489623+00:00",
     "summary": {
       "off_percent": 6.0,
-      "off_streets": 1224,
+      "off_streets": 1207,
       "total_streets": 20239,
-      "off_settlements": 107
+      "off_settlements": 104
     },
     "raions": [
       {
@@ -87,13 +79,6 @@
         "off_streets": 66,
         "off_settlements": 2,
         "off_settlements_percent": 2.4
-      },
-      {
-        "name": "Радомишльський",
-        "off_percent": 2.3,
-        "off_streets": 17,
-        "off_settlements": 3,
-        "off_settlements_percent": 3.8
       },
       {
         "name": "Попільнянський",
@@ -206,9 +191,6 @@
       "почуйки": 25.0,
       "романівка": 13.3,
       "врублівка": 10.5,
-      "став-слобода": 100.0,
-      "кочерів": 71.4,
-      "поташня": 100.0,
       "звягель": 1.5,
       "гута-ксаверівська": 100.0,
       "рудня-кам'янка": 100.0,
