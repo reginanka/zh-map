@@ -1,34 +1,14 @@
 {
-  "updated_at": "2026-11-30T00:17:30.203067+00:00",
-  "data": {
-    "носівки": 36.4,
-    "жеребки": 46.2,
-    "радісне": 100.0,
-    "лихосілка": 100.0,
-    "стетківці": 10.0,
-    "мотрунки": 100.0,
-    "краснопіль": 35.0,
-    "безпечна": 100.0,
-    "певна": 100.0,
-    "поштове": 100.0
-  },
+  "updated_at": "2026-11-30T00:35:31.739533+00:00",
+  "data": {},
   "summary": {
-    "off_percent": 0.2,
-    "off_streets": 50,
+    "off_percent": 0.0,
+    "off_streets": 0,
     "total_streets": 20239,
-    "off_settlements": 10
+    "off_settlements": 0
   },
-  "raions": [
-    {
-      "name": "Чуднівський",
-      "off_percent": 7.1,
-      "off_streets": 50,
-      "off_settlements": 10,
-      "off_settlements_percent": 16.7
-    }
-  ],
   "repairs": {
-    "updated_at": "2026-11-30T00:17:30.203049+00:00",
+    "updated_at": "2026-11-30T00:35:31.739514+00:00",
     "summary": {
       "off_percent": 0.0,
       "off_streets": 0,
