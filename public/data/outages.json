@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-11-30T12:17:37.696996+00:00",
+  "updated_at": "2026-11-30T12:35:41.006763+00:00",
   "data": {
-    "житомир": 1.5,
+    "житомир": 0.1,
     "кочерів": 28.6,
     "звягель": 1.3
   },
   "summary": {
     "off_percent": 0.1,
-    "off_streets": 25,
+    "off_streets": 11,
     "total_streets": 20239,
     "off_settlements": 3
   },
@@ -20,22 +20,22 @@
       "off_settlements_percent": 1.3
     },
     {
-      "name": "Житомирський",
-      "off_percent": 0.5,
-      "off_streets": 15,
-      "off_settlements": 1,
-      "off_settlements_percent": 1.2
-    },
-    {
       "name": "Звягельський",
       "off_percent": 0.2,
       "off_streets": 6,
       "off_settlements": 1,
       "off_settlements_percent": 0.5
+    },
+    {
+      "name": "Житомирський",
+      "off_percent": 0.0,
+      "off_streets": 1,
+      "off_settlements": 1,
+      "off_settlements_percent": 1.2
     }
   ],
   "repairs": {
-    "updated_at": "2026-11-30T12:17:37.696967+00:00",
+    "updated_at": "2026-11-30T12:35:41.006738+00:00",
     "summary": {
       "off_percent": 6.5,
       "off_streets": 1321,
