@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T21:17:37.268197+00:00",
+  "updated_at": "2026-12-01T21:35:44.190380+00:00",
   "data": {
     "березівка": 17.5,
     "михайлівка": 100.0,
@@ -36,6 +36,7 @@
     "борушківці": 80.0,
     "озерне": 100.0,
     "семенівка": 81.2,
+    "житомир": 0.4,
     "кожухівка": 100.0,
     "коростень": 5.2,
     "купище": 11.1,
@@ -43,9 +44,9 @@
   },
   "summary": {
     "off_percent": 1.8,
-    "off_streets": 358,
+    "off_streets": 362,
     "total_streets": 20239,
-    "off_settlements": 43
+    "off_settlements": 44
   },
   "raions": [
     {
@@ -61,10 +62,17 @@
       "off_streets": 32,
       "off_settlements": 4,
       "off_settlements_percent": 2.8
+    },
+    {
+      "name": "Житомирський",
+      "off_percent": 0.1,
+      "off_streets": 4,
+      "off_settlements": 1,
+      "off_settlements_percent": 1.2
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-01T21:17:37.268179+00:00",
+    "updated_at": "2026-12-01T21:35:44.190363+00:00",
     "summary": {
       "off_percent": 0.0,
       "off_streets": 0,
