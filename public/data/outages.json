@@ -1,46 +1,25 @@
 {
-  "updated_at": "2026-12-01T14:59:38.404872+00:00",
+  "updated_at": "2026-12-01T15:17:44.689072+00:00",
   "data": {
-    "житомир": 0.3,
     "зеремля": 10.0,
     "кожухівка": 100.0,
     "коростень": 5.2,
     "купище": 11.1,
-    "клочеве": 20.0,
-    "великий дивлин": 93.8,
-    "малий дивлин": 100.0,
-    "вербівка": 87.5,
-    "замисловичі": 100.0,
-    "озеряни": 100.0,
-    "рудня-озерянська": 100.0,
-    "шебедиха": 100.0,
-    "білокоровичі": 100.0,
-    "рудня-замисловицька": 100.0,
-    "дружба": 100.0,
-    "нові білокоровичі": 100.0,
-    "бучмани": 100.0,
-    "новоозерянка": 100.0
+    "клочеве": 20.0
   },
   "summary": {
-    "off_percent": 1.0,
-    "off_streets": 204,
+    "off_percent": 0.2,
+    "off_streets": 34,
     "total_streets": 20239,
-    "off_settlements": 19
+    "off_settlements": 5
   },
   "raions": [
     {
-      "name": "Олевський",
-      "off_percent": 15.4,
-      "off_streets": 137,
-      "off_settlements": 11,
-      "off_settlements_percent": 18.0
-    },
-    {
       "name": "Коростенський",
-      "off_percent": 3.7,
-      "off_streets": 62,
-      "off_settlements": 7,
-      "off_settlements_percent": 4.9
+      "off_percent": 1.9,
+      "off_streets": 32,
+      "off_settlements": 4,
+      "off_settlements_percent": 2.8
     },
     {
       "name": "Баранівський",
@@ -48,75 +27,17 @@
       "off_streets": 2,
       "off_settlements": 1,
       "off_settlements_percent": 1.6
-    },
-    {
-      "name": "Житомирський",
-      "off_percent": 0.1,
-      "off_streets": 3,
-      "off_settlements": 1,
-      "off_settlements_percent": 1.2
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-01T14:59:38.404853+00:00",
+    "updated_at": "2026-12-01T15:17:44.689052+00:00",
     "summary": {
-      "off_percent": 1.0,
-      "off_streets": 194,
+      "off_percent": 0.0,
+      "off_streets": 0,
       "total_streets": 20239,
-      "off_settlements": 15
+      "off_settlements": 0
     },
-    "raions": [
-      {
-        "name": "Попільнянський",
-        "off_percent": 4.4,
-        "off_streets": 63,
-        "off_settlements": 6,
-        "off_settlements_percent": 6.5
-      },
-      {
-        "name": "Олевський",
-        "off_percent": 2.7,
-        "off_streets": 24,
-        "off_settlements": 2,
-        "off_settlements_percent": 3.3
-      },
-      {
-        "name": "Звягельський",
-        "off_percent": 2.1,
-        "off_streets": 52,
-        "off_settlements": 4,
-        "off_settlements_percent": 1.8
-      },
-      {
-        "name": "Житомирський",
-        "off_percent": 1.6,
-        "off_streets": 44,
-        "off_settlements": 1,
-        "off_settlements_percent": 1.2
-      },
-      {
-        "name": "Чуднівський",
-        "off_percent": 1.6,
-        "off_streets": 11,
-        "off_settlements": 2,
-        "off_settlements_percent": 3.3
-      }
-    ],
-    "data": {
-      "бистрик": 30.8,
-      "малі низгірці": 100.0,
-      "мала чернявка": 80.0,
-      "роставиця": 100.0,
-      "вільнопілля": 100.0,
-      "житомир": 4.4,
-      "звягель": 6.6,
-      "броницька гута": 83.3,
-      "перелісянка": 100.0,
-      "городниця": 6.7,
-      "жеребки": 61.5,
-      "дриглів": 30.0,
-      "олевськ": 11.5,
-      "соснівка": 20.0
-    }
+    "raions": [],
+    "data": {}
   }
 }
