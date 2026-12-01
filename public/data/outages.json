@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T14:23:39.494195+00:00",
+  "updated_at": "2026-12-01T14:41:43.032823+00:00",
   "data": {
     "мар'янівка": 66.7,
     "забілоччя": 50.0,
@@ -110,12 +110,12 @@
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-01T14:23:39.494176+00:00",
+    "updated_at": "2026-12-01T14:41:43.032804+00:00",
     "summary": {
       "off_percent": 1.4,
-      "off_streets": 286,
+      "off_streets": 282,
       "total_streets": 20239,
-      "off_settlements": 23
+      "off_settlements": 22
     },
     "raions": [
       {
@@ -159,13 +159,6 @@
         "off_streets": 11,
         "off_settlements": 2,
         "off_settlements_percent": 3.3
-      },
-      {
-        "name": "Романівський",
-        "off_percent": 0.7,
-        "off_streets": 4,
-        "off_settlements": 1,
-        "off_settlements_percent": 1.7
       }
     ],
     "data": {
@@ -181,7 +174,6 @@
       "бежів": 41.7,
       "зарічани": 30.1,
       "житомир": 4.5,
-      "разіне": 57.1,
       "звягель": 6.6,
       "броницька гута": 83.3,
       "перелісянка": 100.0,
