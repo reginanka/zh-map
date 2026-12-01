@@ -1,6 +1,7 @@
 {
-  "updated_at": "2026-12-01T16:11:43.948622+00:00",
+  "updated_at": "2026-12-01T16:29:41.414145+00:00",
   "data": {
+    "житомир": 0.5,
     "кожухівка": 100.0,
     "коростень": 5.2,
     "купище": 11.1,
@@ -8,9 +9,9 @@
   },
   "summary": {
     "off_percent": 0.2,
-    "off_streets": 32,
+    "off_streets": 37,
     "total_streets": 20239,
-    "off_settlements": 4
+    "off_settlements": 5
   },
   "raions": [
     {
@@ -19,10 +20,17 @@
       "off_streets": 32,
       "off_settlements": 4,
       "off_settlements_percent": 2.8
+    },
+    {
+      "name": "Житомирський",
+      "off_percent": 0.2,
+      "off_streets": 5,
+      "off_settlements": 1,
+      "off_settlements_percent": 1.2
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-01T16:11:43.948605+00:00",
+    "updated_at": "2026-12-01T16:29:41.414129+00:00",
     "summary": {
       "off_percent": 0.0,
       "off_streets": 0,
