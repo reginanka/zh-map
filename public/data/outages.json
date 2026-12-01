@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T20:59:42.921784+00:00",
+  "updated_at": "2026-12-01T21:17:37.268197+00:00",
   "data": {
     "березівка": 17.5,
     "михайлівка": 100.0,
@@ -64,27 +64,14 @@
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-01T20:59:42.921766+00:00",
+    "updated_at": "2026-12-01T21:17:37.268179+00:00",
     "summary": {
-      "off_percent": 0.5,
-      "off_streets": 101,
+      "off_percent": 0.0,
+      "off_streets": 0,
       "total_streets": 20239,
-      "off_settlements": 6
+      "off_settlements": 0
     },
-    "raions": [
-      {
-        "name": "Житомирський",
-        "off_percent": 3.6,
-        "off_streets": 101,
-        "off_settlements": 6,
-        "off_settlements_percent": 7.1
-      }
-    ],
-    "data": {
-      "житомир": 6.8,
-      "кам'янка": 24.4,
-      "оліївка": 11.6,
-      "довжик": 16.3
-    }
+    "raions": [],
+    "data": {}
   }
 }
