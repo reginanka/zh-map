@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T13:11:46.102286+00:00",
+  "updated_at": "2026-12-01T13:29:42.592601+00:00",
   "data": {
     "мар'янівка": 66.7,
     "забілоччя": 50.0,
@@ -80,7 +80,7 @@
     "ісаківка": 100.0,
     "копелянка": 100.0,
     "краснорічка": 100.0,
-    "житомир": 0.5,
+    "житомир": 0.3,
     "зеремля": 10.0,
     "кожухівка": 100.0,
     "коростень": 5.2,
@@ -102,7 +102,7 @@
   },
   "summary": {
     "off_percent": 4.5,
-    "off_streets": 910,
+    "off_streets": 908,
     "total_streets": 20239,
     "off_settlements": 101
   },
@@ -136,25 +136,25 @@
       "off_settlements_percent": 4.9
     },
     {
-      "name": "Житомирський",
-      "off_percent": 0.2,
-      "off_streets": 5,
-      "off_settlements": 1,
-      "off_settlements_percent": 1.2
-    },
-    {
       "name": "Баранівський",
       "off_percent": 0.2,
       "off_streets": 2,
       "off_settlements": 1,
       "off_settlements_percent": 1.6
+    },
+    {
+      "name": "Житомирський",
+      "off_percent": 0.1,
+      "off_streets": 3,
+      "off_settlements": 1,
+      "off_settlements_percent": 1.2
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-01T13:11:46.102260+00:00",
+    "updated_at": "2026-12-01T13:29:42.592573+00:00",
     "summary": {
       "off_percent": 3.5,
-      "off_streets": 702,
+      "off_streets": 699,
       "total_streets": 20239,
       "off_settlements": 59
     },
@@ -182,8 +182,8 @@
       },
       {
         "name": "Попільнянський",
-        "off_percent": 6.2,
-        "off_streets": 88,
+        "off_percent": 6.0,
+        "off_streets": 85,
         "off_settlements": 10,
         "off_settlements_percent": 10.9
       },
@@ -243,7 +243,7 @@
       "мала чернявка": 80.0,
       "роставиця": 100.0,
       "вільнопілля": 100.0,
-      "попільня": 19.2,
+      "попільня": 16.3,
       "королівка": 50.0,
       "високе": 5.9,
       "корчівка": 36.4,
