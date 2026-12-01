@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T06:17:44.489456+00:00",
+  "updated_at": "2026-12-01T06:35:50.866837+00:00",
   "data": {
     "житомир": 0.1,
     "великий дивлин": 93.8,
@@ -46,12 +46,12 @@
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-01T06:17:44.489427+00:00",
+    "updated_at": "2026-12-01T06:35:50.866810+00:00",
     "summary": {
-      "off_percent": 6.1,
-      "off_streets": 1241,
+      "off_percent": 6.4,
+      "off_streets": 1302,
       "total_streets": 20239,
-      "off_settlements": 107
+      "off_settlements": 113
     },
     "raions": [
       {
@@ -76,6 +76,13 @@
         "off_settlements_percent": 18.8
       },
       {
+        "name": "Попільнянський",
+        "off_percent": 6.1,
+        "off_streets": 86,
+        "off_settlements": 10,
+        "off_settlements_percent": 10.9
+      },
+      {
         "name": "Звягельський",
         "off_percent": 6.0,
         "off_streets": 150,
@@ -88,13 +95,6 @@
         "off_streets": 12,
         "off_settlements": 3,
         "off_settlements_percent": 5.2
-      },
-      {
-        "name": "Попільнянський",
-        "off_percent": 1.8,
-        "off_streets": 25,
-        "off_settlements": 4,
-        "off_settlements_percent": 4.3
       },
       {
         "name": "Романівський",
@@ -228,6 +228,11 @@
       "єлизаветпіль": 100.0,
       "королівка": 50.0,
       "попільня": 19.2,
+      "роставиця": 92.3,
+      "вільнопілля": 100.0,
+      "мала чернявка": 80.0,
+      "малі низгірці": 92.3,
+      "бистрик": 30.8,
       "віленька": 100.0,
       "онишпіль": 100.0,
       "вільнянка": 20.0,
