@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T11:23:50.793229+00:00",
+  "updated_at": "2026-12-01T11:41:41.439215+00:00",
   "data": {
     "мар'янівка": 66.7,
     "забілоччя": 50.0,
@@ -192,12 +192,12 @@
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-01T11:23:50.793202+00:00",
+    "updated_at": "2026-12-01T11:41:41.439189+00:00",
     "summary": {
       "off_percent": 7.7,
-      "off_streets": 1563,
+      "off_streets": 1561,
       "total_streets": 20239,
-      "off_settlements": 122
+      "off_settlements": 121
     },
     "raions": [
       {
@@ -238,9 +238,9 @@
       {
         "name": "Звягельський",
         "off_percent": 5.1,
-        "off_streets": 128,
-        "off_settlements": 11,
-        "off_settlements_percent": 5.0
+        "off_streets": 126,
+        "off_settlements": 10,
+        "off_settlements_percent": 4.5
       },
       {
         "name": "Олевський",
@@ -359,7 +359,6 @@
       "субине": 100.0,
       "разіне": 57.1,
       "звягель": 10.3,
-      "теснівка": 40.0,
       "майстрів": 20.0,
       "наталівка": 93.3,
       "олександрівка": 100.0,
