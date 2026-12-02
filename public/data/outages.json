@@ -1,12 +1,6 @@
 {
-  "updated_at": "2026-12-02T17:58:47.492397+00:00",
+  "updated_at": "2026-12-02T18:16:40.455059+00:00",
   "data": {
-    "андрушівка": 70.2,
-    "антопіль": 28.6,
-    "лебединці": 5.3,
-    "нехворощ": 29.4,
-    "гальчин": 68.4,
-    "стара котельня": 6.5,
     "городниця": 100.0,
     "курчиця": 92.3,
     "чижівка": 15.8,
@@ -39,19 +33,12 @@
     "сівки": 100.0
   },
   "summary": {
-    "off_percent": 1.7,
-    "off_streets": 334,
+    "off_percent": 1.1,
+    "off_streets": 231,
     "total_streets": 20239,
-    "off_settlements": 37
+    "off_settlements": 31
   },
   "raions": [
-    {
-      "name": "Андрушівський",
-      "off_percent": 23.8,
-      "off_streets": 103,
-      "off_settlements": 6,
-      "off_settlements_percent": 16.7
-    },
     {
       "name": "Звягельський",
       "off_percent": 9.3,
@@ -61,24 +48,14 @@
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-02T17:58:47.492383+00:00",
+    "updated_at": "2026-12-02T18:16:40.455046+00:00",
     "summary": {
       "off_percent": 0.0,
-      "off_streets": 3,
+      "off_streets": 0,
       "total_streets": 20239,
-      "off_settlements": 1
+      "off_settlements": 0
     },
-    "raions": [
-      {
-        "name": "Звягельський",
-        "off_percent": 0.1,
-        "off_streets": 3,
-        "off_settlements": 1,
-        "off_settlements_percent": 0.5
-      }
-    ],
-    "data": {
-      "сергіївка": 33.3
-    }
+    "raions": [],
+    "data": {}
   }
 }
