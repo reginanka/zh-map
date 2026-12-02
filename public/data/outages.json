@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T09:18:20.820510+00:00",
+  "updated_at": "2026-12-02T09:35:48.616991+00:00",
   "data": {
     "андрушівка": 6.1,
     "волосів": 100.0,
@@ -10,7 +10,6 @@
     "старосілля": 100.0,
     "степок": 6.2,
     "борок": 100.0,
-    "житомир": 0.8,
     "болярка": 20.0,
     "лісівщина": 100.0,
     "холосне": 36.4,
@@ -72,9 +71,9 @@
   },
   "summary": {
     "off_percent": 4.1,
-    "off_streets": 831,
+    "off_streets": 823,
     "total_streets": 20239,
-    "off_settlements": 71
+    "off_settlements": 70
   },
   "raions": [
     {
@@ -113,13 +112,6 @@
       "off_settlements_percent": 3.3
     },
     {
-      "name": "Житомирський",
-      "off_percent": 0.3,
-      "off_streets": 8,
-      "off_settlements": 1,
-      "off_settlements_percent": 1.2
-    },
-    {
       "name": "Овруцький",
       "off_percent": 0.2,
       "off_streets": 4,
@@ -128,7 +120,7 @@
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-02T09:18:20.820477+00:00",
+    "updated_at": "2026-12-02T09:35:48.616971+00:00",
     "summary": {
       "off_percent": 6.1,
       "off_streets": 1235,
