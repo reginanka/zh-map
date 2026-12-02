@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T06:18:51.749945+00:00",
+  "updated_at": "2026-12-02T06:39:31.735943+00:00",
   "data": {
     "поромівка": 5.9,
     "топорище": 100.0,
@@ -53,12 +53,12 @@
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-02T06:18:51.749917+00:00",
+    "updated_at": "2026-12-02T06:39:31.735915+00:00",
     "summary": {
-      "off_percent": 5.9,
-      "off_streets": 1190,
+      "off_percent": 6.2,
+      "off_streets": 1253,
       "total_streets": 20239,
-      "off_settlements": 122
+      "off_settlements": 128
     },
     "raions": [
       {
@@ -74,6 +74,13 @@
         "off_streets": 116,
         "off_settlements": 14,
         "off_settlements_percent": 24.6
+      },
+      {
+        "name": "Попільнянський",
+        "off_percent": 5.0,
+        "off_streets": 71,
+        "off_settlements": 7,
+        "off_settlements_percent": 7.6
       },
       {
         "name": "Звягельський",
@@ -130,13 +137,6 @@
         "off_streets": 12,
         "off_settlements": 3,
         "off_settlements_percent": 4.8
-      },
-      {
-        "name": "Попільнянський",
-        "off_percent": 0.6,
-        "off_streets": 8,
-        "off_settlements": 1,
-        "off_settlements_percent": 1.1
       },
       {
         "name": "Овруцький",
@@ -261,6 +261,11 @@
       "слободище": 55.6,
       "бердичів": 1.2,
       "корнин": 11.6,
+      "роставиця": 100.0,
+      "вільнопілля": 100.0,
+      "малі низгірці": 100.0,
+      "мала чернявка": 80.0,
+      "бистрик": 30.8,
       "гута-ксаверівська": 100.0,
       "рудня-кам'янка": 100.0,
       "кам'янка": 11.1
