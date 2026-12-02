@@ -1,19 +1,18 @@
 {
-  "updated_at": "2026-12-02T16:10:40.386388+00:00",
+  "updated_at": "2026-12-02T16:29:21.616305+00:00",
   "data": {
     "андрушівка": 70.2,
     "антопіль": 28.6,
     "лебединці": 5.3,
     "нехворощ": 29.4,
     "гальчин": 68.4,
-    "стара котельня": 6.5,
-    "коростень": 1.4
+    "стара котельня": 6.5
   },
   "summary": {
     "off_percent": 0.5,
-    "off_streets": 108,
+    "off_streets": 103,
     "total_streets": 20239,
-    "off_settlements": 7
+    "off_settlements": 6
   },
   "raions": [
     {
@@ -22,17 +21,10 @@
       "off_streets": 103,
       "off_settlements": 6,
       "off_settlements_percent": 16.7
-    },
-    {
-      "name": "Коростенський",
-      "off_percent": 0.3,
-      "off_streets": 5,
-      "off_settlements": 1,
-      "off_settlements_percent": 0.7
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-02T16:10:40.386369+00:00",
+    "updated_at": "2026-12-02T16:29:21.616283+00:00",
     "summary": {
       "off_percent": 1.2,
       "off_streets": 234,
