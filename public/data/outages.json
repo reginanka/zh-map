@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T10:11:44.351714+00:00",
+  "updated_at": "2026-12-02T10:29:39.157322+00:00",
   "data": {
     "болярка": 20.0,
     "лісівщина": 100.0,
@@ -47,8 +47,6 @@
     "великий ліс": 83.3,
     "сингаї": 68.2,
     "субине": 100.0,
-    "вільха": 9.1,
-    "мала токарівка": 50.0,
     "звягель": 3.7,
     "майстрів": 20.0,
     "наталівка": 93.3,
@@ -62,9 +60,9 @@
   },
   "summary": {
     "off_percent": 3.7,
-    "off_streets": 755,
+    "off_streets": 753,
     "total_streets": 20239,
-    "off_settlements": 61
+    "off_settlements": 59
   },
   "raions": [
     {
@@ -89,13 +87,6 @@
       "off_settlements_percent": 1.3
     },
     {
-      "name": "Романівський",
-      "off_percent": 0.4,
-      "off_streets": 2,
-      "off_settlements": 2,
-      "off_settlements_percent": 3.3
-    },
-    {
       "name": "Овруцький",
       "off_percent": 0.2,
       "off_streets": 4,
@@ -104,7 +95,7 @@
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-02T10:11:44.351690+00:00",
+    "updated_at": "2026-12-02T10:29:39.157297+00:00",
     "summary": {
       "off_percent": 6.1,
       "off_streets": 1231,
