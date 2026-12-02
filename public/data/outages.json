@@ -1,6 +1,9 @@
 {
-  "updated_at": "2026-12-02T19:28:39.767032+00:00",
+  "updated_at": "2026-12-02T19:46:43.645064+00:00",
   "data": {
+    "теснівка": 12.5,
+    "коростишів": 52.6,
+    "мамрин": 30.8,
     "городниця": 100.0,
     "курчиця": 92.3,
     "чижівка": 15.8,
@@ -33,12 +36,19 @@
     "сівки": 100.0
   },
   "summary": {
-    "off_percent": 1.1,
-    "off_streets": 231,
+    "off_percent": 1.7,
+    "off_streets": 337,
     "total_streets": 20239,
-    "off_settlements": 31
+    "off_settlements": 35
   },
   "raions": [
+    {
+      "name": "Коростишівський",
+      "off_percent": 18.2,
+      "off_streets": 106,
+      "off_settlements": 4,
+      "off_settlements_percent": 6.9
+    },
     {
       "name": "Звягельський",
       "off_percent": 9.3,
@@ -48,7 +58,7 @@
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-02T19:28:39.767014+00:00",
+    "updated_at": "2026-12-02T19:46:43.645042+00:00",
     "summary": {
       "off_percent": 0.3,
       "off_streets": 65,
