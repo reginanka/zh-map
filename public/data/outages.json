@@ -1,6 +1,7 @@
 {
-  "updated_at": "2026-12-02T12:18:06.955471+00:00",
+  "updated_at": "2026-12-02T12:36:09.301386+00:00",
   "data": {
+    "житомир": 0.5,
     "болярка": 20.0,
     "лісівщина": 100.0,
     "холосне": 36.4,
@@ -57,9 +58,9 @@
   },
   "summary": {
     "off_percent": 3.5,
-    "off_streets": 699,
+    "off_streets": 704,
     "total_streets": 20239,
-    "off_settlements": 57
+    "off_settlements": 58
   },
   "raions": [
     {
@@ -84,6 +85,13 @@
       "off_settlements_percent": 1.3
     },
     {
+      "name": "Житомирський",
+      "off_percent": 0.2,
+      "off_streets": 5,
+      "off_settlements": 1,
+      "off_settlements_percent": 1.2
+    },
+    {
       "name": "Овруцький",
       "off_percent": 0.2,
       "off_streets": 4,
@@ -92,12 +100,12 @@
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-02T12:18:06.955448+00:00",
+    "updated_at": "2026-12-02T12:36:09.301360+00:00",
     "summary": {
       "off_percent": 5.9,
-      "off_streets": 1191,
+      "off_streets": 1189,
       "total_streets": 20239,
-      "off_settlements": 114
+      "off_settlements": 113
     },
     "raions": [
       {
@@ -183,13 +191,6 @@
         "off_streets": 4,
         "off_settlements": 3,
         "off_settlements_percent": 1.6
-      },
-      {
-        "name": "Олевський",
-        "off_percent": 0.2,
-        "off_streets": 2,
-        "off_settlements": 1,
-        "off_settlements_percent": 1.6
       }
     ],
     "data": {
@@ -240,7 +241,6 @@
       "перелісянка": 100.0,
       "великий яблунець": 8.3,
       "старий хмерин": 100.0,
-      "кам'янка": 11.1,
       "ксаверів": 100.0,
       "савлуки": 100.0,
       "рудня-калинівка": 100.0,
