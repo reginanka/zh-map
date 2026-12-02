@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T04:47:46.141675+00:00",
+  "updated_at": "2026-12-02T05:05:41.330381+00:00",
   "data": {
     "поромівка": 5.9,
     "топорище": 100.0,
@@ -19,17 +19,13 @@
     "томашівка": 100.0,
     "ісаківка": 100.0,
     "копелянка": 100.0,
-    "краснорічка": 100.0,
-    "кожухівка": 100.0,
-    "коростень": 5.2,
-    "купище": 11.1,
-    "клочеве": 20.0
+    "краснорічка": 100.0
   },
   "summary": {
-    "off_percent": 0.5,
-    "off_streets": 108,
+    "off_percent": 0.4,
+    "off_streets": 76,
     "total_streets": 20239,
-    "off_settlements": 24
+    "off_settlements": 20
   },
   "raions": [
     {
@@ -38,17 +34,10 @@
       "off_streets": 76,
       "off_settlements": 20,
       "off_settlements_percent": 28.6
-    },
-    {
-      "name": "Коростенський",
-      "off_percent": 1.9,
-      "off_streets": 32,
-      "off_settlements": 4,
-      "off_settlements_percent": 2.8
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-02T04:47:46.141659+00:00",
+    "updated_at": "2026-12-02T05:05:41.330363+00:00",
     "summary": {
       "off_percent": 0.0,
       "off_streets": 0,
