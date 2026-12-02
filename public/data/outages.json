@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T14:23:46.176838+00:00",
+  "updated_at": "2026-12-02T14:42:57.378116+00:00",
   "data": {
     "андрушівка": 70.2,
     "антопіль": 28.6,
@@ -53,19 +53,15 @@
     "великий ліс": 83.3,
     "сингаї": 68.2,
     "субине": 100.0,
-    "лісна рудня": 100.0,
-    "станіславівка": 100.0,
-    "старочуднівська гута": 100.0,
-    "сульжинівка": 100.0,
     "гута-ксаверівська": 100.0,
     "рудня-кам'янка": 100.0,
     "калинівка": 100.0
   },
   "summary": {
-    "off_percent": 4.0,
-    "off_streets": 802,
+    "off_percent": 3.8,
+    "off_streets": 776,
     "total_streets": 20239,
-    "off_settlements": 63
+    "off_settlements": 57
   },
   "raions": [
     {
@@ -83,20 +79,6 @@
       "off_settlements_percent": 16.7
     },
     {
-      "name": "Романівський",
-      "off_percent": 3.6,
-      "off_streets": 20,
-      "off_settlements": 5,
-      "off_settlements_percent": 8.3
-    },
-    {
-      "name": "Радомишльський",
-      "off_percent": 0.8,
-      "off_streets": 6,
-      "off_settlements": 1,
-      "off_settlements_percent": 1.3
-    },
-    {
       "name": "Овруцький",
       "off_percent": 0.2,
       "off_streets": 4,
@@ -105,12 +87,12 @@
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-02T14:23:46.176813+00:00",
+    "updated_at": "2026-12-02T14:42:57.378093+00:00",
     "summary": {
       "off_percent": 5.0,
-      "off_streets": 1013,
+      "off_streets": 1003,
       "total_streets": 20239,
-      "off_settlements": 93
+      "off_settlements": 90
     },
     "raions": [
       {
@@ -140,13 +122,6 @@
         "off_streets": 48,
         "off_settlements": 8,
         "off_settlements_percent": 9.4
-      },
-      {
-        "name": "Радомишльський",
-        "off_percent": 1.4,
-        "off_streets": 10,
-        "off_settlements": 3,
-        "off_settlements_percent": 3.8
       },
       {
         "name": "Романівський",
@@ -208,9 +183,6 @@
       "вишпіль": 100.0,
       "зороків": 100.0,
       "іванків": 28.6,
-      "осички": 36.4,
-      "русанівка": 12.5,
-      "котівка": 71.4,
       "вороневе": 100.0,
       "новаки": 100.0,
       "бехи": 70.0,
