@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T08:24:04.320140+00:00",
+  "updated_at": "2026-12-02T08:41:38.510212+00:00",
   "data": {
     "андрушівка": 6.1,
     "волосів": 100.0,
@@ -18,13 +18,21 @@
     "малий браталів": 90.9,
     "вигнанка": 23.1,
     "кириївка": 14.3,
-    "семенівка": 81.2
+    "семенівка": 81.2,
+    "житомир": 0.8,
+    "звягель": 3.7,
+    "майстрів": 20.0,
+    "наталівка": 93.3,
+    "олександрівка": 100.0,
+    "маковиці": 77.8,
+    "пилиповичі": 8.3,
+    "єлизаветпіль": 100.0
   },
   "summary": {
-    "off_percent": 0.8,
-    "off_streets": 163,
+    "off_percent": 1.2,
+    "off_streets": 245,
     "total_streets": 20239,
-    "off_settlements": 20
+    "off_settlements": 28
   },
   "raions": [
     {
@@ -40,10 +48,24 @@
       "off_streets": 95,
       "off_settlements": 11,
       "off_settlements_percent": 23.9
+    },
+    {
+      "name": "Звягельський",
+      "off_percent": 3.0,
+      "off_streets": 74,
+      "off_settlements": 7,
+      "off_settlements_percent": 3.2
+    },
+    {
+      "name": "Житомирський",
+      "off_percent": 0.3,
+      "off_streets": 8,
+      "off_settlements": 1,
+      "off_settlements_percent": 1.2
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-02T08:24:04.320107+00:00",
+    "updated_at": "2026-12-02T08:41:38.510179+00:00",
     "summary": {
       "off_percent": 6.7,
       "off_streets": 1356,
