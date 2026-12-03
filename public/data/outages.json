@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T16:28:38.733817+00:00",
+  "updated_at": "2026-12-03T16:48:22.383098+00:00",
   "data": {
     "бердичів": 37.9,
     "романівка": 17.6,
@@ -228,7 +228,7 @@
   },
   "summary": {
     "off_percent": 13.6,
-    "off_streets": 2748,
+    "off_streets": 2746,
     "total_streets": 20239,
     "off_settlements": 245
   },
@@ -270,8 +270,8 @@
     },
     {
       "name": "Житомирський",
-      "off_percent": 12.2,
-      "off_streets": 340,
+      "off_percent": 12.1,
+      "off_streets": 338,
       "off_settlements": 21,
       "off_settlements_percent": 24.7
     },
@@ -291,7 +291,7 @@
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-03T16:28:38.733797+00:00",
+    "updated_at": "2026-12-03T16:48:22.383082+00:00",
     "summary": {
       "off_percent": 0.3,
       "off_streets": 59,
