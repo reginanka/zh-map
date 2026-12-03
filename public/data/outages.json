@@ -1,7 +1,9 @@
 {
-  "updated_at": "2026-12-03T14:23:15.910303+00:00",
+  "updated_at": "2026-12-03T14:40:50.400744+00:00",
   "data": {
-    "бердичів": 35.3,
+    "бердичів": 45.3,
+    "романівка": 17.6,
+    "мирне": 100.0,
     "хажин": 11.8,
     "терехове": 10.0,
     "невідомо": 100.0,
@@ -16,7 +18,7 @@
     "оліївка": 35.3,
     "вереси": 5.9,
     "нова вигода": 100.0,
-    "березина": 60.7,
+    "березина": 85.7,
     "гадзинка": 93.8,
     "іванівка": 61.5,
     "високе": 5.9,
@@ -44,7 +46,6 @@
     "рудня": 100.0,
     "сколобів": 100.0,
     "чернявка": 100.0,
-    "мирне": 100.0,
     "пулини": 97.1,
     "в'язовець": 100.0,
     "веснянка": 100.0,
@@ -198,10 +199,10 @@
     "жабоч": 100.0
   },
   "summary": {
-    "off_percent": 12.3,
-    "off_streets": 2496,
+    "off_percent": 12.6,
+    "off_streets": 2550,
     "total_streets": 20239,
-    "off_settlements": 215
+    "off_settlements": 217
   },
   "raions": [
     {
@@ -248,10 +249,17 @@
     },
     {
       "name": "Житомирський",
-      "off_percent": 17.5,
-      "off_streets": 487,
+      "off_percent": 17.7,
+      "off_streets": 494,
       "off_settlements": 24,
       "off_settlements_percent": 28.2
+    },
+    {
+      "name": "Бердичівський",
+      "off_percent": 17.1,
+      "off_streets": 197,
+      "off_settlements": 5,
+      "off_settlements_percent": 7.9
     },
     {
       "name": "Звягельський",
@@ -259,13 +267,6 @@
       "off_streets": 346,
       "off_settlements": 13,
       "off_settlements_percent": 5.9
-    },
-    {
-      "name": "Бердичівський",
-      "off_percent": 13.0,
-      "off_streets": 150,
-      "off_settlements": 3,
-      "off_settlements_percent": 4.8
     },
     {
       "name": "Коростишівський",
@@ -290,12 +291,12 @@
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-03T14:23:15.910274+00:00",
+    "updated_at": "2026-12-03T14:40:50.400716+00:00",
     "summary": {
-      "off_percent": 8.6,
-      "off_streets": 1731,
+      "off_percent": 8.5,
+      "off_streets": 1711,
       "total_streets": 20239,
-      "off_settlements": 184
+      "off_settlements": 182
     },
     "raions": [
       {
@@ -341,18 +342,18 @@
         "off_settlements_percent": 5.2
       },
       {
-        "name": "Попільнянський",
-        "off_percent": 1.8,
-        "off_streets": 25,
-        "off_settlements": 3,
-        "off_settlements_percent": 3.3
-      },
-      {
         "name": "Любарський",
         "off_percent": 1.1,
         "off_streets": 7,
         "off_settlements": 1,
         "off_settlements_percent": 2.2
+      },
+      {
+        "name": "Попільнянський",
+        "off_percent": 0.4,
+        "off_streets": 5,
+        "off_settlements": 1,
+        "off_settlements_percent": 1.1
       },
       {
         "name": "Малинський",
@@ -384,13 +385,11 @@
       }
     ],
     "data": {
-      "ягнятин": 42.9,
-      "карабчиїв": 100.0,
-      "корнин": 7.2,
       "житомир": 2.9,
       "вереси": 42.4,
       "світин": 5.9,
       "глезне": 77.8,
+      "корнин": 7.2,
       "вільнянка": 20.0,
       "віленька": 100.0,
       "онишпіль": 100.0,
