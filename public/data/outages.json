@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T10:10:47.984700+00:00",
+  "updated_at": "2026-12-03T10:28:54.170419+00:00",
   "data": {
     "бердичів": 33.8,
     "романівка": 17.6,
@@ -107,8 +107,7 @@
     "поплавка": 100.0,
     "радецьке будище": 100.0,
     "ясногірка": 100.0,
-    "коростишів": 5.3,
-    "мамрин": 76.9,
+    "мамрин": 15.4,
     "кмитів": 11.1,
     "стрижівка": 64.0,
     "торчин": 100.0,
@@ -443,7 +442,7 @@
   },
   "summary": {
     "off_percent": 22.2,
-    "off_streets": 4502,
+    "off_streets": 4487,
     "total_streets": 20239,
     "off_settlements": 477
   },
@@ -505,18 +504,18 @@
       "off_settlements_percent": 23.3
     },
     {
-      "name": "Коростишівський",
-      "off_percent": 10.8,
-      "off_streets": 63,
-      "off_settlements": 8,
-      "off_settlements_percent": 13.8
-    },
-    {
       "name": "Звягельський",
       "off_percent": 9.3,
       "off_streets": 231,
       "off_settlements": 31,
       "off_settlements_percent": 14.0
+    },
+    {
+      "name": "Коростишівський",
+      "off_percent": 8.2,
+      "off_streets": 48,
+      "off_settlements": 8,
+      "off_settlements_percent": 13.8
     },
     {
       "name": "Коростенський",
@@ -534,7 +533,7 @@
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-03T10:10:47.984668+00:00",
+    "updated_at": "2026-12-03T10:28:54.170395+00:00",
     "summary": {
       "off_percent": 6.4,
       "off_streets": 1304,
