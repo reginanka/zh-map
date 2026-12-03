@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T18:34:40.251887+00:00",
+  "updated_at": "2026-12-03T18:52:42.196129+00:00",
   "data": {
     "білилівка": 8.1,
     "булдичів": 62.5,
@@ -11,8 +11,6 @@
     "химрич": 100.0,
     "олександрівка": 100.0,
     "омильне": 100.0,
-    "андріївка": 14.3,
-    "черняхів": 25.9,
     "звягель": 22.9,
     "велика горбаша": 7.1,
     "дуга": 100.0,
@@ -72,10 +70,10 @@
     "видень": 100.0
   },
   "summary": {
-    "off_percent": 3.7,
-    "off_streets": 744,
+    "off_percent": 3.5,
+    "off_streets": 712,
     "total_streets": 20239,
-    "off_settlements": 72
+    "off_settlements": 70
   },
   "raions": [
     {
@@ -100,13 +98,6 @@
       "off_settlements_percent": 1.8
     },
     {
-      "name": "Черняхівський",
-      "off_percent": 4.2,
-      "off_streets": 32,
-      "off_settlements": 2,
-      "off_settlements_percent": 3.5
-    },
-    {
       "name": "Попільнянський",
       "off_percent": 0.2,
       "off_streets": 3,
@@ -122,7 +113,7 @@
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-03T18:34:40.251870+00:00",
+    "updated_at": "2026-12-03T18:52:42.196112+00:00",
     "summary": {
       "off_percent": 0.0,
       "off_streets": 0,
