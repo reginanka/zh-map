@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T11:04:46.192042+00:00",
+  "updated_at": "2026-12-03T11:22:48.248820+00:00",
   "data": {
     "степок": 27.8,
     "іванопіль": 97.6,
@@ -508,12 +508,12 @@
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-03T11:04:46.192017+00:00",
+    "updated_at": "2026-12-03T11:22:48.248797+00:00",
     "summary": {
-      "off_percent": 5.3,
-      "off_streets": 1066,
+      "off_percent": 5.1,
+      "off_streets": 1027,
       "total_streets": 20239,
-      "off_settlements": 99
+      "off_settlements": 95
     },
     "raions": [
       {
@@ -538,13 +538,6 @@
         "off_settlements_percent": 14.0
       },
       {
-        "name": "Житомирський",
-        "off_percent": 3.2,
-        "off_streets": 88,
-        "off_settlements": 10,
-        "off_settlements_percent": 11.8
-      },
-      {
         "name": "Попільнянський",
         "off_percent": 2.7,
         "off_streets": 38,
@@ -557,6 +550,13 @@
         "off_streets": 12,
         "off_settlements": 3,
         "off_settlements_percent": 5.2
+      },
+      {
+        "name": "Житомирський",
+        "off_percent": 1.8,
+        "off_streets": 49,
+        "off_settlements": 6,
+        "off_settlements_percent": 7.1
       },
       {
         "name": "Чуднівський",
@@ -625,10 +625,6 @@
       "дриглів": 30.0,
       "зарічани": 23.7,
       "житомир": 1.6,
-      "старошийка": 92.3,
-      "улянівка": 100.0,
-      "заможне": 100.0,
-      "рудня-пошта": 11.1,
       "двірець": 50.0,
       "глезне": 77.8,
       "годиха": 28.6,
