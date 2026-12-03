@@ -1,14 +1,6 @@
 {
-  "updated_at": "2026-12-03T01:49:47.927827+00:00",
+  "updated_at": "2026-12-03T02:05:11.669067+00:00",
   "data": {
-    "болярка": 20.0,
-    "холосне": 36.4,
-    "злобичі": 100.0,
-    "коростень": 0.3,
-    "розтяжин": 100.0,
-    "хотинівка": 93.3,
-    "соболівка": 100.0,
-    "домолоч": 100.0,
     "городниця": 100.0,
     "курчиця": 92.3,
     "чижівка": 15.8,
@@ -41,10 +33,10 @@
     "сівки": 100.0
   },
   "summary": {
-    "off_percent": 1.4,
-    "off_streets": 291,
+    "off_percent": 1.1,
+    "off_streets": 231,
     "total_streets": 20239,
-    "off_settlements": 40
+    "off_settlements": 31
   },
   "raions": [
     {
@@ -53,17 +45,10 @@
       "off_streets": 231,
       "off_settlements": 31,
       "off_settlements_percent": 14.0
-    },
-    {
-      "name": "Коростенський",
-      "off_percent": 3.5,
-      "off_streets": 60,
-      "off_settlements": 9,
-      "off_settlements_percent": 6.3
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-03T01:49:47.927807+00:00",
+    "updated_at": "2026-12-03T02:05:11.669048+00:00",
     "summary": {
       "off_percent": 0.0,
       "off_streets": 0,
