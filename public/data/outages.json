@@ -1,15 +1,10 @@
 {
-  "updated_at": "2026-12-04T16:28:41.651836+00:00",
+  "updated_at": "2026-12-04T16:46:54.146881+00:00",
   "data": {
     "нова борова": 41.1,
     "старий бобрик": 88.9,
     "мамрин": 76.9,
     "стрижівка": 8.0,
-    "миролюбівка": 100.0,
-    "кодня": 17.9,
-    "леонівка": 100.0,
-    "вертокиївка": 100.0,
-    "городище": 100.0,
     "лісобуда": 100.0,
     "великий дивлин": 93.8,
     "малий дивлин": 100.0,
@@ -32,10 +27,10 @@
     "новоозерянка": 100.0
   },
   "summary": {
-    "off_percent": 2.4,
-    "off_streets": 489,
+    "off_percent": 2.2,
+    "off_streets": 446,
     "total_streets": 20239,
-    "off_settlements": 31
+    "off_settlements": 26
   },
   "raions": [
     {
@@ -72,17 +67,10 @@
       "off_streets": 40,
       "off_settlements": 5,
       "off_settlements_percent": 3.5
-    },
-    {
-      "name": "Житомирський",
-      "off_percent": 1.5,
-      "off_streets": 43,
-      "off_settlements": 5,
-      "off_settlements_percent": 5.9
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-04T16:28:41.651818+00:00",
+    "updated_at": "2026-12-04T16:46:54.146861+00:00",
     "summary": {
       "off_percent": 0.0,
       "off_streets": 0,
