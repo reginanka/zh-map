@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T10:10:45.815590+00:00",
+  "updated_at": "2026-12-04T10:28:36.434013+00:00",
   "data": {
     "білилівка": 8.1,
     "котлярка": 10.0,
@@ -17,6 +17,7 @@
     "ходори": 100.0,
     "кримок": 100.0,
     "березці": 50.0,
+    "житомир": 0.4,
     "мамрин": 15.4,
     "кмитів": 11.1,
     "стрижівка": 64.0,
@@ -44,9 +45,9 @@
   },
   "summary": {
     "off_percent": 2.0,
-    "off_streets": 398,
+    "off_streets": 402,
     "total_streets": 20239,
-    "off_settlements": 43
+    "off_settlements": 44
   },
   "raions": [
     {
@@ -97,15 +98,22 @@
       "off_streets": 16,
       "off_settlements": 5,
       "off_settlements_percent": 2.7
+    },
+    {
+      "name": "Житомирський",
+      "off_percent": 0.1,
+      "off_streets": 4,
+      "off_settlements": 1,
+      "off_settlements_percent": 1.2
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-04T10:10:45.815559+00:00",
+    "updated_at": "2026-12-04T10:28:36.433991+00:00",
     "summary": {
       "off_percent": 4.6,
-      "off_streets": 928,
+      "off_streets": 922,
       "total_streets": 20239,
-      "off_settlements": 79
+      "off_settlements": 78
     },
     "raions": [
       {
@@ -123,13 +131,6 @@
         "off_settlements_percent": 14.0
       },
       {
-        "name": "Романівський",
-        "off_percent": 2.3,
-        "off_streets": 13,
-        "off_settlements": 3,
-        "off_settlements_percent": 5.0
-      },
-      {
         "name": "Коростишівський",
         "off_percent": 2.1,
         "off_streets": 12,
@@ -142,6 +143,13 @@
         "off_streets": 52,
         "off_settlements": 5,
         "off_settlements_percent": 5.9
+      },
+      {
+        "name": "Романівський",
+        "off_percent": 1.2,
+        "off_streets": 7,
+        "off_settlements": 2,
+        "off_settlements_percent": 3.3
       },
       {
         "name": "Олевський",
@@ -199,9 +207,6 @@
       "кам'янка": 9.8,
       "довжик": 8.2,
       "оліївка": 7.1,
-      "романів": 6.3,
-      "булдичів": 50.0,
-      "миропіль": 5.1,
       "жадьки": 7.1,
       "браженка": 100.0,
       "селець": 100.0,
@@ -262,6 +267,8 @@
       "зубівщина": 20.0,
       "васьковичі": 6.2,
       "йосипівка": 33.3,
+      "булдичів": 50.0,
+      "миропіль": 5.1,
       "бердичів": 0.7,
       "гута-ксаверівська": 100.0,
       "рудня-кам'янка": 100.0,
