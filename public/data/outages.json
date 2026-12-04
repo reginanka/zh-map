@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T19:46:40.423075+00:00",
+  "updated_at": "2026-12-04T20:04:43.588810+00:00",
   "data": {
     "коростишів": 26.8,
     "мамрин": 7.7,
@@ -13,18 +13,13 @@
     "осиковий копець": 100.0,
     "видумка": 100.0,
     "городське": 100.0,
-    "продубіївка": 33.3,
-    "овруч": 89.4,
-    "заріччя": 6.8,
-    "радчиці": 90.5,
-    "підруддя": 37.5,
-    "велика чернігівка": 5.6
+    "продубіївка": 33.3
   },
   "summary": {
-    "off_percent": 1.5,
-    "off_streets": 313,
+    "off_percent": 0.5,
+    "off_streets": 101,
     "total_streets": 20239,
-    "off_settlements": 19
+    "off_settlements": 13
   },
   "raions": [
     {
@@ -33,17 +28,10 @@
       "off_streets": 101,
       "off_settlements": 13,
       "off_settlements_percent": 22.4
-    },
-    {
-      "name": "Овруцький",
-      "off_percent": 11.1,
-      "off_streets": 212,
-      "off_settlements": 6,
-      "off_settlements_percent": 3.3
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-04T19:46:40.423054+00:00",
+    "updated_at": "2026-12-04T20:04:43.588788+00:00",
     "summary": {
       "off_percent": 1.7,
       "off_streets": 339,
