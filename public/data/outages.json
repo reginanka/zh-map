@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T12:34:52.505684+00:00",
+  "updated_at": "2026-12-04T12:52:36.979890+00:00",
   "data": {
     "волиця": 100.0,
     "степок": 62.5,
@@ -113,12 +113,12 @@
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-04T12:34:52.505663+00:00",
+    "updated_at": "2026-12-04T12:52:36.979869+00:00",
     "summary": {
-      "off_percent": 0.8,
-      "off_streets": 156,
+      "off_percent": 0.6,
+      "off_streets": 129,
       "total_streets": 20239,
-      "off_settlements": 24
+      "off_settlements": 19
     },
     "raions": [
       {
@@ -127,13 +127,6 @@
         "off_streets": 57,
         "off_settlements": 8,
         "off_settlements_percent": 14.0
-      },
-      {
-        "name": "Коростишівський",
-        "off_percent": 2.1,
-        "off_streets": 12,
-        "off_settlements": 3,
-        "off_settlements_percent": 5.2
       },
       {
         "name": "Житомирський",
@@ -148,20 +141,6 @@
         "off_streets": 7,
         "off_settlements": 2,
         "off_settlements_percent": 3.3
-      },
-      {
-        "name": "Олевський",
-        "off_percent": 0.7,
-        "off_streets": 6,
-        "off_settlements": 1,
-        "off_settlements_percent": 1.6
-      },
-      {
-        "name": "Звягельський",
-        "off_percent": 0.4,
-        "off_streets": 9,
-        "off_settlements": 1,
-        "off_settlements_percent": 0.5
       },
       {
         "name": "Малинський",
@@ -205,10 +184,6 @@
       "вишпіль": 100.0,
       "зороків": 100.0,
       "іванків": 28.6,
-      "вільнянка": 20.0,
-      "віленька": 100.0,
-      "онишпіль": 100.0,
-      "звягель": 2.0,
       "булдичів": 50.0,
       "миропіль": 5.1,
       "йосипівка": 33.3,
