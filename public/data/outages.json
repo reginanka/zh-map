@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T13:10:40.612059+00:00",
+  "updated_at": "2026-12-04T13:28:37.117863+00:00",
   "data": {
     "ставки": 18.2,
     "радомишль": 13.6,
@@ -22,11 +22,6 @@
     "великі коровинці": 96.1,
     "малі коровинці": 12.5,
     "п'ятка": 100.0,
-    "мамрин": 15.4,
-    "кмитів": 11.1,
-    "стрижівка": 64.0,
-    "колодязьки": 85.7,
-    "великі кошарища": 36.4,
     "великий дивлин": 93.8,
     "малий дивлин": 100.0,
     "вербівка": 100.0,
@@ -47,10 +42,10 @@
     "ганнівка": 100.0
   },
   "summary": {
-    "off_percent": 2.3,
-    "off_streets": 464,
+    "off_percent": 2.1,
+    "off_streets": 432,
     "total_streets": 20239,
-    "off_settlements": 45
+    "off_settlements": 39
   },
   "raions": [
     {
@@ -75,13 +70,6 @@
       "off_settlements_percent": 6.7
     },
     {
-      "name": "Коростишівський",
-      "off_percent": 5.5,
-      "off_streets": 32,
-      "off_settlements": 6,
-      "off_settlements_percent": 10.3
-    },
-    {
       "name": "Коростенський",
       "off_percent": 1.8,
       "off_streets": 31,
@@ -104,12 +92,12 @@
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-04T13:10:40.612041+00:00",
+    "updated_at": "2026-12-04T13:28:37.117842+00:00",
     "summary": {
-      "off_percent": 0.6,
-      "off_streets": 129,
+      "off_percent": 0.5,
+      "off_streets": 110,
       "total_streets": 20239,
-      "off_settlements": 19
+      "off_settlements": 16
     },
     "raions": [
       {
@@ -121,10 +109,10 @@
       },
       {
         "name": "Житомирський",
-        "off_percent": 1.9,
-        "off_streets": 52,
-        "off_settlements": 5,
-        "off_settlements_percent": 5.9
+        "off_percent": 1.2,
+        "off_streets": 33,
+        "off_settlements": 2,
+        "off_settlements_percent": 2.4
       },
       {
         "name": "Романівський",
@@ -164,10 +152,7 @@
     ],
     "data": {
       "зарічани": 23.7,
-      "житомир": 1.6,
-      "кам'янка": 9.8,
-      "довжик": 8.2,
-      "оліївка": 7.1,
+      "житомир": 1.1,
       "жадьки": 7.1,
       "браженка": 100.0,
       "селець": 100.0,
