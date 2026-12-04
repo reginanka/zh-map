@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T11:04:45.683171+00:00",
+  "updated_at": "2026-12-04T11:22:40.844738+00:00",
   "data": {
     "волиця": 100.0,
     "степок": 62.5,
@@ -20,9 +20,6 @@
     "стрижівка": 64.0,
     "колодязьки": 85.7,
     "великі кошарища": 36.4,
-    "котлярка": 10.0,
-    "попільня": 43.3,
-    "коростень": 1.7,
     "великий дивлин": 93.8,
     "малий дивлин": 100.0,
     "вербівка": 100.0,
@@ -43,10 +40,10 @@
     "ганнівка": 100.0
   },
   "summary": {
-    "off_percent": 2.0,
-    "off_streets": 399,
+    "off_percent": 1.7,
+    "off_streets": 346,
     "total_streets": 20239,
-    "off_settlements": 43
+    "off_settlements": 38
   },
   "raions": [
     {
@@ -78,18 +75,11 @@
       "off_settlements_percent": 5.6
     },
     {
-      "name": "Попільнянський",
-      "off_percent": 3.3,
-      "off_streets": 47,
-      "off_settlements": 4,
-      "off_settlements_percent": 4.3
-    },
-    {
       "name": "Коростенський",
-      "off_percent": 2.2,
-      "off_streets": 37,
-      "off_settlements": 4,
-      "off_settlements_percent": 2.8
+      "off_percent": 1.8,
+      "off_streets": 31,
+      "off_settlements": 3,
+      "off_settlements_percent": 2.1
     },
     {
       "name": "Овруцький",
@@ -107,7 +97,7 @@
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-04T11:04:45.683148+00:00",
+    "updated_at": "2026-12-04T11:22:40.844714+00:00",
     "summary": {
       "off_percent": 4.6,
       "off_streets": 928,
