@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T14:40:43.349820+00:00",
+  "updated_at": "2026-12-04T14:58:47.416931+00:00",
   "data": {
     "нова борова": 41.1,
     "старий бобрик": 88.9,
@@ -24,6 +24,11 @@
     "малий дивлин": 100.0,
     "вербівка": 100.0,
     "мойсіївка": 100.0,
+    "овруч": 89.4,
+    "заріччя": 6.8,
+    "радчиці": 90.5,
+    "підруддя": 37.5,
+    "велика чернігівка": 5.6,
     "замисловичі": 100.0,
     "озеряни": 100.0,
     "рудня-озерянська": 100.0,
@@ -33,18 +38,13 @@
     "дружба": 100.0,
     "нові білокоровичі": 100.0,
     "бучмани": 100.0,
-    "новоозерянка": 100.0,
-    "лозниця": 100.0,
-    "розсохівське": 100.0,
-    "любарка": 100.0,
-    "базар": 19.0,
-    "ганнівка": 100.0
+    "новоозерянка": 100.0
   },
   "summary": {
-    "off_percent": 1.9,
-    "off_streets": 382,
+    "off_percent": 2.9,
+    "off_streets": 578,
     "total_streets": 20239,
-    "off_settlements": 38
+    "off_settlements": 39
   },
   "raions": [
     {
@@ -60,6 +60,13 @@
       "off_streets": 109,
       "off_settlements": 11,
       "off_settlements_percent": 13.9
+    },
+    {
+      "name": "Овруцький",
+      "off_percent": 11.1,
+      "off_streets": 212,
+      "off_settlements": 6,
+      "off_settlements_percent": 3.3
     },
     {
       "name": "Хорошівський",
@@ -81,22 +88,15 @@
       "off_streets": 43,
       "off_settlements": 5,
       "off_settlements_percent": 5.9
-    },
-    {
-      "name": "Овруцький",
-      "off_percent": 0.8,
-      "off_streets": 16,
-      "off_settlements": 5,
-      "off_settlements_percent": 2.7
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-04T14:40:43.349801+00:00",
+    "updated_at": "2026-12-04T14:58:47.416893+00:00",
     "summary": {
       "off_percent": 0.5,
-      "off_streets": 107,
+      "off_streets": 103,
       "total_streets": 20239,
-      "off_settlements": 15
+      "off_settlements": 14
     },
     "raions": [
       {
@@ -107,18 +107,18 @@
         "off_settlements_percent": 14.0
       },
       {
-        "name": "Житомирський",
-        "off_percent": 1.2,
-        "off_streets": 33,
-        "off_settlements": 2,
-        "off_settlements_percent": 2.4
-      },
-      {
         "name": "Романівський",
         "off_percent": 1.2,
         "off_streets": 7,
         "off_settlements": 2,
         "off_settlements_percent": 3.3
+      },
+      {
+        "name": "Житомирський",
+        "off_percent": 1.1,
+        "off_streets": 32,
+        "off_settlements": 2,
+        "off_settlements_percent": 2.4
       },
       {
         "name": "Малинський",
@@ -133,18 +133,11 @@
         "off_streets": 3,
         "off_settlements": 1,
         "off_settlements_percent": 1.7
-      },
-      {
-        "name": "Попільнянський",
-        "off_percent": 0.2,
-        "off_streets": 3,
-        "off_settlements": 1,
-        "off_settlements_percent": 1.1
       }
     ],
     "data": {
       "зарічани": 23.7,
-      "житомир": 1.1,
+      "житомир": 1.0,
       "жадьки": 7.1,
       "браженка": 100.0,
       "селець": 100.0,
