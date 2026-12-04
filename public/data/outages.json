@@ -1,9 +1,8 @@
 {
-  "updated_at": "2026-12-04T14:04:41.170137+00:00",
+  "updated_at": "2026-12-04T14:22:38.151149+00:00",
   "data": {
     "нова борова": 41.1,
     "старий бобрик": 88.9,
-    "житомир": 0.4,
     "миролюбівка": 100.0,
     "кодня": 17.9,
     "леонівка": 100.0,
@@ -31,10 +30,10 @@
     "ганнівка": 100.0
   },
   "summary": {
-    "off_percent": 1.4,
-    "off_streets": 277,
+    "off_percent": 1.3,
+    "off_streets": 273,
     "total_streets": 20239,
-    "off_settlements": 28
+    "off_settlements": 27
   },
   "raions": [
     {
@@ -60,10 +59,10 @@
     },
     {
       "name": "Житомирський",
-      "off_percent": 1.7,
-      "off_streets": 47,
-      "off_settlements": 6,
-      "off_settlements_percent": 7.1
+      "off_percent": 1.5,
+      "off_streets": 43,
+      "off_settlements": 5,
+      "off_settlements_percent": 5.9
     },
     {
       "name": "Овруцький",
@@ -74,7 +73,7 @@
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-04T14:04:41.170116+00:00",
+    "updated_at": "2026-12-04T14:22:38.151129+00:00",
     "summary": {
       "off_percent": 0.5,
       "off_streets": 107,
