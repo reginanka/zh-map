@@ -1,7 +1,9 @@
 {
-  "updated_at": "2026-12-04T08:04:36.536335+00:00",
+  "updated_at": "2026-12-04T08:22:46.089914+00:00",
   "data": {
     "білилівка": 8.1,
+    "котлярка": 10.0,
+    "попільня": 43.3,
     "волиця": 100.0,
     "степок": 62.5,
     "михайлівка": 100.0,
@@ -45,10 +47,10 @@
     "ганнівка": 100.0
   },
   "summary": {
-    "off_percent": 1.9,
-    "off_streets": 384,
+    "off_percent": 2.1,
+    "off_streets": 431,
     "total_streets": 20239,
-    "off_settlements": 43
+    "off_settlements": 47
   },
   "raions": [
     {
@@ -73,6 +75,13 @@
       "off_settlements_percent": 5.6
     },
     {
+      "name": "Попільнянський",
+      "off_percent": 3.5,
+      "off_streets": 50,
+      "off_settlements": 5,
+      "off_settlements_percent": 5.4
+    },
+    {
       "name": "Коростенський",
       "off_percent": 2.2,
       "off_streets": 37,
@@ -85,17 +94,10 @@
       "off_streets": 16,
       "off_settlements": 5,
       "off_settlements_percent": 2.7
-    },
-    {
-      "name": "Попільнянський",
-      "off_percent": 0.2,
-      "off_streets": 3,
-      "off_settlements": 1,
-      "off_settlements_percent": 1.1
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-04T08:04:36.536313+00:00",
+    "updated_at": "2026-12-04T08:22:46.089890+00:00",
     "summary": {
       "off_percent": 4.9,
       "off_streets": 994,
