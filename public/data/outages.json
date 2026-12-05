@@ -1,9 +1,13 @@
 {
-  "updated_at": "2026-12-05T10:10:38.237796+00:00",
+  "updated_at": "2026-12-05T10:28:38.650223+00:00",
   "data": {
     "житомир": 6.9,
     "оліївка": 17.6,
-    "миролюбів": 12.5,
+    "гізівщина": 71.4,
+    "житинці": 20.0,
+    "великі деревичі": 100.0,
+    "борушківці": 80.0,
+    "миролюбів": 100.0,
     "замисловичі": 100.0,
     "озеряни": 100.0,
     "рудня-озерянська": 100.0,
@@ -14,10 +18,10 @@
     "новоозерянка": 100.0
   },
   "summary": {
-    "off_percent": 0.7,
-    "off_streets": 146,
+    "off_percent": 0.9,
+    "off_streets": 184,
     "total_streets": 20239,
-    "off_settlements": 12
+    "off_settlements": 16
   },
   "raions": [
     {
@@ -28,6 +32,13 @@
       "off_settlements_percent": 14.8
     },
     {
+      "name": "Любарський",
+      "off_percent": 5.0,
+      "off_streets": 31,
+      "off_settlements": 4,
+      "off_settlements_percent": 8.7
+    },
+    {
       "name": "Житомирський",
       "off_percent": 3.0,
       "off_streets": 84,
@@ -36,14 +47,14 @@
     },
     {
       "name": "Коростенський",
-      "off_percent": 0.1,
-      "off_streets": 1,
+      "off_percent": 0.5,
+      "off_streets": 8,
       "off_settlements": 1,
       "off_settlements_percent": 0.7
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-05T10:10:38.237778+00:00",
+    "updated_at": "2026-12-05T10:28:38.650205+00:00",
     "summary": {
       "off_percent": 0.1,
       "off_streets": 26,
