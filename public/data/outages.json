@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T12:52:39.740737+00:00",
+  "updated_at": "2026-12-05T13:10:45.097301+00:00",
   "data": {
     "гізівщина": 71.4,
     "житинці": 20.0,
@@ -45,21 +45,14 @@
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-05T12:52:39.740718+00:00",
+    "updated_at": "2026-12-05T13:10:45.097286+00:00",
     "summary": {
-      "off_percent": 0.1,
-      "off_streets": 26,
+      "off_percent": 0.0,
+      "off_streets": 3,
       "total_streets": 20239,
-      "off_settlements": 5
+      "off_settlements": 1
     },
     "raions": [
-      {
-        "name": "Черняхівський",
-        "off_percent": 3.0,
-        "off_streets": 23,
-        "off_settlements": 4,
-        "off_settlements_percent": 7.0
-      },
       {
         "name": "Чуднівський",
         "off_percent": 0.4,
@@ -69,11 +62,7 @@
       }
     ],
     "data": {
-      "дриглів": 30.0,
-      "селець": 100.0,
-      "браженка": 100.0,
-      "жадьки": 7.1,
-      "рудня": 20.0
+      "дриглів": 30.0
     }
   }
 }
