@@ -1,32 +1,61 @@
 {
-  "updated_at": "2026-12-05T05:58:34.164054+00:00",
+  "updated_at": "2026-12-05T06:16:36.136923+00:00",
   "data": {
-    "житомир": 2.5
+    "березівка": 18.6,
+    "житомир": 2.5,
+    "болярка": 78.6,
+    "василівка": 66.7,
+    "рудківка": 100.0,
+    "нова василівка": 87.5
   },
   "summary": {
-    "off_percent": 0.1,
-    "off_streets": 25,
+    "off_percent": 0.4,
+    "off_streets": 80,
     "total_streets": 20239,
-    "off_settlements": 1
+    "off_settlements": 7
   },
   "raions": [
     {
       "name": "Житомирський",
-      "off_percent": 0.9,
-      "off_streets": 25,
-      "off_settlements": 1,
-      "off_settlements_percent": 1.2
+      "off_percent": 2.9,
+      "off_streets": 80,
+      "off_settlements": 7,
+      "off_settlements_percent": 8.2
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-05T05:58:34.164035+00:00",
+    "updated_at": "2026-12-05T06:16:36.136905+00:00",
     "summary": {
-      "off_percent": 0.0,
-      "off_streets": 0,
+      "off_percent": 0.3,
+      "off_streets": 58,
       "total_streets": 20239,
-      "off_settlements": 0
+      "off_settlements": 9
     },
-    "raions": [],
-    "data": {}
+    "raions": [
+      {
+        "name": "Черняхівський",
+        "off_percent": 7.5,
+        "off_streets": 57,
+        "off_settlements": 8,
+        "off_settlements_percent": 14.0
+      },
+      {
+        "name": "Любарський",
+        "off_percent": 0.2,
+        "off_streets": 1,
+        "off_settlements": 1,
+        "off_settlements_percent": 2.2
+      }
+    ],
+    "data": {
+      "іванків": 28.6,
+      "селець": 100.0,
+      "зороків": 100.0,
+      "вишпіль": 100.0,
+      "браженка": 100.0,
+      "рудня": 20.0,
+      "жадьки": 7.1,
+      "новий любар": 6.2
+    }
   }
 }
