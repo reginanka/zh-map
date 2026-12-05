@@ -1,31 +1,54 @@
 {
-  "updated_at": "2026-12-05T08:58:43.166155+00:00",
+  "updated_at": "2026-12-05T09:16:44.351392+00:00",
   "data": {
     "житомир": 9.3,
-    "оліївка": 17.6
+    "оліївка": 17.6,
+    "миролюбів": 12.5,
+    "замисловичі": 100.0,
+    "озеряни": 100.0,
+    "рудня-озерянська": 100.0,
+    "шебедиха": 100.0,
+    "рудня-замисловицька": 100.0,
+    "дружба": 100.0,
+    "нові білокоровичі": 19.4,
+    "новоозерянка": 100.0
   },
   "summary": {
-    "off_percent": 0.5,
-    "off_streets": 108,
+    "off_percent": 0.8,
+    "off_streets": 170,
     "total_streets": 20239,
-    "off_settlements": 2
+    "off_settlements": 12
   },
   "raions": [
+    {
+      "name": "Олевський",
+      "off_percent": 6.9,
+      "off_streets": 61,
+      "off_settlements": 9,
+      "off_settlements_percent": 14.8
+    },
     {
       "name": "Житомирський",
       "off_percent": 3.9,
       "off_streets": 108,
       "off_settlements": 2,
       "off_settlements_percent": 2.4
+    },
+    {
+      "name": "Коростенський",
+      "off_percent": 0.1,
+      "off_streets": 1,
+      "off_settlements": 1,
+      "off_settlements_percent": 0.7
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-05T08:58:43.166135+00:00",
+    "updated_at": "2026-12-05T09:16:44.351370+00:00",
     "summary": {
       "off_percent": 0.1,
-      "off_streets": 27,
+      "off_streets": 26,
       "total_streets": 20239,
-      "off_settlements": 6
+      "off_settlements": 5
     },
     "raions": [
       {
@@ -41,22 +64,14 @@
         "off_streets": 3,
         "off_settlements": 1,
         "off_settlements_percent": 1.7
-      },
-      {
-        "name": "Любарський",
-        "off_percent": 0.2,
-        "off_streets": 1,
-        "off_settlements": 1,
-        "off_settlements_percent": 2.2
       }
     ],
     "data": {
-      "новий любар": 6.2,
       "дриглів": 30.0,
       "селець": 100.0,
       "браженка": 100.0,
-      "рудня": 20.0,
-      "жадьки": 7.1
+      "жадьки": 7.1,
+      "рудня": 20.0
     }
   }
 }
