@@ -1,25 +1,14 @@
 {
-  "updated_at": "2026-12-05T15:52:38.028890+00:00",
-  "data": {
-    "миролюбів": 100.0
-  },
+  "updated_at": "2026-12-05T16:10:34.782870+00:00",
+  "data": {},
   "summary": {
     "off_percent": 0.0,
-    "off_streets": 8,
+    "off_streets": 0,
     "total_streets": 20239,
-    "off_settlements": 1
+    "off_settlements": 0
   },
-  "raions": [
-    {
-      "name": "Коростенський",
-      "off_percent": 0.5,
-      "off_streets": 8,
-      "off_settlements": 1,
-      "off_settlements_percent": 0.7
-    }
-  ],
   "repairs": {
-    "updated_at": "2026-12-05T15:52:38.028875+00:00",
+    "updated_at": "2026-12-05T16:10:34.782830+00:00",
     "summary": {
       "off_percent": 0.0,
       "off_streets": 0,
