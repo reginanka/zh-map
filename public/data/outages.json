@@ -1,14 +1,26 @@
 {
-  "updated_at": "2026-12-05T19:10:40.083463+00:00",
-  "data": {},
-  "summary": {
-    "off_percent": 0.0,
-    "off_streets": 0,
-    "total_streets": 20239,
-    "off_settlements": 0
+  "updated_at": "2026-12-05T19:28:36.521529+00:00",
+  "data": {
+    "велика волиця": 29.4,
+    "мотовилівка": 80.0
   },
+  "summary": {
+    "off_percent": 0.1,
+    "off_streets": 17,
+    "total_streets": 20239,
+    "off_settlements": 2
+  },
+  "raions": [
+    {
+      "name": "Любарський",
+      "off_percent": 2.7,
+      "off_streets": 17,
+      "off_settlements": 2,
+      "off_settlements_percent": 4.3
+    }
+  ],
   "repairs": {
-    "updated_at": "2026-12-05T19:10:40.083445+00:00",
+    "updated_at": "2026-12-05T19:28:36.521509+00:00",
     "summary": {
       "off_percent": 0.0,
       "off_streets": 0,
