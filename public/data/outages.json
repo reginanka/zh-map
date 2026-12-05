@@ -1,10 +1,6 @@
 {
-  "updated_at": "2026-12-05T14:22:37.442559+00:00",
+  "updated_at": "2026-12-05T14:40:37.442239+00:00",
   "data": {
-    "гізівщина": 71.4,
-    "житинці": 20.0,
-    "великі деревичі": 100.0,
-    "борушківці": 80.0,
     "миролюбів": 100.0,
     "замисловичі": 100.0,
     "озеряни": 100.0,
@@ -16,10 +12,10 @@
     "новоозерянка": 100.0
   },
   "summary": {
-    "off_percent": 0.5,
-    "off_streets": 100,
+    "off_percent": 0.3,
+    "off_streets": 69,
     "total_streets": 20239,
-    "off_settlements": 14
+    "off_settlements": 10
   },
   "raions": [
     {
@@ -30,13 +26,6 @@
       "off_settlements_percent": 14.8
     },
     {
-      "name": "Любарський",
-      "off_percent": 5.0,
-      "off_streets": 31,
-      "off_settlements": 4,
-      "off_settlements_percent": 8.7
-    },
-    {
       "name": "Коростенський",
       "off_percent": 0.5,
       "off_streets": 8,
@@ -45,7 +34,7 @@
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-05T14:22:37.442541+00:00",
+    "updated_at": "2026-12-05T14:40:37.442222+00:00",
     "summary": {
       "off_percent": 0.0,
       "off_streets": 0,
