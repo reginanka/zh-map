@@ -1,34 +1,14 @@
 {
-  "updated_at": "2026-12-06T14:04:37.012798+00:00",
-  "data": {
-    "вільха": 9.1,
-    "мала токарівка": 50.0,
-    "андрієвичі": 33.3
-  },
+  "updated_at": "2026-12-06T14:22:39.183319+00:00",
+  "data": {},
   "summary": {
     "off_percent": 0.0,
-    "off_streets": 8,
+    "off_streets": 0,
     "total_streets": 20239,
-    "off_settlements": 3
+    "off_settlements": 0
   },
-  "raions": [
-    {
-      "name": "Романівський",
-      "off_percent": 0.4,
-      "off_streets": 2,
-      "off_settlements": 2,
-      "off_settlements_percent": 3.3
-    },
-    {
-      "name": "Звягельський",
-      "off_percent": 0.2,
-      "off_streets": 6,
-      "off_settlements": 1,
-      "off_settlements_percent": 0.5
-    }
-  ],
   "repairs": {
-    "updated_at": "2026-12-06T14:04:37.012779+00:00",
+    "updated_at": "2026-12-06T14:22:39.183296+00:00",
     "summary": {
       "off_percent": 0.0,
       "off_streets": 3,
