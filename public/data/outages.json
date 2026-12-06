@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T14:58:48.384404+00:00",
+  "updated_at": "2026-12-06T15:16:39.996125+00:00",
   "data": {
     "зеремля": 10.0
   },
@@ -19,24 +19,14 @@
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-06T14:58:48.384386+00:00",
+    "updated_at": "2026-12-06T15:16:39.996070+00:00",
     "summary": {
       "off_percent": 0.0,
-      "off_streets": 3,
+      "off_streets": 0,
       "total_streets": 20239,
-      "off_settlements": 1
+      "off_settlements": 0
     },
-    "raions": [
-      {
-        "name": "Чуднівський",
-        "off_percent": 0.4,
-        "off_streets": 3,
-        "off_settlements": 1,
-        "off_settlements_percent": 1.7
-      }
-    ],
-    "data": {
-      "дриглів": 30.0
-    }
+    "raions": [],
+    "data": {}
   }
 }
