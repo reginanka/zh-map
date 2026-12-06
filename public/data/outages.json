@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T06:52:38.040573+00:00",
+  "updated_at": "2026-12-06T07:10:35.010246+00:00",
   "data": {},
   "summary": {
     "off_percent": 0.0,
@@ -8,12 +8,12 @@
     "off_settlements": 0
   },
   "repairs": {
-    "updated_at": "2026-12-06T06:52:38.040555+00:00",
+    "updated_at": "2026-12-06T07:10:35.010225+00:00",
     "summary": {
-      "off_percent": 0.7,
-      "off_streets": 134,
+      "off_percent": 0.3,
+      "off_streets": 60,
       "total_streets": 20239,
-      "off_settlements": 12
+      "off_settlements": 9
     },
     "raions": [
       {
@@ -24,23 +24,22 @@
         "off_settlements_percent": 14.0
       },
       {
-        "name": "Житомирський",
-        "off_percent": 2.8,
-        "off_streets": 77,
-        "off_settlements": 4,
-        "off_settlements_percent": 4.7
+        "name": "Чуднівський",
+        "off_percent": 0.4,
+        "off_streets": 3,
+        "off_settlements": 1,
+        "off_settlements_percent": 1.7
       }
     ],
     "data": {
-      "житомир": 5.0,
-      "зарічани": 24.7,
-      "селець": 100.0,
-      "браженка": 100.0,
-      "іванків": 28.6,
-      "зороків": 100.0,
       "вишпіль": 100.0,
+      "селець": 100.0,
+      "зороків": 100.0,
+      "іванків": 28.6,
+      "браженка": 100.0,
       "рудня": 20.0,
-      "жадьки": 7.1
+      "жадьки": 7.1,
+      "дриглів": 30.0
     }
   }
 }
