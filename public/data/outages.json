@@ -1,25 +1,33 @@
 {
-  "updated_at": "2026-12-06T18:16:39.674692+00:00",
+  "updated_at": "2026-12-06T18:34:40.720119+00:00",
   "data": {
-    "зеремля": 10.0
+    "улянівка": 100.0,
+    "вільха": 100.0,
+    "дертка": 100.0,
+    "миропіль": 69.5,
+    "колодяжне": 60.0,
+    "мала токарівка": 50.0,
+    "ольшанка": 100.0,
+    "цеберка": 100.0,
+    "бубни": 100.0
   },
   "summary": {
-    "off_percent": 0.0,
-    "off_streets": 2,
+    "off_percent": 0.4,
+    "off_streets": 86,
     "total_streets": 20239,
-    "off_settlements": 1
+    "off_settlements": 10
   },
   "raions": [
     {
-      "name": "Баранівський",
-      "off_percent": 0.2,
-      "off_streets": 2,
-      "off_settlements": 1,
-      "off_settlements_percent": 1.6
+      "name": "Романівський",
+      "off_percent": 15.3,
+      "off_streets": 86,
+      "off_settlements": 10,
+      "off_settlements_percent": 16.7
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-06T18:16:39.674675+00:00",
+    "updated_at": "2026-12-06T18:34:40.720102+00:00",
     "summary": {
       "off_percent": 0.0,
       "off_streets": 0,
