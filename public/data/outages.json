@@ -1,14 +1,25 @@
 {
-  "updated_at": "2026-12-05T23:58:33.537354+00:00",
-  "data": {},
-  "summary": {
-    "off_percent": 0.0,
-    "off_streets": 0,
-    "total_streets": 20239,
-    "off_settlements": 0
+  "updated_at": "2026-12-06T00:16:36.571009+00:00",
+  "data": {
+    "миропіль": 37.3
   },
+  "summary": {
+    "off_percent": 0.1,
+    "off_streets": 22,
+    "total_streets": 20239,
+    "off_settlements": 1
+  },
+  "raions": [
+    {
+      "name": "Романівський",
+      "off_percent": 3.9,
+      "off_streets": 22,
+      "off_settlements": 1,
+      "off_settlements_percent": 1.7
+    }
+  ],
   "repairs": {
-    "updated_at": "2026-12-05T23:58:33.537335+00:00",
+    "updated_at": "2026-12-06T00:16:36.570989+00:00",
     "summary": {
       "off_percent": 0.0,
       "off_streets": 0,
