@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T06:16:43.230658+00:00",
+  "updated_at": "2026-12-06T06:34:40.130835+00:00",
   "data": {},
   "summary": {
     "off_percent": 0.0,
@@ -8,7 +8,7 @@
     "off_settlements": 0
   },
   "repairs": {
-    "updated_at": "2026-12-06T06:16:43.230639+00:00",
+    "updated_at": "2026-12-06T06:34:40.130815+00:00",
     "summary": {
       "off_percent": 0.7,
       "off_streets": 134,
