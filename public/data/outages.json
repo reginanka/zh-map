@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T10:28:40.452785+00:00",
+  "updated_at": "2026-12-06T10:46:41.112286+00:00",
   "data": {
     "червоне": 23.3,
     "великі мошківці": 36.4,
@@ -137,6 +137,8 @@
     "горопаї": 88.9,
     "виноградівка": 100.0,
     "меленці": 71.4,
+    "вільха": 9.1,
+    "мала токарівка": 50.0,
     "разіне": 100.0,
     "хижинці": 100.0,
     "мані": 100.0,
@@ -144,9 +146,9 @@
   },
   "summary": {
     "off_percent": 9.3,
-    "off_streets": 1885,
+    "off_streets": 1887,
     "total_streets": 20239,
-    "off_settlements": 147
+    "off_settlements": 149
   },
   "raions": [
     {
@@ -186,10 +188,10 @@
     },
     {
       "name": "Романівський",
-      "off_percent": 3.4,
-      "off_streets": 19,
-      "off_settlements": 3,
-      "off_settlements_percent": 5.0
+      "off_percent": 3.7,
+      "off_streets": 21,
+      "off_settlements": 5,
+      "off_settlements_percent": 8.3
     },
     {
       "name": "Звягельський",
@@ -200,7 +202,7 @@
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-06T10:28:40.452769+00:00",
+    "updated_at": "2026-12-06T10:46:41.112266+00:00",
     "summary": {
       "off_percent": 0.0,
       "off_streets": 3,
