@@ -1,33 +1,14 @@
 {
-  "updated_at": "2026-12-06T20:22:39.543803+00:00",
-  "data": {
-    "улянівка": 100.0,
-    "вільха": 100.0,
-    "дертка": 100.0,
-    "миропіль": 69.5,
-    "колодяжне": 60.0,
-    "мала токарівка": 50.0,
-    "ольшанка": 100.0,
-    "цеберка": 100.0,
-    "бубни": 100.0
-  },
+  "updated_at": "2026-12-06T20:40:45.460056+00:00",
+  "data": {},
   "summary": {
-    "off_percent": 0.4,
-    "off_streets": 86,
+    "off_percent": 0.0,
+    "off_streets": 0,
     "total_streets": 20239,
-    "off_settlements": 10
+    "off_settlements": 0
   },
-  "raions": [
-    {
-      "name": "Романівський",
-      "off_percent": 15.3,
-      "off_streets": 86,
-      "off_settlements": 10,
-      "off_settlements_percent": 16.7
-    }
-  ],
   "repairs": {
-    "updated_at": "2026-12-06T20:22:39.543785+00:00",
+    "updated_at": "2026-12-06T20:40:45.460039+00:00",
     "summary": {
       "off_percent": 0.0,
       "off_streets": 0,
