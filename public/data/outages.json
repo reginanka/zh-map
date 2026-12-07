@@ -1,6 +1,7 @@
 {
-  "updated_at": "2026-12-07T22:46:41.121963+00:00",
+  "updated_at": "2026-12-07T23:04:39.913125+00:00",
   "data": {
+    "соловіївка": 5.6,
     "межирічка": 42.9,
     "макалевичі": 87.5,
     "веприн": 100.0,
@@ -13,10 +14,10 @@
     "садки": 100.0
   },
   "summary": {
-    "off_percent": 0.3,
-    "off_streets": 70,
+    "off_percent": 0.4,
+    "off_streets": 71,
     "total_streets": 20239,
-    "off_settlements": 10
+    "off_settlements": 11
   },
   "raions": [
     {
@@ -25,10 +26,17 @@
       "off_streets": 70,
       "off_settlements": 10,
       "off_settlements_percent": 12.7
+    },
+    {
+      "name": "Брусилівський",
+      "off_percent": 0.3,
+      "off_streets": 1,
+      "off_settlements": 1,
+      "off_settlements_percent": 3.3
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-07T22:46:41.121946+00:00",
+    "updated_at": "2026-12-07T23:04:39.913112+00:00",
     "summary": {
       "off_percent": 0.0,
       "off_streets": 0,
