@@ -1,14 +1,34 @@
 {
-  "updated_at": "2026-12-07T22:28:37.207886+00:00",
-  "data": {},
-  "summary": {
-    "off_percent": 0.0,
-    "off_streets": 0,
-    "total_streets": 20239,
-    "off_settlements": 0
+  "updated_at": "2026-12-07T22:46:41.121963+00:00",
+  "data": {
+    "межирічка": 42.9,
+    "макалевичі": 87.5,
+    "веприн": 100.0,
+    "вирва": 100.0,
+    "біла криниця": 92.9,
+    "вишевичі": 34.8,
+    "котівка": 14.3,
+    "ірша": 100.0,
+    "осів": 100.0,
+    "садки": 100.0
   },
+  "summary": {
+    "off_percent": 0.3,
+    "off_streets": 70,
+    "total_streets": 20239,
+    "off_settlements": 10
+  },
+  "raions": [
+    {
+      "name": "Радомишльський",
+      "off_percent": 9.7,
+      "off_streets": 70,
+      "off_settlements": 10,
+      "off_settlements_percent": 12.7
+    }
+  ],
   "repairs": {
-    "updated_at": "2026-12-07T22:28:37.207866+00:00",
+    "updated_at": "2026-12-07T22:46:41.121946+00:00",
     "summary": {
       "off_percent": 0.0,
       "off_streets": 0,
