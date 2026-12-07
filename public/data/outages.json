@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T13:28:39.889962+00:00",
+  "updated_at": "2026-12-07T13:46:46.390642+00:00",
   "data": {
     "бурківці": 20.0,
     "вільшанка": 41.7,
@@ -139,12 +139,12 @@
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-07T13:28:39.889942+00:00",
+    "updated_at": "2026-12-07T13:46:46.390618+00:00",
     "summary": {
       "off_percent": 3.8,
-      "off_streets": 768,
+      "off_streets": 761,
       "total_streets": 20239,
-      "off_settlements": 70
+      "off_settlements": 69
     },
     "raions": [
       {
@@ -190,18 +190,18 @@
         "off_settlements_percent": 7.0
       },
       {
-        "name": "Житомирський",
-        "off_percent": 1.2,
-        "off_streets": 34,
-        "off_settlements": 3,
-        "off_settlements_percent": 3.5
-      },
-      {
         "name": "Брусилівський",
         "off_percent": 1.1,
         "off_streets": 4,
         "off_settlements": 1,
         "off_settlements_percent": 3.3
+      },
+      {
+        "name": "Житомирський",
+        "off_percent": 1.0,
+        "off_streets": 27,
+        "off_settlements": 2,
+        "off_settlements_percent": 2.4
       },
       {
         "name": "Романівський",
@@ -221,7 +221,6 @@
     "data": {
       "грабівка": 83.3,
       "зарічани": 23.7,
-      "житомир": 0.7,
       "коростишів": 51.6,
       "мамрин": 100.0,
       "кмитів": 11.1,
