@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T08:22:43.470038+00:00",
+  "updated_at": "2026-12-07T08:40:53.554007+00:00",
   "data": {
     "мирославка": 72.7,
     "озадівка": 52.6,
@@ -108,14 +108,15 @@
     "миколаївка": 83.3,
     "миролюбів": 100.0,
     "красносілка": 100.0,
+    "загребля": 100.0,
     "возлякове": 100.0,
     "рокитне": 100.0
   },
   "summary": {
-    "off_percent": 5.6,
-    "off_streets": 1137,
+    "off_percent": 5.7,
+    "off_streets": 1146,
     "total_streets": 20239,
-    "off_settlements": 114
+    "off_settlements": 115
   },
   "raions": [
     {
@@ -147,6 +148,13 @@
       "off_settlements_percent": 12.7
     },
     {
+      "name": "Малинський",
+      "off_percent": 0.8,
+      "off_streets": 9,
+      "off_settlements": 1,
+      "off_settlements_percent": 1.0
+    },
+    {
       "name": "Звягельський",
       "off_percent": 0.2,
       "off_streets": 5,
@@ -162,7 +170,7 @@
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-07T08:22:43.470014+00:00",
+    "updated_at": "2026-12-07T08:40:53.553986+00:00",
     "summary": {
       "off_percent": 5.0,
       "off_streets": 1017,
