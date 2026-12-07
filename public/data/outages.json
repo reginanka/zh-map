@@ -1,6 +1,18 @@
 {
-  "updated_at": "2026-12-07T13:10:43.655499+00:00",
+  "updated_at": "2026-12-07T13:28:39.889962+00:00",
   "data": {
+    "бурківці": 20.0,
+    "вільшанка": 41.7,
+    "галіївка": 75.0,
+    "бейзимівка": 100.0,
+    "карпівці": 81.8,
+    "троща": 100.0,
+    "волосівка": 100.0,
+    "бабушки": 94.1,
+    "дацьки": 100.0,
+    "кілки": 12.5,
+    "ясопіль": 100.0,
+    "м'ясківка": 100.0,
     "пилиповичі": 20.8,
     "болярка": 80.0,
     "михайлівка": 26.3,
@@ -84,10 +96,10 @@
     "рокитне": 100.0
   },
   "summary": {
-    "off_percent": 4.5,
-    "off_streets": 907,
+    "off_percent": 5.0,
+    "off_streets": 1003,
     "total_streets": 20239,
-    "off_settlements": 85
+    "off_settlements": 97
   },
   "raions": [
     {
@@ -96,6 +108,13 @@
       "off_streets": 791,
       "off_settlements": 64,
       "off_settlements_percent": 100.0
+    },
+    {
+      "name": "Чуднівський",
+      "off_percent": 13.6,
+      "off_streets": 96,
+      "off_settlements": 12,
+      "off_settlements_percent": 20.0
     },
     {
       "name": "Коростенський",
@@ -120,12 +139,12 @@
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-07T13:10:43.655471+00:00",
+    "updated_at": "2026-12-07T13:28:39.889942+00:00",
     "summary": {
-      "off_percent": 3.9,
-      "off_streets": 786,
+      "off_percent": 3.8,
+      "off_streets": 768,
       "total_streets": 20239,
-      "off_settlements": 73
+      "off_settlements": 70
     },
     "raions": [
       {
@@ -171,13 +190,6 @@
         "off_settlements_percent": 7.0
       },
       {
-        "name": "Романівський",
-        "off_percent": 2.0,
-        "off_streets": 11,
-        "off_settlements": 2,
-        "off_settlements_percent": 3.3
-      },
-      {
         "name": "Житомирський",
         "off_percent": 1.2,
         "off_streets": 34,
@@ -192,11 +204,11 @@
         "off_settlements_percent": 3.3
       },
       {
-        "name": "Звягельський",
-        "off_percent": 0.4,
-        "off_streets": 9,
+        "name": "Романівський",
+        "off_percent": 0.9,
+        "off_streets": 5,
         "off_settlements": 1,
-        "off_settlements_percent": 0.5
+        "off_settlements_percent": 1.7
       },
       {
         "name": "Овруцький",
@@ -204,13 +216,6 @@
         "off_streets": 8,
         "off_settlements": 2,
         "off_settlements_percent": 1.1
-      },
-      {
-        "name": "Чуднівський",
-        "off_percent": 0.4,
-        "off_streets": 3,
-        "off_settlements": 1,
-        "off_settlements_percent": 1.7
       }
     ],
     "data": {
@@ -242,12 +247,10 @@
       "городське": 100.0,
       "новогородецьке": 33.3,
       "продубіївка": 33.3,
-      "миропіль": 10.2,
       "старочуднівська гута": 41.7,
       "жадьки": 7.1,
       "браженка": 100.0,
       "селець": 100.0,
-      "дриглів": 30.0,
       "баранівка": 99.4,
       "табори": 100.0,
       "стара гута": 100.0,
@@ -261,7 +264,6 @@
       "будисько": 100.0,
       "середня": 100.0,
       "йосипівка": 100.0,
-      "звягель": 2.0,
       "овруч": 3.0,
       "ігнатпіль": 5.4,
       "недашки": 73.9,
