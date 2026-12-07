@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T12:16:40.413603+00:00",
+  "updated_at": "2026-12-07T12:34:46.813767+00:00",
   "data": {
     "пилиповичі": 20.8,
     "болярка": 80.0,
@@ -120,12 +120,12 @@
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-07T12:16:40.413581+00:00",
+    "updated_at": "2026-12-07T12:34:46.813740+00:00",
     "summary": {
-      "off_percent": 4.8,
-      "off_streets": 969,
+      "off_percent": 4.6,
+      "off_streets": 926,
       "total_streets": 20239,
-      "off_settlements": 84
+      "off_settlements": 82
     },
     "raions": [
       {
@@ -157,18 +157,18 @@
         "off_settlements_percent": 14.0
       },
       {
-        "name": "Житомирський",
-        "off_percent": 6.5,
-        "off_streets": 182,
-        "off_settlements": 9,
-        "off_settlements_percent": 10.6
-      },
-      {
         "name": "Олевський",
         "off_percent": 5.1,
         "off_streets": 45,
         "off_settlements": 6,
         "off_settlements_percent": 9.8
+      },
+      {
+        "name": "Житомирський",
+        "off_percent": 5.0,
+        "off_streets": 139,
+        "off_settlements": 7,
+        "off_settlements_percent": 8.2
       },
       {
         "name": "Малинський",
@@ -224,10 +224,8 @@
       "городище": 25.0,
       "грабівка": 83.3,
       "зарічани": 23.7,
-      "житомир": 8.9,
-      "оліївка": 44.7,
-      "піщанка": 100.0,
-      "світин": 11.8,
+      "житомир": 8.8,
+      "оліївка": 9.4,
       "кам'янка": 24.4,
       "довжик": 10.2,
       "коростишів": 51.6,
