@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T15:52:45.882138+00:00",
+  "updated_at": "2026-12-07T16:10:43.217795+00:00",
   "data": {
     "бурківці": 20.0,
     "вільшанка": 41.7,
@@ -13,9 +13,6 @@
     "кілки": 12.5,
     "ясопіль": 100.0,
     "м'ясківка": 100.0,
-    "звягель": 9.6,
-    "дідовичі": 5.6,
-    "наталівка": 10.0,
     "болярка": 80.0,
     "михайлівка": 26.3,
     "осни": 50.0,
@@ -98,10 +95,10 @@
     "рокитне": 100.0
   },
   "summary": {
-    "off_percent": 5.2,
-    "off_streets": 1046,
+    "off_percent": 4.9,
+    "off_streets": 998,
     "total_streets": 20239,
-    "off_settlements": 99
+    "off_settlements": 96
   },
   "raions": [
     {
@@ -126,13 +123,6 @@
       "off_settlements_percent": 12.7
     },
     {
-      "name": "Звягельський",
-      "off_percent": 1.9,
-      "off_streets": 48,
-      "off_settlements": 3,
-      "off_settlements_percent": 1.4
-    },
-    {
       "name": "Овруцький",
       "off_percent": 0.1,
       "off_streets": 2,
@@ -141,7 +131,7 @@
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-07T15:52:45.882122+00:00",
+    "updated_at": "2026-12-07T16:10:43.217777+00:00",
     "summary": {
       "off_percent": 0.0,
       "off_streets": 0,
