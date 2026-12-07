@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T11:04:42.753514+00:00",
+  "updated_at": "2026-12-07T11:22:44.517840+00:00",
   "data": {
     "пилиповичі": 20.8
   },
@@ -19,12 +19,12 @@
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-07T11:04:42.753488+00:00",
+    "updated_at": "2026-12-07T11:22:44.517817+00:00",
     "summary": {
-      "off_percent": 5.0,
-      "off_streets": 1006,
+      "off_percent": 4.9,
+      "off_streets": 993,
       "total_streets": 20239,
-      "off_settlements": 91
+      "off_settlements": 88
     },
     "raions": [
       {
@@ -98,13 +98,6 @@
         "off_settlements_percent": 3.3
       },
       {
-        "name": "Попільнянський",
-        "off_percent": 0.9,
-        "off_streets": 13,
-        "off_settlements": 3,
-        "off_settlements_percent": 3.3
-      },
-      {
         "name": "Овруцький",
         "off_percent": 0.4,
         "off_streets": 8,
@@ -127,8 +120,6 @@
       }
     ],
     "data": {
-      "ружин": 15.4,
-      "королівка": 50.0,
       "грабівка": 83.3,
       "зарічани": 23.7,
       "житомир": 8.9,
