@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T14:22:57.738352+00:00",
+  "updated_at": "2026-12-07T14:40:56.541657+00:00",
   "data": {
     "бурківці": 20.0,
     "вільшанка": 41.7,
@@ -131,12 +131,12 @@
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-07T14:22:57.738330+00:00",
+    "updated_at": "2026-12-07T14:40:56.541635+00:00",
     "summary": {
-      "off_percent": 3.7,
-      "off_streets": 739,
+      "off_percent": 3.6,
+      "off_streets": 734,
       "total_streets": 20239,
-      "off_settlements": 68
+      "off_settlements": 67
     },
     "raions": [
       {
@@ -189,13 +189,6 @@
         "off_settlements_percent": 3.3
       },
       {
-        "name": "Романівський",
-        "off_percent": 0.9,
-        "off_streets": 5,
-        "off_settlements": 1,
-        "off_settlements_percent": 1.7
-      },
-      {
         "name": "Овруцький",
         "off_percent": 0.4,
         "off_streets": 8,
@@ -237,7 +230,6 @@
       "городське": 100.0,
       "новогородецьке": 33.3,
       "продубіївка": 33.3,
-      "старочуднівська гута": 41.7,
       "жадьки": 7.1,
       "браженка": 100.0,
       "селець": 100.0,
