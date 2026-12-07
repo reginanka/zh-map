@@ -1,41 +1,14 @@
 {
-  "updated_at": "2026-12-07T20:22:40.320321+00:00",
-  "data": {
-    "степок": 27.8,
-    "іванопіль": 100.0,
-    "жеребки": 76.9,
-    "польова слобідка": 100.0,
-    "медведиха": 100.0,
-    "дібрівка": 60.0,
-    "мала волиця": 100.0,
-    "галіївка": 50.0,
-    "андріяшівка": 8.3,
-    "буряки": 100.0
-  },
+  "updated_at": "2026-12-07T20:40:42.821076+00:00",
+  "data": {},
   "summary": {
-    "off_percent": 0.4,
-    "off_streets": 85,
+    "off_percent": 0.0,
+    "off_streets": 0,
     "total_streets": 20239,
-    "off_settlements": 11
+    "off_settlements": 0
   },
-  "raions": [
-    {
-      "name": "Чуднівський",
-      "off_percent": 10.3,
-      "off_streets": 73,
-      "off_settlements": 9,
-      "off_settlements_percent": 15.0
-    },
-    {
-      "name": "Бердичівський",
-      "off_percent": 1.0,
-      "off_streets": 12,
-      "off_settlements": 2,
-      "off_settlements_percent": 3.2
-    }
-  ],
   "repairs": {
-    "updated_at": "2026-12-07T20:22:40.320302+00:00",
+    "updated_at": "2026-12-07T20:40:42.821056+00:00",
     "summary": {
       "off_percent": 0.0,
       "off_streets": 0,
