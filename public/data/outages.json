@@ -1,36 +1,14 @@
 {
-  "updated_at": "2026-12-07T18:16:42.343746+00:00",
-  "data": {
-    "бурківці": 20.0,
-    "вільшанка": 41.7,
-    "галіївка": 75.0,
-    "бейзимівка": 100.0,
-    "карпівці": 81.8,
-    "троща": 100.0,
-    "волосівка": 100.0,
-    "бабушки": 94.1,
-    "дацьки": 100.0,
-    "кілки": 12.5,
-    "ясопіль": 100.0,
-    "м'ясківка": 100.0
-  },
+  "updated_at": "2026-12-07T18:34:51.068975+00:00",
+  "data": {},
   "summary": {
-    "off_percent": 0.5,
-    "off_streets": 96,
+    "off_percent": 0.0,
+    "off_streets": 0,
     "total_streets": 20239,
-    "off_settlements": 12
+    "off_settlements": 0
   },
-  "raions": [
-    {
-      "name": "Чуднівський",
-      "off_percent": 13.6,
-      "off_streets": 96,
-      "off_settlements": 12,
-      "off_settlements_percent": 20.0
-    }
-  ],
   "repairs": {
-    "updated_at": "2026-12-07T18:16:42.343726+00:00",
+    "updated_at": "2026-12-07T18:34:51.068955+00:00",
     "summary": {
       "off_percent": 0.0,
       "off_streets": 0,
