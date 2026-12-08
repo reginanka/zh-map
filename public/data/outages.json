@@ -1,9 +1,8 @@
 {
-  "updated_at": "2026-12-08T21:22:21.329873+00:00",
+  "updated_at": "2026-12-08T21:45:06.550182+00:00",
   "data": {
-    "станишівка": 73.2,
+    "станишівка": 25.4,
     "піски": 46.4,
-    "слобода-селець": 72.7,
     "шатрище": 83.3,
     "ходаки": 100.0,
     "горбачі": 100.0,
@@ -21,10 +20,10 @@
     "красилівка": 100.0
   },
   "summary": {
-    "off_percent": 1.1,
-    "off_streets": 224,
+    "off_percent": 0.9,
+    "off_streets": 182,
     "total_streets": 20239,
-    "off_settlements": 19
+    "off_settlements": 18
   },
   "raions": [
     {
@@ -36,10 +35,10 @@
     },
     {
       "name": "Житомирський",
-      "off_percent": 2.6,
-      "off_streets": 73,
-      "off_settlements": 4,
-      "off_settlements_percent": 4.7
+      "off_percent": 1.1,
+      "off_streets": 31,
+      "off_settlements": 3,
+      "off_settlements_percent": 3.5
     },
     {
       "name": "Овруцький",
@@ -50,7 +49,7 @@
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-08T21:22:21.329853+00:00",
+    "updated_at": "2026-12-08T21:45:06.550164+00:00",
     "summary": {
       "off_percent": 1.7,
       "off_streets": 354,
