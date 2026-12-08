@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T13:28:46.459718+00:00",
+  "updated_at": "2026-12-08T13:46:47.011454+00:00",
   "data": {
     "бердичів": 32.1,
     "семенівка": 14.3,
@@ -347,12 +347,12 @@
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-08T13:28:46.459696+00:00",
+    "updated_at": "2026-12-08T13:46:47.011434+00:00",
     "summary": {
       "off_percent": 3.2,
-      "off_streets": 655,
+      "off_streets": 646,
       "total_streets": 20239,
-      "off_settlements": 78
+      "off_settlements": 76
     },
     "raions": [
       {
@@ -398,13 +398,6 @@
         "off_settlements_percent": 3.8
       },
       {
-        "name": "Любарський",
-        "off_percent": 1.4,
-        "off_streets": 9,
-        "off_settlements": 2,
-        "off_settlements_percent": 4.3
-      },
-      {
         "name": "Брусилівський",
         "off_percent": 1.1,
         "off_streets": 4,
@@ -446,7 +439,6 @@
       "кам'янка": 24.4,
       "довжик": 12.2,
       "грабівка": 83.3,
-      "мала деревичка": 72.7,
       "біла криниця": 78.6,
       "городчин": 100.0,
       "миропіль": 8.5,
