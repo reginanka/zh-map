@@ -1,7 +1,10 @@
 {
-  "updated_at": "2026-12-08T11:04:44.522570+00:00",
+  "updated_at": "2026-12-08T11:22:43.381358+00:00",
   "data": {
-    "бердичів": 0.2,
+    "бердичів": 25.7,
+    "семенівка": 14.3,
+    "великі низгірці": 7.7,
+    "іванківці": 12.5,
     "лісове": 100.0,
     "невідомо": 100.0,
     "житомир": 12.3,
@@ -260,10 +263,10 @@
     "видень": 100.0
   },
   "summary": {
-    "off_percent": 16.8,
-    "off_streets": 3394,
+    "off_percent": 17.3,
+    "off_streets": 3506,
     "total_streets": 20239,
-    "off_settlements": 290
+    "off_settlements": 292
   },
   "raions": [
     {
@@ -302,6 +305,13 @@
       "off_settlements_percent": 36.1
     },
     {
+      "name": "Бердичівський",
+      "off_percent": 9.9,
+      "off_streets": 114,
+      "off_settlements": 4,
+      "off_settlements_percent": 6.3
+    },
+    {
       "name": "Житомирський",
       "off_percent": 5.7,
       "off_streets": 158,
@@ -330,13 +340,6 @@
       "off_settlements_percent": 3.3
     },
     {
-      "name": "Бердичівський",
-      "off_percent": 0.2,
-      "off_streets": 2,
-      "off_settlements": 2,
-      "off_settlements_percent": 3.2
-    },
-    {
       "name": "Хорошівський",
       "off_percent": 0.2,
       "off_streets": 1,
@@ -345,7 +348,7 @@
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-08T11:04:44.522544+00:00",
+    "updated_at": "2026-12-08T11:22:43.381332+00:00",
     "summary": {
       "off_percent": 3.4,
       "off_streets": 684,
