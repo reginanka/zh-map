@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T14:40:56.565754+00:00",
+  "updated_at": "2026-12-08T14:58:42.253845+00:00",
   "data": {
     "бердичів": 32.1,
     "семенівка": 14.3,
@@ -250,14 +250,15 @@
     "вересна": 100.0,
     "забара": 100.0,
     "шатрище": 8.3,
-    "коростень": 53.6,
-    "хотинівка": 6.7
+    "коростень": 66.1,
+    "хотинівка": 6.7,
+    "поліське": 5.6
   },
   "summary": {
-    "off_percent": 16.9,
-    "off_streets": 3430,
+    "off_percent": 17.2,
+    "off_streets": 3474,
     "total_streets": 20239,
-    "off_settlements": 279
+    "off_settlements": 280
   },
   "raions": [
     {
@@ -304,10 +305,10 @@
     },
     {
       "name": "Коростенський",
-      "off_percent": 11.0,
-      "off_streets": 187,
-      "off_settlements": 3,
-      "off_settlements_percent": 2.1
+      "off_percent": 13.6,
+      "off_streets": 231,
+      "off_settlements": 4,
+      "off_settlements_percent": 2.8
     },
     {
       "name": "Романівський",
@@ -339,12 +340,12 @@
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-08T14:40:56.565735+00:00",
+    "updated_at": "2026-12-08T14:58:42.253825+00:00",
     "summary": {
-      "off_percent": 2.9,
-      "off_streets": 584,
+      "off_percent": 2.8,
+      "off_streets": 567,
       "total_streets": 20239,
-      "off_settlements": 71
+      "off_settlements": 67
     },
     "raions": [
       {
@@ -374,13 +375,6 @@
         "off_streets": 70,
         "off_settlements": 6,
         "off_settlements_percent": 7.1
-      },
-      {
-        "name": "Малинський",
-        "off_percent": 1.5,
-        "off_streets": 17,
-        "off_settlements": 4,
-        "off_settlements_percent": 3.8
       },
       {
         "name": "Радомишльський",
@@ -444,10 +438,6 @@
       "червоносілка": 50.0,
       "ігнатпіль": 5.4,
       "овруч": 3.0,
-      "новобратське": 15.4,
-      "шевченкове": 100.0,
-      "тишів": 100.0,
-      "чоповичі": 5.4,
       "житомир": 4.0,
       "кам'янка": 24.4,
       "довжик": 12.2,
