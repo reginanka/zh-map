@@ -1,25 +1,15 @@
 {
-  "updated_at": "2026-12-08T03:52:36.394011+00:00",
+  "updated_at": "2026-12-08T04:10:41.255998+00:00",
   "data": {
-    "соловіївка": 5.6,
-    "михайлівка": 26.3,
-    "млинок": 100.0,
-    "покровське": 100.0
+    "соловіївка": 5.6
   },
   "summary": {
-    "off_percent": 0.1,
-    "off_streets": 20,
+    "off_percent": 0.0,
+    "off_streets": 1,
     "total_streets": 20239,
-    "off_settlements": 5
+    "off_settlements": 1
   },
   "raions": [
-    {
-      "name": "Олевський",
-      "off_percent": 2.1,
-      "off_streets": 19,
-      "off_settlements": 4,
-      "off_settlements_percent": 6.6
-    },
     {
       "name": "Брусилівський",
       "off_percent": 0.3,
@@ -29,7 +19,7 @@
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-08T03:52:36.393990+00:00",
+    "updated_at": "2026-12-08T04:10:41.255980+00:00",
     "summary": {
       "off_percent": 0.0,
       "off_streets": 0,
