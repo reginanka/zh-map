@@ -1,26 +1,25 @@
 {
-  "updated_at": "2026-12-08T22:46:37.124977+00:00",
+  "updated_at": "2026-12-08T23:04:40.047698+00:00",
   "data": {
-    "станишівка": 25.4,
     "житомир": 5.1,
-    "піски": 46.4,
+    "піски": 39.3,
     "нові велідники": 6.7,
     "прибитки": 100.0,
     "красилівка": 100.0
   },
   "summary": {
-    "off_percent": 0.5,
-    "off_streets": 100,
+    "off_percent": 0.4,
+    "off_streets": 80,
     "total_streets": 20239,
-    "off_settlements": 7
+    "off_settlements": 6
   },
   "raions": [
     {
       "name": "Житомирський",
-      "off_percent": 2.9,
-      "off_streets": 82,
-      "off_settlements": 4,
-      "off_settlements_percent": 4.7
+      "off_percent": 2.2,
+      "off_streets": 62,
+      "off_settlements": 3,
+      "off_settlements_percent": 3.5
     },
     {
       "name": "Овруцький",
@@ -31,7 +30,7 @@
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-08T22:46:37.124960+00:00",
+    "updated_at": "2026-12-08T23:04:40.047680+00:00",
     "summary": {
       "off_percent": 0.0,
       "off_streets": 0,
