@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T16:28:46.064739+00:00",
+  "updated_at": "2026-12-08T16:46:39.000082+00:00",
   "data": {
     "бердичів": 41.7,
     "романівка": 17.6,
@@ -94,15 +94,20 @@
     "лісна рудня": 100.0,
     "борятин": 100.0,
     "іванівщина": 100.0,
-    "коростень": 37.1,
-    "хотинівка": 6.7,
+    "звягель": 16.6,
+    "кущове": 42.9,
+    "чижівка": 89.5,
+    "вишківка": 100.0,
+    "нова романівка": 7.7,
+    "івашківка": 14.3,
+    "коростень": 20.9,
     "поліське": 5.6
   },
   "summary": {
-    "off_percent": 5.9,
-    "off_streets": 1193,
+    "off_percent": 6.1,
+    "off_streets": 1238,
     "total_streets": 20239,
-    "off_settlements": 104
+    "off_settlements": 109
   },
   "raions": [
     {
@@ -135,10 +140,17 @@
     },
     {
       "name": "Коростенський",
-      "off_percent": 7.7,
-      "off_streets": 130,
-      "off_settlements": 3,
-      "off_settlements_percent": 2.1
+      "off_percent": 4.3,
+      "off_streets": 73,
+      "off_settlements": 2,
+      "off_settlements_percent": 1.4
+    },
+    {
+      "name": "Звягельський",
+      "off_percent": 4.1,
+      "off_streets": 102,
+      "off_settlements": 6,
+      "off_settlements_percent": 2.7
     },
     {
       "name": "Романівський",
@@ -156,7 +168,7 @@
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-08T16:28:46.064722+00:00",
+    "updated_at": "2026-12-08T16:46:39.000065+00:00",
     "summary": {
       "off_percent": 0.0,
       "off_streets": 0,
