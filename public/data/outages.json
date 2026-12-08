@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T18:53:38.084863+00:00",
+  "updated_at": "2026-12-08T19:10:39.769691+00:00",
   "data": {
     "бердичів": 32.1,
     "семенівка": 14.3,
@@ -39,19 +39,18 @@
     "бехи": 66.7,
     "мала зубівщина": 6.2,
     "зубівщина": 100.0,
-    "коростень": 27.0,
+    "коростень": 8.1,
     "вороневе": 100.0,
     "грозине": 100.0,
     "немирівка": 100.0,
     "купеч": 100.0,
-    "поліське": 5.6,
     "сингаї": 100.0
   },
   "summary": {
-    "off_percent": 3.3,
-    "off_streets": 660,
+    "off_percent": 2.9,
+    "off_streets": 594,
     "total_streets": 20239,
-    "off_settlements": 48
+    "off_settlements": 47
   },
   "raions": [
     {
@@ -70,14 +69,14 @@
     },
     {
       "name": "Коростенський",
-      "off_percent": 11.7,
-      "off_streets": 199,
-      "off_settlements": 13,
-      "off_settlements_percent": 9.2
+      "off_percent": 7.9,
+      "off_streets": 133,
+      "off_settlements": 12,
+      "off_settlements_percent": 8.5
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-08T18:53:38.084847+00:00",
+    "updated_at": "2026-12-08T19:10:39.769672+00:00",
     "summary": {
       "off_percent": 0.0,
       "off_streets": 0,
