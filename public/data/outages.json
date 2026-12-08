@@ -1,15 +1,36 @@
 {
-  "updated_at": "2026-12-08T04:10:41.255998+00:00",
+  "updated_at": "2026-12-08T04:28:36.838897+00:00",
   "data": {
-    "соловіївка": 5.6
+    "соловіївка": 5.6,
+    "коростень": 1.2,
+    "хотинівка": 6.7,
+    "іскорость": 87.5,
+    "купеч": 25.0,
+    "михайлівка": 26.3,
+    "млинок": 100.0,
+    "покровське": 100.0
   },
   "summary": {
-    "off_percent": 0.0,
-    "off_streets": 1,
+    "off_percent": 0.2,
+    "off_streets": 33,
     "total_streets": 20239,
-    "off_settlements": 1
+    "off_settlements": 9
   },
   "raions": [
+    {
+      "name": "Олевський",
+      "off_percent": 2.1,
+      "off_streets": 19,
+      "off_settlements": 4,
+      "off_settlements_percent": 6.6
+    },
+    {
+      "name": "Коростенський",
+      "off_percent": 0.8,
+      "off_streets": 13,
+      "off_settlements": 4,
+      "off_settlements_percent": 2.8
+    },
     {
       "name": "Брусилівський",
       "off_percent": 0.3,
@@ -19,7 +40,7 @@
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-08T04:10:41.255980+00:00",
+    "updated_at": "2026-12-08T04:28:36.838877+00:00",
     "summary": {
       "off_percent": 0.0,
       "off_streets": 0,
