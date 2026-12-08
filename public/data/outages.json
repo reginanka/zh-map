@@ -1,9 +1,6 @@
 {
-  "updated_at": "2026-12-08T19:46:54.997982+00:00",
+  "updated_at": "2026-12-08T20:04:41.946909+00:00",
   "data": {
-    "бердичів": 32.1,
-    "семенівка": 14.3,
-    "іванківці": 12.5,
     "мар'янівка": 66.7,
     "забілоччя": 50.0,
     "ставки": 100.0,
@@ -44,13 +41,16 @@
     "грозине": 100.0,
     "немирівка": 100.0,
     "купеч": 100.0,
-    "сингаї": 100.0
+    "сингаї": 100.0,
+    "нові велідники": 6.7,
+    "прибитки": 100.0,
+    "красилівка": 100.0
   },
   "summary": {
-    "off_percent": 2.9,
-    "off_streets": 594,
+    "off_percent": 2.3,
+    "off_streets": 472,
     "total_streets": 20239,
-    "off_settlements": 47
+    "off_settlements": 46
   },
   "raions": [
     {
@@ -61,22 +61,22 @@
       "off_settlements_percent": 39.2
     },
     {
-      "name": "Бердичівський",
-      "off_percent": 12.2,
-      "off_streets": 140,
-      "off_settlements": 4,
-      "off_settlements_percent": 6.3
-    },
-    {
       "name": "Коростенський",
       "off_percent": 7.9,
       "off_streets": 133,
       "off_settlements": 12,
       "off_settlements_percent": 8.5
+    },
+    {
+      "name": "Овруцький",
+      "off_percent": 0.9,
+      "off_streets": 18,
+      "off_settlements": 3,
+      "off_settlements_percent": 1.6
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-08T19:46:54.997961+00:00",
+    "updated_at": "2026-12-08T20:04:41.946888+00:00",
     "summary": {
       "off_percent": 1.7,
       "off_streets": 354,
