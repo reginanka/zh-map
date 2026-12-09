@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T14:04:45.033558+00:00",
+  "updated_at": "2026-12-09T14:22:45.065048+00:00",
   "data": {
     "березівка": 8.5,
     "дениші": 5.7,
@@ -84,10 +84,10 @@
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-09T14:04:45.033536+00:00",
+    "updated_at": "2026-12-09T14:22:45.065026+00:00",
     "summary": {
       "off_percent": 4.1,
-      "off_streets": 835,
+      "off_streets": 832,
       "total_streets": 20239,
       "off_settlements": 89
     },
@@ -142,13 +142,6 @@
         "off_settlements_percent": 2.7
       },
       {
-        "name": "Романівський",
-        "off_percent": 0.9,
-        "off_streets": 5,
-        "off_settlements": 1,
-        "off_settlements_percent": 1.7
-      },
-      {
         "name": "Овруцький",
         "off_percent": 0.4,
         "off_streets": 8,
@@ -166,6 +159,13 @@
         "name": "Чуднівський",
         "off_percent": 0.4,
         "off_streets": 3,
+        "off_settlements": 1,
+        "off_settlements_percent": 1.7
+      },
+      {
+        "name": "Романівський",
+        "off_percent": 0.4,
+        "off_streets": 2,
         "off_settlements": 1,
         "off_settlements_percent": 1.7
       },
@@ -237,7 +237,6 @@
       "новогородецьке": 33.3,
       "продубіївка": 33.3,
       "королівка": 50.0,
-      "миропіль": 8.5,
       "жадьки": 7.1,
       "браженка": 100.0,
       "селець": 100.0,
