@@ -1,7 +1,6 @@
 {
-  "updated_at": "2026-12-09T15:16:44.230043+00:00",
+  "updated_at": "2026-12-09T15:34:44.775033+00:00",
   "data": {
-    "житомир": 0.2,
     "звягель": 0.2,
     "городниця": 100.0,
     "жолобне": 6.7,
@@ -51,9 +50,9 @@
   },
   "summary": {
     "off_percent": 1.8,
-    "off_streets": 374,
+    "off_streets": 372,
     "total_streets": 20239,
-    "off_settlements": 50
+    "off_settlements": 49
   },
   "raions": [
     {
@@ -69,17 +68,10 @@
       "off_streets": 18,
       "off_settlements": 3,
       "off_settlements_percent": 1.6
-    },
-    {
-      "name": "Житомирський",
-      "off_percent": 0.1,
-      "off_streets": 2,
-      "off_settlements": 1,
-      "off_settlements_percent": 1.2
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-09T15:16:44.230024+00:00",
+    "updated_at": "2026-12-09T15:34:44.775015+00:00",
     "summary": {
       "off_percent": 0.0,
       "off_streets": 0,
