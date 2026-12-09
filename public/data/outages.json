@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T05:04:49.472987+00:00",
+  "updated_at": "2026-12-09T05:22:38.978780+00:00",
   "data": {
     "березівка": 8.5,
     "дениші": 5.7,
@@ -7,6 +7,10 @@
     "буки": 87.5,
     "тригір'я": 81.8,
     "богданівка": 100.0,
+    "малин": 1.0,
+    "ворсівка": 100.0,
+    "королівка": 100.0,
+    "рудня-городищенська": 25.0,
     "привітне": 100.0,
     "будо-вороб'ї": 100.0,
     "клітня": 100.0,
@@ -16,25 +20,25 @@
     "красилівка": 100.0
   },
   "summary": {
-    "off_percent": 0.4,
-    "off_streets": 78,
+    "off_percent": 0.5,
+    "off_streets": 97,
     "total_streets": 20239,
-    "off_settlements": 14
+    "off_settlements": 18
   },
   "raions": [
+    {
+      "name": "Малинський",
+      "off_percent": 3.2,
+      "off_streets": 36,
+      "off_settlements": 8,
+      "off_settlements_percent": 7.7
+    },
     {
       "name": "Житомирський",
       "off_percent": 1.5,
       "off_streets": 43,
       "off_settlements": 7,
       "off_settlements_percent": 8.2
-    },
-    {
-      "name": "Малинський",
-      "off_percent": 1.5,
-      "off_streets": 17,
-      "off_settlements": 4,
-      "off_settlements_percent": 3.8
     },
     {
       "name": "Овруцький",
@@ -45,7 +49,7 @@
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-09T05:04:49.472967+00:00",
+    "updated_at": "2026-12-09T05:22:38.978760+00:00",
     "summary": {
       "off_percent": 0.0,
       "off_streets": 9,
