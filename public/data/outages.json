@@ -1,16 +1,27 @@
 {
-  "updated_at": "2026-12-09T18:52:42.394032+00:00",
+  "updated_at": "2026-12-09T19:10:45.462676+00:00",
   "data": {
     "тетерівка": 75.9,
-    "житомир": 0.3
+    "житомир": 0.3,
+    "велика горбаша": 16.7,
+    "троковичі": 100.0,
+    "некраші": 100.0,
+    "мала горбаша": 100.0
   },
   "summary": {
-    "off_percent": 0.4,
-    "off_streets": 86,
+    "off_percent": 0.7,
+    "off_streets": 134,
     "total_streets": 20239,
-    "off_settlements": 3
+    "off_settlements": 7
   },
   "raions": [
+    {
+      "name": "Черняхівський",
+      "off_percent": 6.4,
+      "off_streets": 48,
+      "off_settlements": 4,
+      "off_settlements_percent": 7.0
+    },
     {
       "name": "Житомирський",
       "off_percent": 3.1,
@@ -20,7 +31,7 @@
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-09T18:52:42.394015+00:00",
+    "updated_at": "2026-12-09T19:10:45.462659+00:00",
     "summary": {
       "off_percent": 0.0,
       "off_streets": 0,
