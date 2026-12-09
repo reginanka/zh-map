@@ -1,32 +1,29 @@
 {
-  "updated_at": "2026-12-09T03:16:38.628477+00:00",
+  "updated_at": "2026-12-09T03:34:43.138753+00:00",
   "data": {
     "березівка": 8.5,
-    "дениші": 65.7,
+    "дениші": 5.7,
     "піски": 39.3,
-    "буки": 93.8,
+    "буки": 87.5,
     "тригір'я": 81.8,
-    "улянівка": 6.7,
-    "рудня-пошта": 11.1,
     "богданівка": 100.0,
-    "михайлівка": 100.0,
     "нові велідники": 6.7,
     "прибитки": 100.0,
     "красилівка": 100.0
   },
   "summary": {
-    "off_percent": 0.5,
-    "off_streets": 95,
+    "off_percent": 0.3,
+    "off_streets": 61,
     "total_streets": 20239,
-    "off_settlements": 13
+    "off_settlements": 10
   },
   "raions": [
     {
       "name": "Житомирський",
-      "off_percent": 2.8,
-      "off_streets": 77,
-      "off_settlements": 10,
-      "off_settlements_percent": 11.8
+      "off_percent": 1.5,
+      "off_streets": 43,
+      "off_settlements": 7,
+      "off_settlements_percent": 8.2
     },
     {
       "name": "Овруцький",
@@ -37,7 +34,7 @@
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-09T03:16:38.628458+00:00",
+    "updated_at": "2026-12-09T03:34:43.138735+00:00",
     "summary": {
       "off_percent": 0.0,
       "off_streets": 0,
