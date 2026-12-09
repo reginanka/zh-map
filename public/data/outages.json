@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T04:46:39.778546+00:00",
+  "updated_at": "2026-12-09T05:04:49.472987+00:00",
   "data": {
     "березівка": 8.5,
     "дениші": 5.7,
@@ -45,14 +45,24 @@
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-09T04:46:39.778527+00:00",
+    "updated_at": "2026-12-09T05:04:49.472967+00:00",
     "summary": {
       "off_percent": 0.0,
-      "off_streets": 0,
+      "off_streets": 9,
       "total_streets": 20239,
-      "off_settlements": 0
+      "off_settlements": 2
     },
-    "raions": [],
-    "data": {}
+    "raions": [
+      {
+        "name": "Любарський",
+        "off_percent": 1.4,
+        "off_streets": 9,
+        "off_settlements": 2,
+        "off_settlements_percent": 4.3
+      }
+    ],
+    "data": {
+      "мала деревичка": 72.7
+    }
   }
 }
