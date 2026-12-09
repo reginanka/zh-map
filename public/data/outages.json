@@ -1,26 +1,26 @@
 {
-  "updated_at": "2026-12-09T18:16:47.132577+00:00",
+  "updated_at": "2026-12-09T18:34:50.118904+00:00",
   "data": {
     "тетерівка": 75.9,
     "житомир": 0.3
   },
   "summary": {
     "off_percent": 0.4,
-    "off_streets": 90,
+    "off_streets": 86,
     "total_streets": 20239,
-    "off_settlements": 4
+    "off_settlements": 3
   },
   "raions": [
     {
       "name": "Житомирський",
-      "off_percent": 3.2,
-      "off_streets": 90,
-      "off_settlements": 4,
-      "off_settlements_percent": 4.7
+      "off_percent": 3.1,
+      "off_streets": 86,
+      "off_settlements": 3,
+      "off_settlements_percent": 3.5
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-09T18:16:47.132559+00:00",
+    "updated_at": "2026-12-09T18:34:50.118891+00:00",
     "summary": {
       "off_percent": 0.0,
       "off_streets": 0,
