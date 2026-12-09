@@ -1,12 +1,7 @@
 {
-  "updated_at": "2026-12-09T14:58:44.306464+00:00",
+  "updated_at": "2026-12-09T15:16:44.230043+00:00",
   "data": {
-    "березівка": 8.5,
-    "дениші": 5.7,
-    "піски": 39.3,
-    "буки": 87.5,
-    "тригір'я": 81.8,
-    "богданівка": 100.0,
+    "житомир": 0.2,
     "звягель": 0.2,
     "городниця": 100.0,
     "жолобне": 6.7,
@@ -55,10 +50,10 @@
     "прибитки": 100.0
   },
   "summary": {
-    "off_percent": 2.1,
-    "off_streets": 415,
+    "off_percent": 1.8,
+    "off_streets": 374,
     "total_streets": 20239,
-    "off_settlements": 56
+    "off_settlements": 50
   },
   "raions": [
     {
@@ -69,170 +64,29 @@
       "off_settlements_percent": 20.8
     },
     {
-      "name": "Житомирський",
-      "off_percent": 1.5,
-      "off_streets": 43,
-      "off_settlements": 7,
-      "off_settlements_percent": 8.2
-    },
-    {
       "name": "Овруцький",
       "off_percent": 0.9,
       "off_streets": 18,
       "off_settlements": 3,
       "off_settlements_percent": 1.6
+    },
+    {
+      "name": "Житомирський",
+      "off_percent": 0.1,
+      "off_streets": 2,
+      "off_settlements": 1,
+      "off_settlements_percent": 1.2
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-09T14:58:44.306443+00:00",
+    "updated_at": "2026-12-09T15:16:44.230024+00:00",
     "summary": {
-      "off_percent": 3.0,
-      "off_streets": 603,
+      "off_percent": 0.0,
+      "off_streets": 0,
       "total_streets": 20239,
-      "off_settlements": 64
+      "off_settlements": 0
     },
-    "raions": [
-      {
-        "name": "Брусилівський",
-        "off_percent": 14.8,
-        "off_streets": 53,
-        "off_settlements": 11,
-        "off_settlements_percent": 36.7
-      },
-      {
-        "name": "Радомишльський",
-        "off_percent": 14.2,
-        "off_streets": 103,
-        "off_settlements": 2,
-        "off_settlements_percent": 2.5
-      },
-      {
-        "name": "Житомирський",
-        "off_percent": 11.0,
-        "off_streets": 305,
-        "off_settlements": 25,
-        "off_settlements_percent": 29.4
-      },
-      {
-        "name": "Олевський",
-        "off_percent": 3.3,
-        "off_streets": 29,
-        "off_settlements": 8,
-        "off_settlements_percent": 13.1
-      },
-      {
-        "name": "Черняхівський",
-        "off_percent": 3.0,
-        "off_streets": 23,
-        "off_settlements": 4,
-        "off_settlements_percent": 7.0
-      },
-      {
-        "name": "Звягельський",
-        "off_percent": 2.3,
-        "off_streets": 58,
-        "off_settlements": 6,
-        "off_settlements_percent": 2.7
-      },
-      {
-        "name": "Коростишівський",
-        "off_percent": 2.1,
-        "off_streets": 12,
-        "off_settlements": 1,
-        "off_settlements_percent": 1.7
-      },
-      {
-        "name": "Овруцький",
-        "off_percent": 0.4,
-        "off_streets": 8,
-        "off_settlements": 2,
-        "off_settlements_percent": 1.1
-      },
-      {
-        "name": "Попільнянський",
-        "off_percent": 0.4,
-        "off_streets": 5,
-        "off_settlements": 2,
-        "off_settlements_percent": 2.2
-      },
-      {
-        "name": "Чуднівський",
-        "off_percent": 0.4,
-        "off_streets": 3,
-        "off_settlements": 1,
-        "off_settlements_percent": 1.7
-      },
-      {
-        "name": "Романівський",
-        "off_percent": 0.4,
-        "off_streets": 2,
-        "off_settlements": 1,
-        "off_settlements_percent": 1.7
-      },
-      {
-        "name": "Малинський",
-        "off_percent": 0.2,
-        "off_streets": 2,
-        "off_settlements": 1,
-        "off_settlements_percent": 1.0
-      }
-    ],
-    "data": {
-      "брусилів": 14.4,
-      "містечко": 100.0,
-      "костівці": 100.0,
-      "ковганівка": 100.0,
-      "високе": 5.9,
-      "ставище": 11.1,
-      "йосипівка": 14.3,
-      "старицьке": 50.0,
-      "яструбенька": 33.3,
-      "яструбна": 100.0,
-      "лазарівка": 100.0,
-      "королівка": 50.0,
-      "жадьки": 7.1,
-      "браженка": 100.0,
-      "селець": 100.0,
-      "рудня": 20.0,
-      "студениця": 80.0,
-      "оліївка": 9.4,
-      "улянівка": 100.0,
-      "житомир": 3.9,
-      "кам'янка": 24.4,
-      "барашівка": 95.7,
-      "глибочиця": 75.3,
-      "калинівка": 100.0,
-      "троянів": 48.9,
-      "зарічани": 23.7,
-      "іванівка": 21.2,
-      "невідомо": 100.0,
-      "заможне": 100.0,
-      "вертокиївка": 73.3,
-      "рудня-пошта": 11.1,
-      "вереси": 11.8,
-      "старошийка": 92.3,
-      "бондарці": 100.0,
-      "давидівка": 39.1,
-      "довжик": 12.2,
-      "радомишль": 55.4,
-      "лутівка": 7.1,
-      "івашківка": 71.4,
-      "броницька гута": 94.4,
-      "звягель": 4.8,
-      "брониця": 100.0,
-      "прихід": 100.0,
-      "федорівка": 28.0,
-      "рудня-перганська": 100.0,
-      "кишин": 16.2,
-      "устинівка": 26.7,
-      "юрове": 44.4,
-      "рудня-хочинська": 100.0,
-      "хочине": 15.4,
-      "перга": 100.0,
-      "овруч": 3.0,
-      "ігнатпіль": 5.4,
-      "барвінки": 10.0,
-      "дриглів": 30.0
-    }
+    "raions": [],
+    "data": {}
   }
 }
