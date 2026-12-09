@@ -1,31 +1,27 @@
 {
-  "updated_at": "2026-12-09T21:52:44.459326+00:00",
+  "updated_at": "2026-12-09T22:10:40.693994+00:00",
   "data": {
-    "високе": 37.1,
-    "осники": 88.9,
-    "городенка": 100.0,
-    "дівочки": 60.0,
-    "забріддя": 100.0,
-    "щеніїв": 100.0,
-    "бежів": 66.7
+    "щербини": 100.0,
+    "дідушанка": 100.0,
+    "ялинівка": 100.0
   },
   "summary": {
-    "off_percent": 0.4,
-    "off_streets": 74,
+    "off_percent": 0.1,
+    "off_streets": 17,
     "total_streets": 20239,
-    "off_settlements": 9
+    "off_settlements": 3
   },
   "raions": [
     {
       "name": "Черняхівський",
-      "off_percent": 9.8,
-      "off_streets": 74,
-      "off_settlements": 9,
-      "off_settlements_percent": 15.8
+      "off_percent": 2.3,
+      "off_streets": 17,
+      "off_settlements": 3,
+      "off_settlements_percent": 5.3
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-09T21:52:44.459308+00:00",
+    "updated_at": "2026-12-09T22:10:40.693977+00:00",
     "summary": {
       "off_percent": 0.0,
       "off_streets": 0,
