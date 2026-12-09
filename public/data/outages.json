@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T06:34:45.739791+00:00",
+  "updated_at": "2026-12-09T06:52:37.108917+00:00",
   "data": {
     "березівка": 8.5,
     "дениші": 5.7,
@@ -7,6 +7,8 @@
     "буки": 87.5,
     "тригір'я": 81.8,
     "богданівка": 100.0,
+    "високе": 5.6,
+    "забріддя": 27.3,
     "малин": 1.0,
     "ворсівка": 100.0,
     "королівка": 100.0,
@@ -21,9 +23,9 @@
   },
   "summary": {
     "off_percent": 0.5,
-    "off_streets": 104,
+    "off_streets": 111,
     "total_streets": 20239,
-    "off_settlements": 19
+    "off_settlements": 21
   },
   "raions": [
     {
@@ -48,6 +50,13 @@
       "off_settlements_percent": 1.6
     },
     {
+      "name": "Черняхівський",
+      "off_percent": 0.9,
+      "off_streets": 7,
+      "off_settlements": 2,
+      "off_settlements_percent": 3.5
+    },
+    {
       "name": "Олевський",
       "off_percent": 0.8,
       "off_streets": 7,
@@ -56,7 +65,7 @@
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-09T06:34:45.739765+00:00",
+    "updated_at": "2026-12-09T06:52:37.108893+00:00",
     "summary": {
       "off_percent": 4.4,
       "off_streets": 898,
