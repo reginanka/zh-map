@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T12:34:41.255160+00:00",
+  "updated_at": "2026-12-09T12:52:46.633959+00:00",
   "data": {
     "березівка": 8.5,
     "дениші": 5.7,
@@ -27,15 +27,16 @@
     "мирославль": 94.1,
     "вересна": 100.0,
     "забара": 100.0,
+    "варварівка": 20.0,
     "нові велідники": 6.7,
     "прибитки": 100.0,
     "красилівка": 100.0
   },
   "summary": {
-    "off_percent": 1.2,
-    "off_streets": 248,
+    "off_percent": 1.3,
+    "off_streets": 253,
     "total_streets": 20239,
-    "off_settlements": 30
+    "off_settlements": 32
   },
   "raions": [
     {
@@ -65,10 +66,17 @@
       "off_streets": 5,
       "off_settlements": 1,
       "off_settlements_percent": 1.3
+    },
+    {
+      "name": "Звягельський",
+      "off_percent": 0.2,
+      "off_streets": 5,
+      "off_settlements": 2,
+      "off_settlements_percent": 0.9
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-09T12:34:41.255136+00:00",
+    "updated_at": "2026-12-09T12:52:46.633936+00:00",
     "summary": {
       "off_percent": 4.3,
       "off_streets": 873,
