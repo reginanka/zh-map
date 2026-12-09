@@ -1,22 +1,18 @@
 {
-  "updated_at": "2026-12-09T16:46:39.891223+00:00",
+  "updated_at": "2026-12-09T17:04:37.507359+00:00",
   "data": {
     "яроповичі": 100.0,
     "корчмище": 100.0,
     "волиця": 100.0,
     "степок": 62.5,
     "тетерівка": 75.9,
-    "житомир": 0.3,
-    "звягель": 0.7,
-    "нові велідники": 6.7,
-    "прибитки": 100.0,
-    "красилівка": 100.0
+    "житомир": 0.3
   },
   "summary": {
-    "off_percent": 0.7,
-    "off_streets": 143,
+    "off_percent": 0.6,
+    "off_streets": 122,
     "total_streets": 20239,
-    "off_settlements": 11
+    "off_settlements": 7
   },
   "raions": [
     {
@@ -32,43 +28,17 @@
       "off_streets": 86,
       "off_settlements": 3,
       "off_settlements_percent": 3.5
-    },
-    {
-      "name": "Овруцький",
-      "off_percent": 0.9,
-      "off_streets": 18,
-      "off_settlements": 3,
-      "off_settlements_percent": 1.6
-    },
-    {
-      "name": "Звягельський",
-      "off_percent": 0.1,
-      "off_streets": 3,
-      "off_settlements": 1,
-      "off_settlements_percent": 0.5
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-09T16:46:39.891182+00:00",
+    "updated_at": "2026-12-09T17:04:37.507342+00:00",
     "summary": {
-      "off_percent": 0.3,
-      "off_streets": 54,
+      "off_percent": 0.0,
+      "off_streets": 0,
       "total_streets": 20239,
-      "off_settlements": 5
+      "off_settlements": 0
     },
-    "raions": [
-      {
-        "name": "Житомирський",
-        "off_percent": 1.9,
-        "off_streets": 54,
-        "off_settlements": 5,
-        "off_settlements_percent": 5.9
-      }
-    ],
-    "data": {
-      "житомир": 1.4,
-      "вереси": 43.5,
-      "світин": 5.9
-    }
+    "raions": [],
+    "data": {}
   }
 }
