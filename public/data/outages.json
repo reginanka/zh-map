@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T17:22:39.098241+00:00",
+  "updated_at": "2026-12-09T17:40:39.347862+00:00",
   "data": {
     "яроповичі": 100.0,
     "корчмище": 100.0,
@@ -10,9 +10,9 @@
   },
   "summary": {
     "off_percent": 0.6,
-    "off_streets": 122,
+    "off_streets": 126,
     "total_streets": 20239,
-    "off_settlements": 7
+    "off_settlements": 8
   },
   "raions": [
     {
@@ -24,14 +24,14 @@
     },
     {
       "name": "Житомирський",
-      "off_percent": 3.1,
-      "off_streets": 86,
-      "off_settlements": 3,
-      "off_settlements_percent": 3.5
+      "off_percent": 3.2,
+      "off_streets": 90,
+      "off_settlements": 4,
+      "off_settlements_percent": 4.7
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-09T17:22:39.098223+00:00",
+    "updated_at": "2026-12-09T17:40:39.347841+00:00",
     "summary": {
       "off_percent": 0.0,
       "off_streets": 0,
