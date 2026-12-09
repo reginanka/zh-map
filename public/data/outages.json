@@ -1,17 +1,12 @@
 {
-  "updated_at": "2026-12-09T10:28:42.741103+00:00",
+  "updated_at": "2026-12-09T10:46:41.431748+00:00",
   "data": {
-    "березівка": 25.4,
+    "березівка": 8.5,
     "дениші": 5.7,
-    "болярка": 78.6,
     "піски": 39.3,
-    "василівка": 66.7,
     "буки": 87.5,
     "тригір'я": 81.8,
-    "рудківка": 100.0,
-    "нова василівка": 87.5,
     "богданівка": 100.0,
-    "черняхів": 5.2,
     "дубрівка": 97.4,
     "красуля": 100.0,
     "жари": 100.0,
@@ -36,10 +31,10 @@
     "красилівка": 100.0
   },
   "summary": {
-    "off_percent": 1.5,
-    "off_streets": 303,
+    "off_percent": 1.2,
+    "off_streets": 243,
     "total_streets": 20239,
-    "off_settlements": 35
+    "off_settlements": 29
   },
   "raions": [
     {
@@ -51,10 +46,10 @@
     },
     {
       "name": "Житомирський",
-      "off_percent": 3.5,
-      "off_streets": 97,
-      "off_settlements": 12,
-      "off_settlements_percent": 14.1
+      "off_percent": 1.5,
+      "off_streets": 43,
+      "off_settlements": 7,
+      "off_settlements_percent": 8.2
     },
     {
       "name": "Овруцький",
@@ -62,17 +57,10 @@
       "off_streets": 18,
       "off_settlements": 3,
       "off_settlements_percent": 1.6
-    },
-    {
-      "name": "Черняхівський",
-      "off_percent": 0.8,
-      "off_streets": 6,
-      "off_settlements": 1,
-      "off_settlements_percent": 1.8
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-09T10:28:42.741080+00:00",
+    "updated_at": "2026-12-09T10:46:41.431683+00:00",
     "summary": {
       "off_percent": 4.3,
       "off_streets": 876,
