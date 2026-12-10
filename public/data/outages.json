@@ -1,6 +1,7 @@
 {
-  "updated_at": "2026-12-10T08:40:47.654971+00:00",
+  "updated_at": "2026-12-10T08:58:37.669971+00:00",
   "data": {
+    "гульськ": 12.1,
     "діброва": 7.7,
     "недашки": 34.8,
     "вишнянка": 100.0,
@@ -13,9 +14,9 @@
   },
   "summary": {
     "off_percent": 0.2,
-    "off_streets": 34,
+    "off_streets": 38,
     "total_streets": 20239,
-    "off_settlements": 9
+    "off_settlements": 10
   },
   "raions": [
     {
@@ -24,10 +25,17 @@
       "off_streets": 34,
       "off_settlements": 9,
       "off_settlements_percent": 8.7
+    },
+    {
+      "name": "Звягельський",
+      "off_percent": 0.2,
+      "off_streets": 4,
+      "off_settlements": 1,
+      "off_settlements_percent": 0.5
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-10T08:40:47.654947+00:00",
+    "updated_at": "2026-12-10T08:58:37.669950+00:00",
     "summary": {
       "off_percent": 3.1,
       "off_streets": 627,
@@ -100,10 +108,10 @@
       }
     ],
     "data": {
-      "житомир": 10.2,
       "новогуйвинське": 39.1,
       "старошийка": 92.3,
       "кам'янка": 24.4,
+      "житомир": 10.2,
       "зарічани": 28.0,
       "грабівка": 83.3,
       "вереси": 11.8,
