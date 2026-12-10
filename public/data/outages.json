@@ -1,25 +1,16 @@
 {
-  "updated_at": "2026-12-10T15:16:44.055332+00:00",
+  "updated_at": "2026-12-10T15:34:42.197888+00:00",
   "data": {
     "саверці": 45.5,
-    "гульськ": 12.1,
-    "мелені": 30.0,
-    "діброва": 69.2
+    "гульськ": 12.1
   },
   "summary": {
-    "off_percent": 0.1,
-    "off_streets": 24,
+    "off_percent": 0.0,
+    "off_streets": 9,
     "total_streets": 20239,
-    "off_settlements": 4
+    "off_settlements": 2
   },
   "raions": [
-    {
-      "name": "Коростенський",
-      "off_percent": 0.9,
-      "off_streets": 15,
-      "off_settlements": 2,
-      "off_settlements_percent": 1.4
-    },
     {
       "name": "Попільнянський",
       "off_percent": 0.4,
@@ -36,7 +27,7 @@
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-10T15:16:44.055314+00:00",
+    "updated_at": "2026-12-10T15:34:42.197871+00:00",
     "summary": {
       "off_percent": 0.0,
       "off_streets": 0,
