@@ -1,14 +1,33 @@
 {
-  "updated_at": "2026-12-10T05:22:38.289422+00:00",
-  "data": {},
-  "summary": {
-    "off_percent": 0.0,
-    "off_streets": 0,
-    "total_streets": 20239,
-    "off_settlements": 0
+  "updated_at": "2026-12-10T05:40:36.463431+00:00",
+  "data": {
+    "діброва": 7.7,
+    "недашки": 34.8,
+    "вишнянка": 100.0,
+    "зелений гай": 100.0,
+    "трудолюбівка": 100.0,
+    "мар'ятин": 20.0,
+    "вишів": 100.0,
+    "косня": 100.0,
+    "нова діброва": 100.0
   },
+  "summary": {
+    "off_percent": 0.2,
+    "off_streets": 34,
+    "total_streets": 20239,
+    "off_settlements": 9
+  },
+  "raions": [
+    {
+      "name": "Малинський",
+      "off_percent": 3.0,
+      "off_streets": 34,
+      "off_settlements": 9,
+      "off_settlements_percent": 8.7
+    }
+  ],
   "repairs": {
-    "updated_at": "2026-12-10T05:22:38.289405+00:00",
+    "updated_at": "2026-12-10T05:40:36.463412+00:00",
     "summary": {
       "off_percent": 0.0,
       "off_streets": 0,
