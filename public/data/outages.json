@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-10T11:40:45.211307+00:00",
+  "updated_at": "2026-12-10T11:58:46.746060+00:00",
   "data": {
+    "невідомо": 100.0,
+    "сонячне": 100.0,
+    "новоселиця": 50.0,
+    "житомир": 0.7,
+    "кам'янка": 53.7,
+    "садки": 78.3,
+    "вигода": 11.1,
+    "оліївка": 24.7,
     "наталія": 100.0,
     "лісова поляна": 100.0,
     "осичне": 100.0,
@@ -20,10 +28,10 @@
     "нова діброва": 100.0
   },
   "summary": {
-    "off_percent": 0.7,
-    "off_streets": 140,
+    "off_percent": 1.3,
+    "off_streets": 264,
     "total_streets": 20239,
-    "off_settlements": 17
+    "off_settlements": 31
   },
   "raions": [
     {
@@ -32,6 +40,13 @@
       "off_streets": 102,
       "off_settlements": 7,
       "off_settlements_percent": 11.5
+    },
+    {
+      "name": "Житомирський",
+      "off_percent": 4.5,
+      "off_streets": 124,
+      "off_settlements": 14,
+      "off_settlements_percent": 16.5
     },
     {
       "name": "Малинський",
@@ -49,7 +64,7 @@
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-10T11:40:45.211283+00:00",
+    "updated_at": "2026-12-10T11:58:46.746039+00:00",
     "summary": {
       "off_percent": 2.8,
       "off_streets": 559,
