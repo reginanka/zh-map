@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T09:16:46.343045+00:00",
+  "updated_at": "2026-12-11T09:34:44.207903+00:00",
   "data": {
     "романівка": 68.6,
     "улянівка": 100.0,
@@ -150,8 +150,8 @@
     "дослідне": 100.0,
     "озерне": 100.0,
     "семенівка": 81.2,
-    "житомир": 7.2,
-    "звягель": 20.1,
+    "житомир": 2.8,
+    "звягель": 26.2,
     "гульськ": 6.1,
     "майстрів": 25.0,
     "стриєва": 14.3,
@@ -184,8 +184,8 @@
     "малинівка": 96.3
   },
   "summary": {
-    "off_percent": 10.2,
-    "off_streets": 2058,
+    "off_percent": 10.1,
+    "off_streets": 2042,
     "total_streets": 20239,
     "off_settlements": 195
   },
@@ -234,15 +234,15 @@
     },
     {
       "name": "Звягельський",
-      "off_percent": 4.1,
-      "off_streets": 103,
+      "off_percent": 5.3,
+      "off_streets": 131,
       "off_settlements": 5,
       "off_settlements_percent": 2.3
     },
     {
       "name": "Житомирський",
-      "off_percent": 2.6,
-      "off_streets": 72,
+      "off_percent": 1.0,
+      "off_streets": 28,
       "off_settlements": 1,
       "off_settlements_percent": 1.2
     },
@@ -255,12 +255,12 @@
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-11T09:16:46.343021+00:00",
+    "updated_at": "2026-12-11T09:34:44.207883+00:00",
     "summary": {
-      "off_percent": 3.1,
-      "off_streets": 619,
+      "off_percent": 3.0,
+      "off_streets": 614,
       "total_streets": 20239,
-      "off_settlements": 65
+      "off_settlements": 64
     },
     "raions": [
       {
@@ -306,13 +306,6 @@
         "off_settlements_percent": 4.8
       },
       {
-        "name": "Романівський",
-        "off_percent": 0.9,
-        "off_streets": 5,
-        "off_settlements": 1,
-        "off_settlements_percent": 1.7
-      },
-      {
         "name": "Овруцький",
         "off_percent": 0.4,
         "off_streets": 8,
@@ -340,7 +333,6 @@
       "оліївка": 9.4,
       "гуйва": 75.0,
       "кам'янка": 22.5,
-      "камінь": 38.5,
       "жадьки": 7.1,
       "браженка": 100.0,
       "селець": 100.0,
