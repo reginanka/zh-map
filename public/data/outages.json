@@ -1,13 +1,22 @@
 {
-  "updated_at": "2026-12-11T18:16:48.693645+00:00",
-  "data": {},
+  "updated_at": "2026-12-11T18:34:40.939696+00:00",
+  "data": {
+    "коростень": 4.3
+  },
   "summary": {
-    "off_percent": 0.0,
-    "off_streets": 3,
+    "off_percent": 0.1,
+    "off_streets": 18,
     "total_streets": 20239,
-    "off_settlements": 1
+    "off_settlements": 2
   },
   "raions": [
+    {
+      "name": "Коростенський",
+      "off_percent": 0.9,
+      "off_streets": 15,
+      "off_settlements": 1,
+      "off_settlements_percent": 0.7
+    },
     {
       "name": "Олевський",
       "off_percent": 0.3,
@@ -17,7 +26,7 @@
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-11T18:16:48.693626+00:00",
+    "updated_at": "2026-12-11T18:34:40.939677+00:00",
     "summary": {
       "off_percent": 0.0,
       "off_streets": 0,
