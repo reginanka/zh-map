@@ -1,13 +1,20 @@
 {
-  "updated_at": "2026-12-11T23:40:34.537844+00:00",
+  "updated_at": "2026-12-11T23:58:38.346696+00:00",
   "data": {},
   "summary": {
     "off_percent": 0.0,
-    "off_streets": 2,
+    "off_streets": 8,
     "total_streets": 20239,
-    "off_settlements": 1
+    "off_settlements": 2
   },
   "raions": [
+    {
+      "name": "Баранівський",
+      "off_percent": 0.7,
+      "off_streets": 6,
+      "off_settlements": 1,
+      "off_settlements_percent": 1.6
+    },
     {
       "name": "Олевський",
       "off_percent": 0.2,
@@ -17,7 +24,7 @@
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-11T23:40:34.537825+00:00",
+    "updated_at": "2026-12-11T23:58:38.346678+00:00",
     "summary": {
       "off_percent": 0.0,
       "off_streets": 0,
