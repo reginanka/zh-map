@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T20:40:39.010672+00:00",
+  "updated_at": "2026-12-11T20:58:39.122241+00:00",
   "data": {
     "бурківці": 20.0,
     "вільшанка": 41.7,
@@ -18,9 +18,9 @@
   },
   "summary": {
     "off_percent": 0.5,
-    "off_streets": 108,
+    "off_streets": 110,
     "total_streets": 20239,
-    "off_settlements": 14
+    "off_settlements": 15
   },
   "raions": [
     {
@@ -36,10 +36,17 @@
       "off_streets": 5,
       "off_settlements": 1,
       "off_settlements_percent": 1.2
+    },
+    {
+      "name": "Олевський",
+      "off_percent": 0.2,
+      "off_streets": 2,
+      "off_settlements": 1,
+      "off_settlements_percent": 1.6
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-11T20:40:39.010652+00:00",
+    "updated_at": "2026-12-11T20:58:39.122224+00:00",
     "summary": {
       "off_percent": 0.0,
       "off_streets": 0,
