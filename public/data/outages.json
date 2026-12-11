@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-11T03:16:38.859625+00:00",
+  "updated_at": "2026-12-11T03:34:49.275764+00:00",
   "data": {
-    "житомир": 6.0,
+    "житомир": 5.6,
     "саверці": 45.5
   },
   "summary": {
     "off_percent": 0.3,
-    "off_streets": 65,
+    "off_streets": 61,
     "total_streets": 20239,
     "off_settlements": 2
   },
   "raions": [
     {
       "name": "Житомирський",
-      "off_percent": 2.2,
-      "off_streets": 60,
+      "off_percent": 2.0,
+      "off_streets": 56,
       "off_settlements": 1,
       "off_settlements_percent": 1.2
     },
@@ -27,7 +27,7 @@
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-11T03:16:38.859607+00:00",
+    "updated_at": "2026-12-11T03:34:49.275745+00:00",
     "summary": {
       "off_percent": 0.0,
       "off_streets": 0,
