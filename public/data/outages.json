@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T20:58:39.122241+00:00",
+  "updated_at": "2026-12-11T21:16:38.986832+00:00",
   "data": {
     "бурківці": 20.0,
     "вільшанка": 41.7,
@@ -13,14 +13,13 @@
     "кілки": 12.5,
     "вакуленчук": 100.0,
     "ясопіль": 100.0,
-    "м'ясківка": 100.0,
-    "житомир": 0.5
+    "м'ясківка": 100.0
   },
   "summary": {
     "off_percent": 0.5,
-    "off_streets": 110,
+    "off_streets": 105,
     "total_streets": 20239,
-    "off_settlements": 15
+    "off_settlements": 14
   },
   "raions": [
     {
@@ -31,13 +30,6 @@
       "off_settlements_percent": 21.7
     },
     {
-      "name": "Житомирський",
-      "off_percent": 0.2,
-      "off_streets": 5,
-      "off_settlements": 1,
-      "off_settlements_percent": 1.2
-    },
-    {
       "name": "Олевський",
       "off_percent": 0.2,
       "off_streets": 2,
@@ -46,7 +38,7 @@
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-11T20:58:39.122224+00:00",
+    "updated_at": "2026-12-11T21:16:38.986813+00:00",
     "summary": {
       "off_percent": 0.0,
       "off_streets": 0,
