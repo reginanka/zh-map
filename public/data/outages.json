@@ -1,14 +1,23 @@
 {
-  "updated_at": "2026-12-11T17:22:53.676016+00:00",
+  "updated_at": "2026-12-11T17:40:44.505884+00:00",
   "data": {},
   "summary": {
     "off_percent": 0.0,
-    "off_streets": 0,
+    "off_streets": 3,
     "total_streets": 20239,
-    "off_settlements": 0
+    "off_settlements": 1
   },
+  "raions": [
+    {
+      "name": "Олевський",
+      "off_percent": 0.3,
+      "off_streets": 3,
+      "off_settlements": 1,
+      "off_settlements_percent": 1.6
+    }
+  ],
   "repairs": {
-    "updated_at": "2026-12-11T17:22:53.675993+00:00",
+    "updated_at": "2026-12-11T17:40:44.505865+00:00",
     "summary": {
       "off_percent": 0.0,
       "off_streets": 2,
