@@ -1,28 +1,15 @@
 {
-  "updated_at": "2026-12-11T01:28:38.916506+00:00",
+  "updated_at": "2026-12-11T01:46:45.498162+00:00",
   "data": {
-    "саверці": 45.5,
-    "кожухівка": 9.1,
-    "коростень": 6.7,
-    "купище": 88.9,
-    "велень": 100.0,
-    "жабче": 100.0,
-    "клочеве": 10.0
+    "саверці": 45.5
   },
   "summary": {
-    "off_percent": 0.2,
-    "off_streets": 50,
+    "off_percent": 0.0,
+    "off_streets": 5,
     "total_streets": 20239,
-    "off_settlements": 7
+    "off_settlements": 1
   },
   "raions": [
-    {
-      "name": "Коростенський",
-      "off_percent": 2.7,
-      "off_streets": 45,
-      "off_settlements": 6,
-      "off_settlements_percent": 4.2
-    },
     {
       "name": "Попільнянський",
       "off_percent": 0.4,
@@ -32,7 +19,7 @@
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-11T01:28:38.916486+00:00",
+    "updated_at": "2026-12-11T01:46:45.498142+00:00",
     "summary": {
       "off_percent": 0.0,
       "off_streets": 0,
