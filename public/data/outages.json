@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T17:58:41.342059+00:00",
+  "updated_at": "2026-12-11T18:16:48.693645+00:00",
   "data": {},
   "summary": {
     "off_percent": 0.0,
@@ -17,22 +17,14 @@
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-11T17:58:41.342038+00:00",
+    "updated_at": "2026-12-11T18:16:48.693626+00:00",
     "summary": {
       "off_percent": 0.0,
-      "off_streets": 2,
+      "off_streets": 0,
       "total_streets": 20239,
-      "off_settlements": 1
+      "off_settlements": 0
     },
-    "raions": [
-      {
-        "name": "Радомишльський",
-        "off_percent": 0.3,
-        "off_streets": 2,
-        "off_settlements": 1,
-        "off_settlements_percent": 1.3
-      }
-    ],
+    "raions": [],
     "data": {}
   }
 }
