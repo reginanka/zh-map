@@ -1,55 +1,14 @@
 {
-  "updated_at": "2026-12-11T15:16:54.650063+00:00",
-  "data": {
-    "бердичів": 45.8,
-    "гришківці": 35.2,
-    "романівка": 23.5,
-    "мирне": 33.3,
-    "підгороднє": 100.0,
-    "скраглівка": 100.0,
-    "носівки": 36.4,
-    "жеребки": 46.2,
-    "радісне": 100.0,
-    "лихосілка": 100.0,
-    "стетківці": 10.0,
-    "мотрунки": 100.0,
-    "краснопіль": 35.0,
-    "безпечна": 100.0,
-    "певна": 100.0,
-    "поштове": 100.0,
-    "вакуленчук": 100.0
-  },
+  "updated_at": "2026-12-11T15:34:42.582931+00:00",
+  "data": {},
   "summary": {
-    "off_percent": 1.5,
-    "off_streets": 311,
+    "off_percent": 0.0,
+    "off_streets": 0,
     "total_streets": 20239,
-    "off_settlements": 18
+    "off_settlements": 0
   },
-  "raions": [
-    {
-      "name": "Бердичівський",
-      "off_percent": 22.0,
-      "off_streets": 253,
-      "off_settlements": 6,
-      "off_settlements_percent": 9.5
-    },
-    {
-      "name": "Чуднівський",
-      "off_percent": 8.1,
-      "off_streets": 57,
-      "off_settlements": 11,
-      "off_settlements_percent": 18.3
-    },
-    {
-      "name": "Звягельський",
-      "off_percent": 0.0,
-      "off_streets": 1,
-      "off_settlements": 1,
-      "off_settlements_percent": 0.5
-    }
-  ],
   "repairs": {
-    "updated_at": "2026-12-11T15:16:54.650045+00:00",
+    "updated_at": "2026-12-11T15:34:42.582909+00:00",
     "summary": {
       "off_percent": 0.0,
       "off_streets": 2,
