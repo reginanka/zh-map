@@ -1,15 +1,23 @@
 {
-  "updated_at": "2026-12-11T01:46:45.498162+00:00",
+  "updated_at": "2026-12-11T02:04:40.593489+00:00",
   "data": {
+    "житомир": 6.0,
     "саверці": 45.5
   },
   "summary": {
-    "off_percent": 0.0,
-    "off_streets": 5,
+    "off_percent": 0.3,
+    "off_streets": 65,
     "total_streets": 20239,
-    "off_settlements": 1
+    "off_settlements": 2
   },
   "raions": [
+    {
+      "name": "Житомирський",
+      "off_percent": 2.2,
+      "off_streets": 60,
+      "off_settlements": 1,
+      "off_settlements_percent": 1.2
+    },
     {
       "name": "Попільнянський",
       "off_percent": 0.4,
@@ -19,7 +27,7 @@
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-11T01:46:45.498142+00:00",
+    "updated_at": "2026-12-11T02:04:40.593471+00:00",
     "summary": {
       "off_percent": 0.0,
       "off_streets": 0,
