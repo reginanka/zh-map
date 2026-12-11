@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T14:04:41.749276+00:00",
+  "updated_at": "2026-12-11T14:22:44.170870+00:00",
   "data": {
     "бердичів": 45.8,
     "гришківці": 35.2,
@@ -26,14 +26,13 @@
     "дівочки": 60.0,
     "забріддя": 100.0,
     "щеніїв": 100.0,
-    "бежів": 66.7,
-    "гамарня": 32.1
+    "бежів": 66.7
   },
   "summary": {
     "off_percent": 2.1,
-    "off_streets": 429,
+    "off_streets": 420,
     "total_streets": 20239,
-    "off_settlements": 30
+    "off_settlements": 29
   },
   "raions": [
     {
@@ -58,13 +57,6 @@
       "off_settlements_percent": 18.3
     },
     {
-      "name": "Малинський",
-      "off_percent": 0.8,
-      "off_streets": 9,
-      "off_settlements": 1,
-      "off_settlements_percent": 1.0
-    },
-    {
       "name": "Звягельський",
       "off_percent": 0.0,
       "off_streets": 1,
@@ -73,7 +65,7 @@
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-11T14:04:41.749255+00:00",
+    "updated_at": "2026-12-11T14:22:44.170849+00:00",
     "summary": {
       "off_percent": 0.8,
       "off_streets": 171,
