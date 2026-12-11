@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T10:10:45.117630+00:00",
+  "updated_at": "2026-12-11T10:28:44.908674+00:00",
   "data": {
     "романівка": 68.6,
     "улянівка": 100.0,
@@ -182,9 +182,9 @@
   },
   "summary": {
     "off_percent": 9.9,
-    "off_streets": 2007,
+    "off_streets": 2005,
     "total_streets": 20239,
-    "off_settlements": 193
+    "off_settlements": 192
   },
   "raions": [
     {
@@ -242,17 +242,10 @@
       "off_streets": 28,
       "off_settlements": 1,
       "off_settlements_percent": 1.2
-    },
-    {
-      "name": "Андрушівський",
-      "off_percent": 0.5,
-      "off_streets": 2,
-      "off_settlements": 1,
-      "off_settlements_percent": 2.8
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-11T10:10:45.117608+00:00",
+    "updated_at": "2026-12-11T10:28:44.908652+00:00",
     "summary": {
       "off_percent": 2.8,
       "off_streets": 561,
