@@ -1,24 +1,15 @@
 {
-  "updated_at": "2026-12-11T18:52:42.788878+00:00",
+  "updated_at": "2026-12-11T19:10:54.863827+00:00",
   "data": {
-    "лісівка": 100.0,
-    "міньківці": 92.3,
     "коростень": 4.3
   },
   "summary": {
-    "off_percent": 0.2,
-    "off_streets": 41,
+    "off_percent": 0.1,
+    "off_streets": 18,
     "total_streets": 20239,
-    "off_settlements": 5
+    "off_settlements": 2
   },
   "raions": [
-    {
-      "name": "Андрушівський",
-      "off_percent": 5.3,
-      "off_streets": 23,
-      "off_settlements": 3,
-      "off_settlements_percent": 8.3
-    },
     {
       "name": "Коростенський",
       "off_percent": 0.9,
@@ -35,7 +26,7 @@
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-11T18:52:42.788863+00:00",
+    "updated_at": "2026-12-11T19:10:54.863809+00:00",
     "summary": {
       "off_percent": 0.0,
       "off_streets": 0,
