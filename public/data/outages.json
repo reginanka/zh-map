@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T19:51:38.143705+00:00",
+  "updated_at": "2026-12-12T20:09:29.393693+00:00",
   "data": {
     "теснівка": 87.5,
     "коростишів": 53.7,
@@ -53,14 +53,30 @@
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-12T19:51:38.143688+00:00",
+    "updated_at": "2026-12-12T20:09:29.393673+00:00",
     "summary": {
-      "off_percent": 0.0,
-      "off_streets": 0,
+      "off_percent": 0.2,
+      "off_streets": 38,
       "total_streets": 20239,
-      "off_settlements": 0
+      "off_settlements": 8
     },
-    "raions": [],
-    "data": {}
+    "raions": [
+      {
+        "name": "Коростишівський",
+        "off_percent": 6.5,
+        "off_streets": 38,
+        "off_settlements": 8,
+        "off_settlements_percent": 13.8
+      }
+    ],
+    "data": {
+      "студениця": 93.3,
+      "більківці": 64.7,
+      "козак": 100.0,
+      "руденька": 100.0,
+      "стрижівка": 12.0,
+      "голубівка": 20.0,
+      "мамрин": 7.7
+    }
   }
 }
