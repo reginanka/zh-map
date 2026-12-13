@@ -1,14 +1,11 @@
 {
-  "updated_at": "2026-12-13T16:15:25.911006+00:00",
-  "data": {
-    "бистріївка": 100.0,
-    "верлок": 18.2
-  },
+  "updated_at": "2026-12-13T16:33:23.929403+00:00",
+  "data": {},
   "summary": {
     "off_percent": 0.0,
-    "off_streets": 9,
+    "off_streets": 6,
     "total_streets": 20239,
-    "off_settlements": 3
+    "off_settlements": 1
   },
   "raions": [
     {
@@ -17,17 +14,10 @@
       "off_streets": 6,
       "off_settlements": 1,
       "off_settlements_percent": 1.6
-    },
-    {
-      "name": "Радомишльський",
-      "off_percent": 0.4,
-      "off_streets": 3,
-      "off_settlements": 2,
-      "off_settlements_percent": 2.5
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-13T16:15:25.910986+00:00",
+    "updated_at": "2026-12-13T16:33:23.929382+00:00",
     "summary": {
       "off_percent": 0.0,
       "off_streets": 0,
