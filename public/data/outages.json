@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T18:03:23.451432+00:00",
+  "updated_at": "2026-12-13T18:21:24.825511+00:00",
   "data": {
     "борок": 100.0,
     "вишневе": 50.0,
@@ -24,9 +24,9 @@
   },
   "summary": {
     "off_percent": 0.5,
-    "off_streets": 95,
+    "off_streets": 101,
     "total_streets": 20239,
-    "off_settlements": 20
+    "off_settlements": 21
   },
   "raions": [
     {
@@ -35,10 +35,17 @@
       "off_streets": 95,
       "off_settlements": 20,
       "off_settlements_percent": 34.5
+    },
+    {
+      "name": "Баранівський",
+      "off_percent": 0.7,
+      "off_streets": 6,
+      "off_settlements": 1,
+      "off_settlements_percent": 1.6
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-13T18:03:23.451412+00:00",
+    "updated_at": "2026-12-13T18:21:24.825492+00:00",
     "summary": {
       "off_percent": 0.0,
       "off_streets": 0,
