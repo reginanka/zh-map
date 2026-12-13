@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T18:57:24.834150+00:00",
+  "updated_at": "2026-12-13T19:15:31.265532+00:00",
   "data": {
     "борок": 100.0,
     "вишневе": 50.0,
@@ -20,13 +20,14 @@
     "квітневе": 100.0,
     "щигліївка": 100.0,
     "красилівка": 100.0,
-    "антонівка": 100.0
+    "антонівка": 100.0,
+    "коростень": 1.4
   },
   "summary": {
     "off_percent": 0.5,
-    "off_streets": 101,
+    "off_streets": 106,
     "total_streets": 20239,
-    "off_settlements": 21
+    "off_settlements": 22
   },
   "raions": [
     {
@@ -42,10 +43,17 @@
       "off_streets": 6,
       "off_settlements": 1,
       "off_settlements_percent": 1.6
+    },
+    {
+      "name": "Коростенський",
+      "off_percent": 0.3,
+      "off_streets": 5,
+      "off_settlements": 1,
+      "off_settlements_percent": 0.7
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-13T18:57:24.834132+00:00",
+    "updated_at": "2026-12-13T19:15:31.265484+00:00",
     "summary": {
       "off_percent": 0.0,
       "off_streets": 0,
