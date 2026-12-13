@@ -1,17 +1,18 @@
 {
-  "updated_at": "2026-12-13T05:45:32.388432+00:00",
+  "updated_at": "2026-12-13T06:03:25.162577+00:00",
   "data": {
     "острожок": 100.0,
     "смолка": 100.0,
     "рогачів": 100.0,
     "вірля": 100.0,
-    "климентіївка": 100.0
+    "климентіївка": 100.0,
+    "малин": 2.0
   },
   "summary": {
     "off_percent": 0.4,
-    "off_streets": 76,
+    "off_streets": 82,
     "total_streets": 20239,
-    "off_settlements": 6
+    "off_settlements": 7
   },
   "raions": [
     {
@@ -20,17 +21,57 @@
       "off_streets": 76,
       "off_settlements": 6,
       "off_settlements_percent": 9.8
+    },
+    {
+      "name": "Малинський",
+      "off_percent": 0.5,
+      "off_streets": 6,
+      "off_settlements": 1,
+      "off_settlements_percent": 1.0
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-13T05:45:32.388413+00:00",
+    "updated_at": "2026-12-13T06:03:25.162559+00:00",
     "summary": {
-      "off_percent": 0.0,
-      "off_streets": 0,
+      "off_percent": 0.6,
+      "off_streets": 122,
       "total_streets": 20239,
-      "off_settlements": 0
+      "off_settlements": 11
     },
-    "raions": [],
-    "data": {}
+    "raions": [
+      {
+        "name": "Черняхівський",
+        "off_percent": 7.5,
+        "off_streets": 57,
+        "off_settlements": 8,
+        "off_settlements_percent": 14.0
+      },
+      {
+        "name": "Житомирський",
+        "off_percent": 2.2,
+        "off_streets": 62,
+        "off_settlements": 2,
+        "off_settlements_percent": 2.4
+      },
+      {
+        "name": "Чуднівський",
+        "off_percent": 0.4,
+        "off_streets": 3,
+        "off_settlements": 1,
+        "off_settlements_percent": 1.7
+      }
+    ],
+    "data": {
+      "житомир": 3.8,
+      "оліївка": 28.2,
+      "браженка": 100.0,
+      "вишпіль": 100.0,
+      "зороків": 100.0,
+      "селець": 100.0,
+      "іванків": 28.6,
+      "рудня": 20.0,
+      "жадьки": 7.1,
+      "дриглів": 30.0
+    }
   }
 }
