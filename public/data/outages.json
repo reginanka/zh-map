@@ -1,23 +1,29 @@
 {
-  "updated_at": "2026-12-13T05:27:32.094044+00:00",
-  "data": {},
+  "updated_at": "2026-12-13T05:45:32.388432+00:00",
+  "data": {
+    "острожок": 100.0,
+    "смолка": 100.0,
+    "рогачів": 100.0,
+    "вірля": 100.0,
+    "климентіївка": 100.0
+  },
   "summary": {
-    "off_percent": 0.0,
-    "off_streets": 6,
+    "off_percent": 0.4,
+    "off_streets": 76,
     "total_streets": 20239,
-    "off_settlements": 1
+    "off_settlements": 6
   },
   "raions": [
     {
       "name": "Баранівський",
-      "off_percent": 0.7,
-      "off_streets": 6,
-      "off_settlements": 1,
-      "off_settlements_percent": 1.6
+      "off_percent": 8.7,
+      "off_streets": 76,
+      "off_settlements": 6,
+      "off_settlements_percent": 9.8
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-13T05:27:32.094025+00:00",
+    "updated_at": "2026-12-13T05:45:32.388413+00:00",
     "summary": {
       "off_percent": 0.0,
       "off_streets": 0,
