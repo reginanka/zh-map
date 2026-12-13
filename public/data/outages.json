@@ -1,15 +1,27 @@
 {
-  "updated_at": "2026-12-13T22:15:30.566652+00:00",
+  "updated_at": "2026-12-13T22:33:33.337586+00:00",
   "data": {
+    "звягель": 18.3,
+    "степове": 25.0,
+    "дідовичі": 5.6,
+    "нова романівка": 7.7,
+    "наталівка": 10.0,
     "коростень": 1.4
   },
   "summary": {
-    "off_percent": 0.0,
-    "off_streets": 5,
+    "off_percent": 0.5,
+    "off_streets": 95,
     "total_streets": 20239,
-    "off_settlements": 1
+    "off_settlements": 6
   },
   "raions": [
+    {
+      "name": "Звягельський",
+      "off_percent": 3.6,
+      "off_streets": 90,
+      "off_settlements": 5,
+      "off_settlements_percent": 2.3
+    },
     {
       "name": "Коростенський",
       "off_percent": 0.3,
@@ -19,7 +31,7 @@
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-13T22:15:30.566632+00:00",
+    "updated_at": "2026-12-13T22:33:33.337566+00:00",
     "summary": {
       "off_percent": 0.0,
       "off_streets": 0,
