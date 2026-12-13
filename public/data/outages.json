@@ -1,22 +1,15 @@
 {
-  "updated_at": "2026-12-13T21:57:24.498532+00:00",
+  "updated_at": "2026-12-13T22:15:30.566652+00:00",
   "data": {
     "коростень": 1.4
   },
   "summary": {
-    "off_percent": 0.1,
-    "off_streets": 11,
+    "off_percent": 0.0,
+    "off_streets": 5,
     "total_streets": 20239,
-    "off_settlements": 2
+    "off_settlements": 1
   },
   "raions": [
-    {
-      "name": "Баранівський",
-      "off_percent": 0.7,
-      "off_streets": 6,
-      "off_settlements": 1,
-      "off_settlements_percent": 1.6
-    },
     {
       "name": "Коростенський",
       "off_percent": 0.3,
@@ -26,7 +19,7 @@
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-13T21:57:24.498515+00:00",
+    "updated_at": "2026-12-13T22:15:30.566632+00:00",
     "summary": {
       "off_percent": 0.0,
       "off_streets": 0,
