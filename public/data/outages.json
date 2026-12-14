@@ -1,32 +1,14 @@
 {
-  "updated_at": "2026-12-14T18:03:32.724781+00:00",
-  "data": {
-    "садки": 21.7,
-    "гвіздярня": 100.0,
-    "монастирок": 100.0,
-    "тевеліївка": 100.0,
-    "ясногород": 100.0,
-    "залужне": 100.0,
-    "романів": 63.2,
-    "корчівка": 14.3
-  },
+  "updated_at": "2026-12-14T18:21:33.004754+00:00",
+  "data": {},
   "summary": {
-    "off_percent": 0.4,
-    "off_streets": 80,
+    "off_percent": 0.0,
+    "off_streets": 0,
     "total_streets": 20239,
-    "off_settlements": 9
+    "off_settlements": 0
   },
-  "raions": [
-    {
-      "name": "Романівський",
-      "off_percent": 14.2,
-      "off_streets": 80,
-      "off_settlements": 9,
-      "off_settlements_percent": 15.0
-    }
-  ],
   "repairs": {
-    "updated_at": "2026-12-14T18:03:32.724766+00:00",
+    "updated_at": "2026-12-14T18:21:33.004734+00:00",
     "summary": {
       "off_percent": 0.0,
       "off_streets": 2,
