@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T05:45:25.607265+00:00",
+  "updated_at": "2026-12-14T06:03:24.798108+00:00",
   "data": {},
   "summary": {
     "off_percent": 0.0,
@@ -17,14 +17,137 @@
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-14T05:45:25.607247+00:00",
+    "updated_at": "2026-12-14T06:03:24.798086+00:00",
     "summary": {
-      "off_percent": 0.0,
-      "off_streets": 0,
+      "off_percent": 1.8,
+      "off_streets": 364,
       "total_streets": 20239,
-      "off_settlements": 0
+      "off_settlements": 59
     },
-    "raions": [],
-    "data": {}
+    "raions": [
+      {
+        "name": "Радомишльський",
+        "off_percent": 9.4,
+        "off_streets": 68,
+        "off_settlements": 12,
+        "off_settlements_percent": 15.2
+      },
+      {
+        "name": "Черняхівський",
+        "off_percent": 7.5,
+        "off_streets": 57,
+        "off_settlements": 8,
+        "off_settlements_percent": 14.0
+      },
+      {
+        "name": "Олевський",
+        "off_percent": 4.7,
+        "off_streets": 42,
+        "off_settlements": 5,
+        "off_settlements_percent": 8.2
+      },
+      {
+        "name": "Коростенський",
+        "off_percent": 4.4,
+        "off_streets": 74,
+        "off_settlements": 9,
+        "off_settlements_percent": 6.3
+      },
+      {
+        "name": "Звягельський",
+        "off_percent": 2.6,
+        "off_streets": 64,
+        "off_settlements": 10,
+        "off_settlements_percent": 4.5
+      },
+      {
+        "name": "Коростишівський",
+        "off_percent": 1.9,
+        "off_streets": 11,
+        "off_settlements": 2,
+        "off_settlements_percent": 3.4
+      },
+      {
+        "name": "Любарський",
+        "off_percent": 1.1,
+        "off_streets": 7,
+        "off_settlements": 3,
+        "off_settlements_percent": 6.5
+      },
+      {
+        "name": "Житомирський",
+        "off_percent": 1.0,
+        "off_streets": 27,
+        "off_settlements": 5,
+        "off_settlements_percent": 5.9
+      },
+      {
+        "name": "Чуднівський",
+        "off_percent": 0.7,
+        "off_streets": 5,
+        "off_settlements": 2,
+        "off_settlements_percent": 3.3
+      },
+      {
+        "name": "Попільнянський",
+        "off_percent": 0.6,
+        "off_streets": 9,
+        "off_settlements": 3,
+        "off_settlements_percent": 3.3
+      }
+    ],
+    "data": {
+      "дриглів": 30.0,
+      "пилиповичі": 100.0,
+      "глухів перший": 100.0,
+      "чайківка": 37.5,
+      "борщів": 100.0,
+      "бистріївка": 100.0,
+      "краснобірка": 13.3,
+      "верлок": 100.0,
+      "переміжжя": 100.0,
+      "журавлинка": 100.0,
+      "спірне": 100.0,
+      "кайтанівка": 100.0,
+      "вишпіль": 100.0,
+      "браженка": 100.0,
+      "селець": 100.0,
+      "зороків": 100.0,
+      "іванків": 28.6,
+      "рудня": 20.0,
+      "жадьки": 7.1,
+      "лісівщина": 100.0,
+      "кропивня": 100.0,
+      "ставище": 100.0,
+      "іванівка": 75.0,
+      "веселівка": 100.0,
+      "розівка": 100.0,
+      "поліське": 6.1,
+      "білошиці": 10.5,
+      "калинівка": 100.0,
+      "джерело": 100.0,
+      "майдан": 90.0,
+      "бацеве": 100.0,
+      "сарнівка": 100.0,
+      "козіївка": 41.7,
+      "щигліївка": 85.7,
+      "почуйки": 41.7,
+      "романівка": 13.3,
+      "степанівка": 26.7,
+      "звягель": 3.3,
+      "суховоля": 100.0,
+      "ярунь": 12.3,
+      "ілляшівка": 100.0,
+      "старий хмерин": 100.0,
+      "партизанське": 100.0,
+      "паранине": 40.0,
+      "великий яблунець": 8.3,
+      "житомир": 1.0,
+      "василівка": 43.5,
+      "вертокиївка": 33.3,
+      "любар": 16.7,
+      "мотовилівка": 6.7,
+      "нова чортория": 5.6
+    }
   }
 }
