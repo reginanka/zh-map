@@ -1,7 +1,6 @@
 {
-  "updated_at": "2026-12-14T16:15:30.007378+00:00",
+  "updated_at": "2026-12-14T16:33:27.982131+00:00",
   "data": {
-    "червоне": 7.0,
     "садки": 21.7,
     "гвіздярня": 100.0,
     "монастирок": 100.0,
@@ -13,9 +12,9 @@
   },
   "summary": {
     "off_percent": 0.4,
-    "off_streets": 83,
+    "off_streets": 80,
     "total_streets": 20239,
-    "off_settlements": 10
+    "off_settlements": 9
   },
   "raions": [
     {
@@ -24,17 +23,10 @@
       "off_streets": 80,
       "off_settlements": 9,
       "off_settlements_percent": 15.0
-    },
-    {
-      "name": "Андрушівський",
-      "off_percent": 0.7,
-      "off_streets": 3,
-      "off_settlements": 1,
-      "off_settlements_percent": 2.8
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-14T16:15:30.007358+00:00",
+    "updated_at": "2026-12-14T16:33:27.982111+00:00",
     "summary": {
       "off_percent": 0.0,
       "off_streets": 2,
