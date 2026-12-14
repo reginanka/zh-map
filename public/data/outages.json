@@ -1,25 +1,14 @@
 {
-  "updated_at": "2026-12-14T04:33:26.210685+00:00",
-  "data": {
-    "коростень": 1.4
-  },
+  "updated_at": "2026-12-14T04:51:26.307196+00:00",
+  "data": {},
   "summary": {
     "off_percent": 0.0,
-    "off_streets": 5,
+    "off_streets": 0,
     "total_streets": 20239,
-    "off_settlements": 1
+    "off_settlements": 0
   },
-  "raions": [
-    {
-      "name": "Коростенський",
-      "off_percent": 0.3,
-      "off_streets": 5,
-      "off_settlements": 1,
-      "off_settlements_percent": 0.7
-    }
-  ],
   "repairs": {
-    "updated_at": "2026-12-14T04:33:26.210667+00:00",
+    "updated_at": "2026-12-14T04:51:26.307179+00:00",
     "summary": {
       "off_percent": 0.0,
       "off_streets": 0,
