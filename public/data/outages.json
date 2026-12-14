@@ -1,6 +1,7 @@
 {
-  "updated_at": "2026-12-14T15:03:32.462742+00:00",
+  "updated_at": "2026-12-14T15:21:29.171462+00:00",
   "data": {
+    "червоне": 7.0,
     "садки": 21.7,
     "гвіздярня": 100.0,
     "монастирок": 100.0,
@@ -25,9 +26,9 @@
   },
   "summary": {
     "off_percent": 0.9,
-    "off_streets": 174,
+    "off_streets": 177,
     "total_streets": 20239,
-    "off_settlements": 22
+    "off_settlements": 23
   },
   "raions": [
     {
@@ -45,6 +46,13 @@
       "off_settlements_percent": 7.0
     },
     {
+      "name": "Андрушівський",
+      "off_percent": 0.7,
+      "off_streets": 3,
+      "off_settlements": 1,
+      "off_settlements_percent": 2.8
+    },
+    {
       "name": "Овруцький",
       "off_percent": 0.2,
       "off_streets": 4,
@@ -53,7 +61,7 @@
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-14T15:03:32.462724+00:00",
+    "updated_at": "2026-12-14T15:21:29.171443+00:00",
     "summary": {
       "off_percent": 0.0,
       "off_streets": 5,
