@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T14:27:34.014670+00:00",
+  "updated_at": "2026-12-14T14:45:32.577002+00:00",
   "data": {
     "садки": 21.7,
     "гвіздярня": 100.0,
@@ -70,12 +70,12 @@
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-14T14:27:34.014648+00:00",
+    "updated_at": "2026-12-14T14:45:32.576978+00:00",
     "summary": {
-      "off_percent": 1.1,
-      "off_streets": 219,
+      "off_percent": 1.0,
+      "off_streets": 211,
       "total_streets": 20239,
-      "off_settlements": 36
+      "off_settlements": 34
     },
     "raions": [
       {
@@ -94,17 +94,10 @@
       },
       {
         "name": "Коростишівський",
-        "off_percent": 1.9,
-        "off_streets": 11,
-        "off_settlements": 2,
-        "off_settlements_percent": 3.4
-      },
-      {
-        "name": "Радомишльський",
         "off_percent": 1.0,
-        "off_streets": 7,
-        "off_settlements": 3,
-        "off_settlements_percent": 3.8
+        "off_streets": 6,
+        "off_settlements": 1,
+        "off_settlements_percent": 1.7
       },
       {
         "name": "Чуднівський",
@@ -112,6 +105,13 @@
         "off_streets": 5,
         "off_settlements": 2,
         "off_settlements_percent": 3.3
+      },
+      {
+        "name": "Радомишльський",
+        "off_percent": 0.6,
+        "off_streets": 4,
+        "off_settlements": 2,
+        "off_settlements_percent": 2.5
       },
       {
         "name": "Звягельський",
@@ -145,9 +145,6 @@
     "data": {
       "почуйки": 41.7,
       "дриглів": 30.0,
-      "козіївка": 41.7,
-      "щигліївка": 85.7,
-      "спірне": 100.0,
       "краснобірка": 13.3,
       "великий яблунець": 8.3,
       "старий хмерин": 100.0,
@@ -159,6 +156,7 @@
       "жадьки": 7.1,
       "рудня": 20.0,
       "житомир": 0.4,
+      "щигліївка": 85.7,
       "пулини": 65.2,
       "очеретянка": 81.2,
       "сколобів": 100.0,
