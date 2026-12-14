@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T14:45:32.577002+00:00",
+  "updated_at": "2026-12-14T15:03:32.462742+00:00",
   "data": {
     "садки": 21.7,
     "гвіздярня": 100.0,
@@ -9,9 +9,6 @@
     "залужне": 100.0,
     "романів": 63.2,
     "корчівка": 14.3,
-    "броники": 100.0,
-    "кропивня": 100.0,
-    "романівка": 47.1,
     "васьковичі": 5.9,
     "сарновичі": 100.0,
     "дідковичі": 100.0,
@@ -27,10 +24,10 @@
     "калинівка": 100.0
   },
   "summary": {
-    "off_percent": 1.0,
-    "off_streets": 200,
+    "off_percent": 0.9,
+    "off_streets": 174,
     "total_streets": 20239,
-    "off_settlements": 26
+    "off_settlements": 22
   },
   "raions": [
     {
@@ -48,20 +45,6 @@
       "off_settlements_percent": 7.0
     },
     {
-      "name": "Звягельський",
-      "off_percent": 0.8,
-      "off_streets": 20,
-      "off_settlements": 3,
-      "off_settlements_percent": 1.4
-    },
-    {
-      "name": "Баранівський",
-      "off_percent": 0.7,
-      "off_streets": 6,
-      "off_settlements": 1,
-      "off_settlements_percent": 1.6
-    },
-    {
       "name": "Овруцький",
       "off_percent": 0.2,
       "off_streets": 4,
@@ -70,110 +53,24 @@
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-14T14:45:32.576978+00:00",
+    "updated_at": "2026-12-14T15:03:32.462724+00:00",
     "summary": {
-      "off_percent": 1.0,
-      "off_streets": 211,
+      "off_percent": 0.0,
+      "off_streets": 5,
       "total_streets": 20239,
-      "off_settlements": 34
+      "off_settlements": 2
     },
     "raions": [
-      {
-        "name": "Пулинський",
-        "off_percent": 28.6,
-        "off_streets": 150,
-        "off_settlements": 17,
-        "off_settlements_percent": 27.0
-      },
-      {
-        "name": "Черняхівський",
-        "off_percent": 3.0,
-        "off_streets": 23,
-        "off_settlements": 4,
-        "off_settlements_percent": 7.0
-      },
-      {
-        "name": "Коростишівський",
-        "off_percent": 1.0,
-        "off_streets": 6,
-        "off_settlements": 1,
-        "off_settlements_percent": 1.7
-      },
       {
         "name": "Чуднівський",
         "off_percent": 0.7,
         "off_streets": 5,
         "off_settlements": 2,
         "off_settlements_percent": 3.3
-      },
-      {
-        "name": "Радомишльський",
-        "off_percent": 0.6,
-        "off_streets": 4,
-        "off_settlements": 2,
-        "off_settlements_percent": 2.5
-      },
-      {
-        "name": "Звягельський",
-        "off_percent": 0.5,
-        "off_streets": 12,
-        "off_settlements": 5,
-        "off_settlements_percent": 2.3
-      },
-      {
-        "name": "Попільнянський",
-        "off_percent": 0.4,
-        "off_streets": 5,
-        "off_settlements": 1,
-        "off_settlements_percent": 1.1
-      },
-      {
-        "name": "Житомирський",
-        "off_percent": 0.1,
-        "off_streets": 4,
-        "off_settlements": 1,
-        "off_settlements_percent": 1.2
-      },
-      {
-        "name": "Коростенський",
-        "off_percent": 0.1,
-        "off_streets": 2,
-        "off_settlements": 1,
-        "off_settlements_percent": 0.7
       }
     ],
     "data": {
-      "почуйки": 41.7,
-      "дриглів": 30.0,
-      "краснобірка": 13.3,
-      "великий яблунець": 8.3,
-      "старий хмерин": 100.0,
-      "степанівка": 100.0,
-      "ілляшівка": 100.0,
-      "паранине": 40.0,
-      "селець": 100.0,
-      "браженка": 100.0,
-      "жадьки": 7.1,
-      "рудня": 20.0,
-      "житомир": 0.4,
-      "щигліївка": 85.7,
-      "пулини": 65.2,
-      "очеретянка": 81.2,
-      "сколобів": 100.0,
-      "молодіжне": 100.0,
-      "кошелівка": 71.4,
-      "в'язовець": 100.0,
-      "івановичі": 71.4,
-      "мартинівка": 81.2,
-      "корчівка": 55.6,
-      "ягодинка": 85.7,
-      "ясна поляна": 100.0,
-      "буряківка": 100.0,
-      "стара олександрівка": 100.0,
-      "чернявка": 71.4,
-      "слобідка": 5.9,
-      "соколів": 25.0,
-      "ялинівка": 100.0
+      "дриглів": 30.0
     }
   }
 }
