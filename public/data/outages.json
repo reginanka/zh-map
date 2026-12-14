@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T15:57:31.113654+00:00",
+  "updated_at": "2026-12-14T16:15:30.007378+00:00",
   "data": {
     "червоне": 7.0,
     "садки": 21.7,
@@ -9,26 +9,13 @@
     "ясногород": 100.0,
     "залужне": 100.0,
     "романів": 63.2,
-    "корчівка": 14.3,
-    "васьковичі": 5.9,
-    "сарновичі": 100.0,
-    "дідковичі": 100.0,
-    "берестовець": 100.0,
-    "обиходи": 100.0,
-    "мединівка": 100.0,
-    "межирічка": 100.0,
-    "барди": 100.0,
-    "великий ліс": 83.3,
-    "субине": 100.0,
-    "гута-ксаверівська": 100.0,
-    "рудня-кам'янка": 100.0,
-    "калинівка": 100.0
+    "корчівка": 14.3
   },
   "summary": {
-    "off_percent": 0.9,
-    "off_streets": 177,
+    "off_percent": 0.4,
+    "off_streets": 83,
     "total_streets": 20239,
-    "off_settlements": 23
+    "off_settlements": 10
   },
   "raions": [
     {
@@ -39,46 +26,30 @@
       "off_settlements_percent": 15.0
     },
     {
-      "name": "Коростенський",
-      "off_percent": 5.3,
-      "off_streets": 90,
-      "off_settlements": 10,
-      "off_settlements_percent": 7.0
-    },
-    {
       "name": "Андрушівський",
       "off_percent": 0.7,
       "off_streets": 3,
       "off_settlements": 1,
       "off_settlements_percent": 2.8
-    },
-    {
-      "name": "Овруцький",
-      "off_percent": 0.2,
-      "off_streets": 4,
-      "off_settlements": 3,
-      "off_settlements_percent": 1.6
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-14T15:57:31.113633+00:00",
+    "updated_at": "2026-12-14T16:15:30.007358+00:00",
     "summary": {
       "off_percent": 0.0,
-      "off_streets": 5,
+      "off_streets": 2,
       "total_streets": 20239,
-      "off_settlements": 2
+      "off_settlements": 1
     },
     "raions": [
       {
         "name": "Чуднівський",
-        "off_percent": 0.7,
-        "off_streets": 5,
-        "off_settlements": 2,
-        "off_settlements_percent": 3.3
+        "off_percent": 0.3,
+        "off_streets": 2,
+        "off_settlements": 1,
+        "off_settlements_percent": 1.7
       }
     ],
-    "data": {
-      "дриглів": 30.0
-    }
+    "data": {}
   }
 }
