@@ -1,14 +1,32 @@
 {
-  "updated_at": "2026-12-14T19:15:38.751312+00:00",
-  "data": {},
-  "summary": {
-    "off_percent": 0.0,
-    "off_streets": 0,
-    "total_streets": 20239,
-    "off_settlements": 0
+  "updated_at": "2026-12-14T19:33:31.239308+00:00",
+  "data": {
+    "булдичів": 87.5,
+    "миропіль": 44.1,
+    "колодяжне": 70.0,
+    "печанівка": 100.0,
+    "мала козара": 62.5,
+    "паволочка": 100.0,
+    "шевченка": 100.0,
+    "химрич": 16.7
   },
+  "summary": {
+    "off_percent": 0.3,
+    "off_streets": 70,
+    "total_streets": 20239,
+    "off_settlements": 8
+  },
+  "raions": [
+    {
+      "name": "Романівський",
+      "off_percent": 12.5,
+      "off_streets": 70,
+      "off_settlements": 8,
+      "off_settlements_percent": 13.3
+    }
+  ],
   "repairs": {
-    "updated_at": "2026-12-14T19:15:38.751293+00:00",
+    "updated_at": "2026-12-14T19:33:31.239289+00:00",
     "summary": {
       "off_percent": 0.0,
       "off_streets": 2,
