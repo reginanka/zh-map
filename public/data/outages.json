@@ -1,18 +1,19 @@
 {
-  "updated_at": "2026-12-14T11:27:28.867657+00:00",
+  "updated_at": "2026-12-14T11:45:27.130799+00:00",
   "data": {
     "голубівка": 100.0,
     "кропивня": 100.0,
     "єлизаветівка": 100.0,
     "мала козара": 25.0,
+    "звягель": 0.9,
     "броники": 100.0,
     "романівка": 47.1
   },
   "summary": {
     "off_percent": 0.2,
-    "off_streets": 38,
+    "off_streets": 42,
     "total_streets": 20239,
-    "off_settlements": 7
+    "off_settlements": 8
   },
   "raions": [
     {
@@ -24,10 +25,10 @@
     },
     {
       "name": "Звягельський",
-      "off_percent": 0.8,
-      "off_streets": 20,
-      "off_settlements": 3,
-      "off_settlements_percent": 1.4
+      "off_percent": 1.0,
+      "off_streets": 24,
+      "off_settlements": 4,
+      "off_settlements_percent": 1.8
     },
     {
       "name": "Романівський",
@@ -38,12 +39,12 @@
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-14T11:27:28.867633+00:00",
+    "updated_at": "2026-12-14T11:45:27.130780+00:00",
     "summary": {
-      "off_percent": 1.8,
-      "off_streets": 359,
+      "off_percent": 1.7,
+      "off_streets": 354,
       "total_streets": 20239,
-      "off_settlements": 56
+      "off_settlements": 55
     },
     "raions": [
       {
@@ -96,13 +97,6 @@
         "off_settlements_percent": 3.5
       },
       {
-        "name": "Любарський",
-        "off_percent": 0.8,
-        "off_streets": 5,
-        "off_settlements": 1,
-        "off_settlements_percent": 2.2
-      },
-      {
         "name": "Чуднівський",
         "off_percent": 0.7,
         "off_streets": 5,
@@ -128,7 +122,6 @@
       "житомир": 0.7,
       "василівка": 43.5,
       "вертокиївка": 33.3,
-      "любар": 16.7,
       "бистріївка": 100.0,
       "верлок": 100.0,
       "глухів перший": 100.0,
