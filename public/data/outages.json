@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T17:09:30.655454+00:00",
+  "updated_at": "2026-12-15T17:27:28.915733+00:00",
   "data": {
     "зарубинці": 100.0,
     "лісівка": 100.0,
@@ -57,7 +57,7 @@
     "пузирки": 100.0,
     "бурківці": 20.0,
     "красногірка": 100.0,
-    "пилипівка": 100.0,
+    "пилипівка": 95.0,
     "йосипівка": 100.0,
     "красносілка": 100.0,
     "вільшанка": 41.7,
@@ -121,7 +121,6 @@
     "вирва": 100.0,
     "біла криниця": 92.9,
     "вишевичі": 34.8,
-    "котівка": 14.3,
     "ірша": 100.0,
     "осів": 100.0,
     "разіне": 100.0,
@@ -130,9 +129,9 @@
   },
   "summary": {
     "off_percent": 8.3,
-    "off_streets": 1684,
+    "off_streets": 1683,
     "total_streets": 20239,
-    "off_settlements": 136
+    "off_settlements": 135
   },
   "raions": [
     {
@@ -144,8 +143,8 @@
     },
     {
       "name": "Чуднівський",
-      "off_percent": 46.2,
-      "off_streets": 326,
+      "off_percent": 46.0,
+      "off_streets": 325,
       "off_settlements": 31,
       "off_settlements_percent": 51.7
     },
@@ -159,16 +158,16 @@
     {
       "name": "Житомирський",
       "off_percent": 10.1,
-      "off_streets": 281,
-      "off_settlements": 29,
-      "off_settlements_percent": 34.1
+      "off_streets": 282,
+      "off_settlements": 30,
+      "off_settlements_percent": 35.3
     },
     {
       "name": "Радомишльський",
-      "off_percent": 9.7,
-      "off_streets": 70,
-      "off_settlements": 10,
-      "off_settlements_percent": 12.7
+      "off_percent": 9.5,
+      "off_streets": 69,
+      "off_settlements": 9,
+      "off_settlements_percent": 11.4
     },
     {
       "name": "Любарський",
@@ -193,7 +192,7 @@
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-15T17:09:30.655437+00:00",
+    "updated_at": "2026-12-15T17:27:28.915715+00:00",
     "summary": {
       "off_percent": 0.0,
       "off_streets": 0,
