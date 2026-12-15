@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T05:27:29.937991+00:00",
+  "updated_at": "2026-12-15T05:45:29.457717+00:00",
   "data": {
     "лісівка": 100.0,
     "гарапівка": 100.0,
@@ -41,18 +41,13 @@
     "нова олександрівка": 85.7,
     "іванківці": 100.0,
     "хажин": 88.2,
-    "пузирки": 100.0,
-    "василівка": 40.0,
-    "парипси": 10.0,
-    "харліївка": 83.3,
-    "макарівка": 11.8,
-    "ходорків": 12.5
+    "пузирки": 100.0
   },
   "summary": {
-    "off_percent": 3.8,
-    "off_streets": 768,
+    "off_percent": 3.7,
+    "off_streets": 740,
     "total_streets": 20239,
-    "off_settlements": 51
+    "off_settlements": 44
   },
   "raions": [
     {
@@ -68,17 +63,10 @@
       "off_streets": 518,
       "off_settlements": 27,
       "off_settlements_percent": 42.9
-    },
-    {
-      "name": "Попільнянський",
-      "off_percent": 2.0,
-      "off_streets": 28,
-      "off_settlements": 7,
-      "off_settlements_percent": 7.6
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-15T05:27:29.937969+00:00",
+    "updated_at": "2026-12-15T05:45:29.457698+00:00",
     "summary": {
       "off_percent": 0.0,
       "off_streets": 2,
