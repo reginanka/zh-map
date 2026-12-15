@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T03:57:27.336011+00:00",
+  "updated_at": "2026-12-15T04:15:31.137379+00:00",
   "data": {
     "лісівка": 100.0,
     "гарапівка": 100.0,
@@ -15,13 +15,18 @@
     "мала п'ятигірка": 100.0,
     "міньківці": 92.3,
     "нехворощ": 82.4,
-    "града": 100.0
+    "града": 100.0,
+    "василівка": 40.0,
+    "парипси": 10.0,
+    "харліївка": 83.3,
+    "макарівка": 11.8,
+    "ходорків": 12.5
   },
   "summary": {
-    "off_percent": 0.9,
-    "off_streets": 173,
+    "off_percent": 1.0,
+    "off_streets": 201,
     "total_streets": 20239,
-    "off_settlements": 16
+    "off_settlements": 23
   },
   "raions": [
     {
@@ -30,10 +35,17 @@
       "off_streets": 173,
       "off_settlements": 16,
       "off_settlements_percent": 44.4
+    },
+    {
+      "name": "Попільнянський",
+      "off_percent": 2.0,
+      "off_streets": 28,
+      "off_settlements": 7,
+      "off_settlements_percent": 7.6
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-15T03:57:27.335994+00:00",
+    "updated_at": "2026-12-15T04:15:31.137365+00:00",
     "summary": {
       "off_percent": 0.0,
       "off_streets": 2,
