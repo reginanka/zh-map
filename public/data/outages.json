@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T12:21:40.348646+00:00",
+  "updated_at": "2026-12-16T12:39:31.875342+00:00",
   "data": {
     "лісівка": 100.0,
     "гарапівка": 100.0,
@@ -13,20 +13,14 @@
     "мостове": 100.0,
     "ярешки": 100.0,
     "гальчин": 5.3,
-    "звягель": 15.1,
-    "майстрів": 35.0,
-    "наталівка": 93.3,
-    "олександрівка": 100.0,
-    "маковиці": 77.8,
-    "пилиповичі": 8.3,
-    "єлизаветпіль": 100.0,
+    "звягель": 21.2,
     "гладковичі": 6.1
   },
   "summary": {
-    "off_percent": 1.4,
-    "off_streets": 282,
+    "off_percent": 1.2,
+    "off_streets": 250,
     "total_streets": 20239,
-    "off_settlements": 21
+    "off_settlements": 15
   },
   "raions": [
     {
@@ -38,10 +32,10 @@
     },
     {
       "name": "Звягельський",
-      "off_percent": 5.2,
-      "off_streets": 129,
-      "off_settlements": 7,
-      "off_settlements_percent": 3.2
+      "off_percent": 3.9,
+      "off_streets": 97,
+      "off_settlements": 1,
+      "off_settlements_percent": 0.5
     },
     {
       "name": "Овруцький",
@@ -52,21 +46,14 @@
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-16T12:21:40.348621+00:00",
+    "updated_at": "2026-12-16T12:39:31.875324+00:00",
     "summary": {
-      "off_percent": 2.1,
-      "off_streets": 419,
+      "off_percent": 1.9,
+      "off_streets": 377,
       "total_streets": 20239,
-      "off_settlements": 61
+      "off_settlements": 54
     },
     "raions": [
-      {
-        "name": "Коростишівський",
-        "off_percent": 7.2,
-        "off_streets": 42,
-        "off_settlements": 6,
-        "off_settlements_percent": 10.3
-      },
       {
         "name": "Житомирський",
         "off_percent": 6.4,
@@ -110,11 +97,11 @@
         "off_settlements_percent": 2.5
       },
       {
-        "name": "Любарський",
-        "off_percent": 0.6,
+        "name": "Коростишівський",
+        "off_percent": 0.7,
         "off_streets": 4,
-        "off_settlements": 2,
-        "off_settlements_percent": 4.3
+        "off_settlements": 1,
+        "off_settlements_percent": 1.7
       },
       {
         "name": "Бердичівський",
@@ -157,13 +144,7 @@
       "руденька": 66.7,
       "глибочок": 100.0,
       "оліївка": 7.1,
-      "коростишів": 6.3,
       "голубівка": 80.0,
-      "високий камінь": 100.0,
-      "козіївка": 100.0,
-      "бобрик": 25.0,
-      "городське": 100.0,
-      "стрижівка": 8.7,
       "пилиповичі": 30.8,
       "спірне": 100.0,
       "коростень": 1.2,
