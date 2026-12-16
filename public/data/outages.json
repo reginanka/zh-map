@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T09:21:28.767324+00:00",
+  "updated_at": "2026-12-16T09:39:34.959200+00:00",
   "data": {
     "лісівка": 100.0,
     "гарапівка": 100.0,
@@ -13,6 +13,7 @@
     "мостове": 100.0,
     "ярешки": 100.0,
     "гальчин": 5.3,
+    "привороття": 11.8,
     "житомир": 6.7,
     "звягель": 4.8,
     "майстрів": 5.0,
@@ -21,9 +22,9 @@
   },
   "summary": {
     "off_percent": 1.2,
-    "off_streets": 248,
+    "off_streets": 250,
     "total_streets": 20239,
-    "off_settlements": 18
+    "off_settlements": 19
   },
   "raions": [
     {
@@ -48,6 +49,13 @@
       "off_settlements_percent": 1.4
     },
     {
+      "name": "Брусилівський",
+      "off_percent": 0.6,
+      "off_streets": 2,
+      "off_settlements": 1,
+      "off_settlements_percent": 3.3
+    },
+    {
       "name": "Овруцький",
       "off_percent": 0.2,
       "off_streets": 3,
@@ -56,7 +64,7 @@
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-16T09:21:28.767297+00:00",
+    "updated_at": "2026-12-16T09:39:34.959175+00:00",
     "summary": {
       "off_percent": 2.5,
       "off_streets": 502,
