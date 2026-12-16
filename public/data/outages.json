@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T19:33:37.950138+00:00",
+  "updated_at": "2026-12-16T19:51:32.990843+00:00",
   "data": {
     "слобідка": 44.4,
     "улашанівка": 100.0,
@@ -16,20 +16,13 @@
     "андріївка": 42.9,
     "ягодинка": 57.1,
     "веселе": 100.0,
-    "науменка": 100.0,
-    "щербини": 100.0,
-    "дідушанка": 100.0,
-    "нераж": 100.0,
-    "видибор": 50.0,
-    "ганнопіль": 100.0,
-    "ялинівка": 100.0,
     "звягель": 17.7
   },
   "summary": {
-    "off_percent": 1.2,
-    "off_streets": 247,
+    "off_percent": 1.0,
+    "off_streets": 210,
     "total_streets": 20239,
-    "off_settlements": 25
+    "off_settlements": 18
   },
   "raions": [
     {
@@ -40,13 +33,6 @@
       "off_settlements_percent": 27.0
     },
     {
-      "name": "Черняхівський",
-      "off_percent": 4.9,
-      "off_streets": 37,
-      "off_settlements": 7,
-      "off_settlements_percent": 12.3
-    },
-    {
       "name": "Звягельський",
       "off_percent": 3.2,
       "off_streets": 81,
@@ -55,7 +41,7 @@
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-16T19:33:37.950118+00:00",
+    "updated_at": "2026-12-16T19:51:32.990769+00:00",
     "summary": {
       "off_percent": 0.0,
       "off_streets": 0,
