@@ -1,31 +1,14 @@
 {
-  "updated_at": "2026-12-16T22:15:28.087943+00:00",
-  "data": {
-    "звягель": 39.4,
-    "кущове": 42.9,
-    "чижівка": 89.5,
-    "вишківка": 100.0,
-    "велика горбаша": 7.1,
-    "нова романівка": 7.7,
-    "івашківка": 14.3
-  },
+  "updated_at": "2026-12-16T22:33:28.952160+00:00",
+  "data": {},
   "summary": {
-    "off_percent": 1.0,
-    "off_streets": 208,
+    "off_percent": 0.0,
+    "off_streets": 0,
     "total_streets": 20239,
-    "off_settlements": 8
+    "off_settlements": 0
   },
-  "raions": [
-    {
-      "name": "Звягельський",
-      "off_percent": 8.3,
-      "off_streets": 208,
-      "off_settlements": 8,
-      "off_settlements_percent": 3.6
-    }
-  ],
   "repairs": {
-    "updated_at": "2026-12-16T22:15:28.087923+00:00",
+    "updated_at": "2026-12-16T22:33:28.952143+00:00",
     "summary": {
       "off_percent": 0.0,
       "off_streets": 0,
