@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T07:15:31.828042+00:00",
+  "updated_at": "2026-12-16T07:33:31.043721+00:00",
   "data": {
     "хорошів": 100.0,
     "нова борова": 76.7,
@@ -76,8 +76,6 @@
     "копелянка": 100.0,
     "краснорічка": 100.0,
     "мар'янівка": 100.0,
-    "житомир": 8.9,
-    "довжик": 6.1,
     "рудня": 25.0,
     "новина": 100.0,
     "ришавка": 100.0,
@@ -87,10 +85,10 @@
     "мошківка": 100.0
   },
   "summary": {
-    "off_percent": 3.7,
-    "off_streets": 741,
+    "off_percent": 3.2,
+    "off_streets": 647,
     "total_streets": 20239,
-    "off_settlements": 88
+    "off_settlements": 84
   },
   "raions": [
     {
@@ -101,13 +99,6 @@
       "off_settlements_percent": 100.0
     },
     {
-      "name": "Житомирський",
-      "off_percent": 3.4,
-      "off_streets": 94,
-      "off_settlements": 4,
-      "off_settlements_percent": 4.7
-    },
-    {
       "name": "Коростенський",
       "off_percent": 2.4,
       "off_streets": 41,
@@ -116,7 +107,7 @@
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-16T07:15:31.828019+00:00",
+    "updated_at": "2026-12-16T07:33:31.043700+00:00",
     "summary": {
       "off_percent": 3.1,
       "off_streets": 635,
