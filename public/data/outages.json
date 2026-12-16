@@ -1,19 +1,7 @@
 {
-  "updated_at": "2026-12-16T14:09:34.342901+00:00",
+  "updated_at": "2026-12-16T14:27:36.708665+00:00",
   "data": {
-    "лісівка": 100.0,
-    "гарапівка": 100.0,
-    "павелки": 100.0,
-    "бровки другі": 61.5,
-    "бровки перші": 100.0,
-    "городище": 100.0,
-    "лебединці": 100.0,
-    "любимівка": 100.0,
-    "міньківці": 100.0,
-    "мостове": 100.0,
-    "ярешки": 100.0,
-    "гальчин": 5.3,
-    "житомир": 7.3,
+    "житомир": 7.1,
     "болярка": 80.0,
     "теснівка": 30.0,
     "лісівщина": 100.0,
@@ -172,10 +160,10 @@
     "рокитне": 100.0
   },
   "summary": {
-    "off_percent": 11.9,
-    "off_streets": 2413,
+    "off_percent": 11.2,
+    "off_streets": 2261,
     "total_streets": 20239,
-    "off_settlements": 183
+    "off_settlements": 170
   },
   "raions": [
     {
@@ -193,13 +181,6 @@
       "off_settlements_percent": 71.1
     },
     {
-      "name": "Андрушівський",
-      "off_percent": 34.6,
-      "off_streets": 150,
-      "off_settlements": 13,
-      "off_settlements_percent": 36.1
-    },
-    {
       "name": "Звягельський",
       "off_percent": 3.9,
       "off_streets": 97,
@@ -209,7 +190,7 @@
     {
       "name": "Житомирський",
       "off_percent": 2.6,
-      "off_streets": 73,
+      "off_streets": 71,
       "off_settlements": 1,
       "off_settlements_percent": 1.2
     },
@@ -222,27 +203,27 @@
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-16T14:09:34.342879+00:00",
+    "updated_at": "2026-12-16T14:27:36.708647+00:00",
     "summary": {
-      "off_percent": 1.8,
-      "off_streets": 370,
+      "off_percent": 1.5,
+      "off_streets": 313,
       "total_streets": 20239,
-      "off_settlements": 52
+      "off_settlements": 42
     },
     "raions": [
-      {
-        "name": "Житомирський",
-        "off_percent": 6.4,
-        "off_streets": 179,
-        "off_settlements": 16,
-        "off_settlements_percent": 18.8
-      },
       {
         "name": "Олевський",
         "off_percent": 5.1,
         "off_streets": 45,
         "off_settlements": 6,
         "off_settlements_percent": 9.8
+      },
+      {
+        "name": "Житомирський",
+        "off_percent": 4.5,
+        "off_streets": 126,
+        "off_settlements": 7,
+        "off_settlements_percent": 8.2
       },
       {
         "name": "Черняхівський",
@@ -266,18 +247,18 @@
         "off_settlements_percent": 5.9
       },
       {
-        "name": "Радомишльський",
-        "off_percent": 1.0,
-        "off_streets": 7,
-        "off_settlements": 2,
-        "off_settlements_percent": 2.5
-      },
-      {
         "name": "Коростенський",
         "off_percent": 0.4,
         "off_streets": 6,
         "off_settlements": 2,
         "off_settlements_percent": 1.4
+      },
+      {
+        "name": "Радомишльський",
+        "off_percent": 0.4,
+        "off_streets": 3,
+        "off_settlements": 1,
+        "off_settlements_percent": 1.3
       },
       {
         "name": "Чуднівський",
@@ -298,20 +279,11 @@
       "іванків": 28.6,
       "зороків": 100.0,
       "вишпіль": 100.0,
-      "соснівка": 12.5,
       "піски": 76.9,
       "млинище": 27.3,
       "скоморохи": 69.6,
-      "висока піч": 6.2,
-      "нова рудня": 100.0,
-      "буки": 6.2,
-      "крути": 100.0,
-      "рудня-пошта": 55.6,
-      "руденька": 66.7,
-      "глибочок": 100.0,
       "житомир": 7.8,
       "оліївка": 7.1,
-      "пилиповичі": 30.8,
       "спірне": 100.0,
       "коростень": 1.2,
       "степанівка": 100.0,
