@@ -1,6 +1,7 @@
 {
-  "updated_at": "2026-12-17T14:09:36.182161+00:00",
+  "updated_at": "2026-12-17T14:27:59.944257+00:00",
   "data": {
+    "іванків": 71.4,
     "будо-рижани": 100.0,
     "радичі": 100.0,
     "стебниця": 100.0,
@@ -11,6 +12,7 @@
     "станишівка": 57.7,
     "житомир": 0.1,
     "новогуйвинське": 69.6,
+    "глибочиця": 7.1,
     "слобода-селець": 72.7,
     "озерянка": 95.2,
     "ружки": 100.0,
@@ -162,10 +164,10 @@
     "привар": 100.0
   },
   "summary": {
-    "off_percent": 9.8,
-    "off_streets": 1989,
+    "off_percent": 10.0,
+    "off_streets": 2015,
     "total_streets": 20239,
-    "off_settlements": 167
+    "off_settlements": 170
   },
   "raions": [
     {
@@ -191,10 +193,17 @@
     },
     {
       "name": "Житомирський",
-      "off_percent": 5.6,
-      "off_streets": 156,
-      "off_settlements": 8,
-      "off_settlements_percent": 9.4
+      "off_percent": 5.8,
+      "off_streets": 162,
+      "off_settlements": 9,
+      "off_settlements_percent": 10.6
+    },
+    {
+      "name": "Андрушівський",
+      "off_percent": 4.6,
+      "off_streets": 20,
+      "off_settlements": 2,
+      "off_settlements_percent": 5.6
     },
     {
       "name": "Черняхівський",
@@ -212,12 +221,12 @@
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-17T14:09:36.182136+00:00",
+    "updated_at": "2026-12-17T14:27:59.944235+00:00",
     "summary": {
-      "off_percent": 2.1,
-      "off_streets": 424,
+      "off_percent": 1.9,
+      "off_streets": 394,
       "total_streets": 20239,
-      "off_settlements": 53
+      "off_settlements": 50
     },
     "raions": [
       {
@@ -256,13 +265,6 @@
         "off_settlements_percent": 1.3
       },
       {
-        "name": "Звягельський",
-        "off_percent": 1.2,
-        "off_streets": 30,
-        "off_settlements": 3,
-        "off_settlements_percent": 1.4
-      },
-      {
         "name": "Чуднівський",
         "off_percent": 1.1,
         "off_streets": 8,
@@ -281,9 +283,6 @@
       "іванків": 28.6,
       "зороків": 100.0,
       "вишпіль": 100.0,
-      "суховоля": 100.0,
-      "калинівка": 100.0,
-      "партизанське": 100.0,
       "лазарівка": 100.0,
       "брусилів": 13.4,
       "яструбна": 100.0,
@@ -297,6 +296,7 @@
       "старицьке": 50.0,
       "глибочок": 100.0,
       "глибочиця": 75.3,
+      "калинівка": 100.0,
       "житомир": 1.2,
       "скоморохи": 69.6,
       "оліївка": 7.1,
