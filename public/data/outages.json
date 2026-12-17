@@ -1,14 +1,27 @@
 {
-  "updated_at": "2026-12-17T23:09:28.830154+00:00",
-  "data": {},
-  "summary": {
-    "off_percent": 0.0,
-    "off_streets": 0,
-    "total_streets": 20239,
-    "off_settlements": 0
+  "updated_at": "2026-12-17T23:27:27.023060+00:00",
+  "data": {
+    "житомир": 0.2,
+    "довжик": 38.8,
+    "іванівка": 18.2
   },
+  "summary": {
+    "off_percent": 0.2,
+    "off_streets": 41,
+    "total_streets": 20239,
+    "off_settlements": 5
+  },
+  "raions": [
+    {
+      "name": "Житомирський",
+      "off_percent": 1.5,
+      "off_streets": 41,
+      "off_settlements": 5,
+      "off_settlements_percent": 5.9
+    }
+  ],
   "repairs": {
-    "updated_at": "2026-12-17T23:09:28.830137+00:00",
+    "updated_at": "2026-12-17T23:27:27.023038+00:00",
     "summary": {
       "off_percent": 0.0,
       "off_streets": 0,
