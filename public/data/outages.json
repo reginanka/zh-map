@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T07:15:27.844754+00:00",
+  "updated_at": "2026-12-17T07:33:34.210601+00:00",
   "data": {
     "нивки": 100.0,
     "клочки": 14.3,
@@ -25,12 +25,12 @@
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-17T07:15:27.844732+00:00",
+    "updated_at": "2026-12-17T07:33:34.210556+00:00",
     "summary": {
-      "off_percent": 2.9,
-      "off_streets": 595,
+      "off_percent": 3.0,
+      "off_streets": 598,
       "total_streets": 20239,
-      "off_settlements": 73
+      "off_settlements": 74
     },
     "raions": [
       {
@@ -95,6 +95,13 @@
         "off_streets": 3,
         "off_settlements": 2,
         "off_settlements_percent": 4.3
+      },
+      {
+        "name": "Бердичівський",
+        "off_percent": 0.3,
+        "off_streets": 3,
+        "off_settlements": 1,
+        "off_settlements_percent": 1.6
       },
       {
         "name": "Коростенський",
