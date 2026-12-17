@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T16:33:34.938881+00:00",
+  "updated_at": "2026-12-17T16:51:47.087516+00:00",
   "data": {
     "будо-рижани": 100.0,
     "радичі": 100.0,
@@ -9,11 +9,7 @@
     "катеринівка": 100.0,
     "нові жадьки": 75.0,
     "глибочиця": 7.1,
-    "звягель": 26.0,
-    "гульськ": 6.1,
     "чижівка": 5.3,
-    "стриєва": 14.3,
-    "сусли": 15.0,
     "куліші": 65.2,
     "хутір-мокляки": 63.6,
     "тайки": 100.0,
@@ -80,18 +76,18 @@
     "старий хмерин": 100.0
   },
   "summary": {
-    "off_percent": 3.2,
-    "off_streets": 643,
+    "off_percent": 2.6,
+    "off_streets": 518,
     "total_streets": 20239,
-    "off_settlements": 84
+    "off_settlements": 80
   },
   "raions": [
     {
       "name": "Звягельський",
-      "off_percent": 23.8,
-      "off_streets": 594,
-      "off_settlements": 76,
-      "off_settlements_percent": 34.4
+      "off_percent": 18.8,
+      "off_streets": 469,
+      "off_settlements": 72,
+      "off_settlements_percent": 32.6
     },
     {
       "name": "Хорошівський",
@@ -116,7 +112,7 @@
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-17T16:33:34.938861+00:00",
+    "updated_at": "2026-12-17T16:51:47.087496+00:00",
     "summary": {
       "off_percent": 0.6,
       "off_streets": 114,
