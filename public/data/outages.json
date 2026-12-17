@@ -1,14 +1,31 @@
 {
-  "updated_at": "2026-12-17T06:39:34.772245+00:00",
-  "data": {},
-  "summary": {
-    "off_percent": 0.0,
-    "off_streets": 0,
-    "total_streets": 20239,
-    "off_settlements": 0
+  "updated_at": "2026-12-17T06:57:37.593277+00:00",
+  "data": {
+    "нивки": 100.0,
+    "клочки": 14.3,
+    "збраньківці": 100.0,
+    "личмани": 100.0,
+    "гладковицька кам'янка": 100.0,
+    "магдин": 100.0,
+    "привар": 100.0
   },
+  "summary": {
+    "off_percent": 0.1,
+    "off_streets": 15,
+    "total_streets": 20239,
+    "off_settlements": 7
+  },
+  "raions": [
+    {
+      "name": "Овруцький",
+      "off_percent": 0.8,
+      "off_streets": 15,
+      "off_settlements": 7,
+      "off_settlements_percent": 3.8
+    }
+  ],
   "repairs": {
-    "updated_at": "2026-12-17T06:39:34.772218+00:00",
+    "updated_at": "2026-12-17T06:57:37.593250+00:00",
     "summary": {
       "off_percent": 3.1,
       "off_streets": 631,
