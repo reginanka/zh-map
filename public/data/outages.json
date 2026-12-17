@@ -1,36 +1,14 @@
 {
-  "updated_at": "2026-12-17T19:51:34.592380+00:00",
-  "data": {
-    "нові жадьки": 75.0,
-    "кожухівка": 100.0,
-    "коростень": 5.2,
-    "купище": 11.1,
-    "клочеве": 20.0
-  },
+  "updated_at": "2026-12-17T20:09:33.746809+00:00",
+  "data": {},
   "summary": {
-    "off_percent": 0.2,
-    "off_streets": 35,
+    "off_percent": 0.0,
+    "off_streets": 0,
     "total_streets": 20239,
-    "off_settlements": 5
+    "off_settlements": 0
   },
-  "raions": [
-    {
-      "name": "Коростенський",
-      "off_percent": 1.9,
-      "off_streets": 32,
-      "off_settlements": 4,
-      "off_settlements_percent": 2.8
-    },
-    {
-      "name": "Черняхівський",
-      "off_percent": 0.4,
-      "off_streets": 3,
-      "off_settlements": 1,
-      "off_settlements_percent": 1.8
-    }
-  ],
   "repairs": {
-    "updated_at": "2026-12-17T19:51:34.592336+00:00",
+    "updated_at": "2026-12-17T20:09:33.746793+00:00",
     "summary": {
       "off_percent": 0.0,
       "off_streets": 0,
