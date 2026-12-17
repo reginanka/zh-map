@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T10:15:31.355450+00:00",
+  "updated_at": "2026-12-17T10:33:42.850565+00:00",
   "data": {
     "яроповичі": 18.2,
     "будо-рижани": 100.0,
@@ -157,16 +157,15 @@
     "гладковицька кам'янка": 100.0,
     "магдин": 100.0,
     "привар": 100.0,
-    "коростень": 1.7,
     "іванівка": 61.5,
     "рубанка": 100.0,
     "жабоч": 100.0
   },
   "summary": {
-    "off_percent": 9.8,
-    "off_streets": 1977,
+    "off_percent": 9.7,
+    "off_streets": 1971,
     "total_streets": 20239,
-    "off_settlements": 169
+    "off_settlements": 168
   },
   "raions": [
     {
@@ -217,20 +216,13 @@
       "off_streets": 2,
       "off_settlements": 1,
       "off_settlements_percent": 2.8
-    },
-    {
-      "name": "Коростенський",
-      "off_percent": 0.4,
-      "off_streets": 6,
-      "off_settlements": 1,
-      "off_settlements_percent": 0.7
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-17T10:15:31.355427+00:00",
+    "updated_at": "2026-12-17T10:33:42.850542+00:00",
     "summary": {
       "off_percent": 3.4,
-      "off_streets": 694,
+      "off_streets": 680,
       "total_streets": 20239,
       "off_settlements": 75
     },
@@ -264,13 +256,6 @@
         "off_settlements_percent": 7.0
       },
       {
-        "name": "Радомишльський",
-        "off_percent": 3.9,
-        "off_streets": 28,
-        "off_settlements": 2,
-        "off_settlements_percent": 2.5
-      },
-      {
         "name": "Звягельський",
         "off_percent": 3.3,
         "off_streets": 82,
@@ -283,6 +268,13 @@
         "off_streets": 41,
         "off_settlements": 9,
         "off_settlements_percent": 9.8
+      },
+      {
+        "name": "Радомишльський",
+        "off_percent": 1.9,
+        "off_streets": 14,
+        "off_settlements": 2,
+        "off_settlements_percent": 2.5
       },
       {
         "name": "Чуднівський",
@@ -340,8 +332,8 @@
       "котелянка": 100.0,
       "дерганівка": 8.3,
       "кордонівка": 100.0,
-      "радомишль": 14.7,
       "городчин": 100.0,
+      "радомишль": 7.1,
       "суховоля": 100.0,
       "партизанське": 100.0,
       "броницька гута": 94.4,
