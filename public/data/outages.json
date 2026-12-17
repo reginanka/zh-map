@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T08:09:36.019359+00:00",
+  "updated_at": "2026-12-17T08:27:30.344561+00:00",
   "data": {
     "будо-рижани": 100.0,
     "радичі": 100.0,
@@ -7,6 +7,7 @@
     "гайки": 100.0,
     "рижани": 9.1,
     "катеринівка": 100.0,
+    "тетерівка": 10.2,
     "нивки": 100.0,
     "клочки": 14.3,
     "збраньківці": 100.0,
@@ -21,9 +22,9 @@
   },
   "summary": {
     "off_percent": 0.4,
-    "off_streets": 74,
+    "off_streets": 85,
     "total_streets": 20239,
-    "off_settlements": 18
+    "off_settlements": 19
   },
   "raions": [
     {
@@ -48,6 +49,13 @@
       "off_settlements_percent": 3.8
     },
     {
+      "name": "Житомирський",
+      "off_percent": 0.4,
+      "off_streets": 11,
+      "off_settlements": 1,
+      "off_settlements_percent": 1.2
+    },
+    {
       "name": "Коростенський",
       "off_percent": 0.4,
       "off_streets": 6,
@@ -56,7 +64,7 @@
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-17T08:09:36.019338+00:00",
+    "updated_at": "2026-12-17T08:27:30.344539+00:00",
     "summary": {
       "off_percent": 2.9,
       "off_streets": 597,
