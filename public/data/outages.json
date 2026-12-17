@@ -1,6 +1,7 @@
 {
-  "updated_at": "2026-12-17T08:27:30.344561+00:00",
+  "updated_at": "2026-12-17T08:45:35.975925+00:00",
   "data": {
+    "яроповичі": 18.2,
     "будо-рижани": 100.0,
     "радичі": 100.0,
     "стебниця": 100.0,
@@ -22,9 +23,9 @@
   },
   "summary": {
     "off_percent": 0.4,
-    "off_streets": 85,
+    "off_streets": 87,
     "total_streets": 20239,
-    "off_settlements": 19
+    "off_settlements": 20
   },
   "raions": [
     {
@@ -49,6 +50,13 @@
       "off_settlements_percent": 3.8
     },
     {
+      "name": "Андрушівський",
+      "off_percent": 0.5,
+      "off_streets": 2,
+      "off_settlements": 1,
+      "off_settlements_percent": 2.8
+    },
+    {
       "name": "Житомирський",
       "off_percent": 0.4,
       "off_streets": 11,
@@ -64,7 +72,7 @@
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-17T08:27:30.344539+00:00",
+    "updated_at": "2026-12-17T08:45:35.975904+00:00",
     "summary": {
       "off_percent": 2.9,
       "off_streets": 597,
