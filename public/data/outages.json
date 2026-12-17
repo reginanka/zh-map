@@ -1,31 +1,14 @@
 {
-  "updated_at": "2026-12-17T00:03:29.899899+00:00",
-  "data": {
-    "звягель": 15.1,
-    "майстрів": 35.0,
-    "наталівка": 93.3,
-    "олександрівка": 100.0,
-    "маковиці": 77.8,
-    "пилиповичі": 8.3,
-    "єлизаветпіль": 100.0
-  },
+  "updated_at": "2026-12-17T00:21:45.468507+00:00",
+  "data": {},
   "summary": {
-    "off_percent": 0.6,
-    "off_streets": 129,
+    "off_percent": 0.0,
+    "off_streets": 0,
     "total_streets": 20239,
-    "off_settlements": 7
+    "off_settlements": 0
   },
-  "raions": [
-    {
-      "name": "Звягельський",
-      "off_percent": 5.2,
-      "off_streets": 129,
-      "off_settlements": 7,
-      "off_settlements_percent": 3.2
-    }
-  ],
   "repairs": {
-    "updated_at": "2026-12-17T00:03:29.899877+00:00",
+    "updated_at": "2026-12-17T00:21:45.468483+00:00",
     "summary": {
       "off_percent": 0.0,
       "off_streets": 0,
