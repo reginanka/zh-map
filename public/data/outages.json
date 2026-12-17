@@ -1,14 +1,25 @@
 {
-  "updated_at": "2026-12-17T04:33:32.593270+00:00",
-  "data": {},
+  "updated_at": "2026-12-17T04:51:25.613285+00:00",
+  "data": {
+    "малин": 2.7
+  },
   "summary": {
     "off_percent": 0.0,
-    "off_streets": 0,
+    "off_streets": 8,
     "total_streets": 20239,
-    "off_settlements": 0
+    "off_settlements": 1
   },
+  "raions": [
+    {
+      "name": "Малинський",
+      "off_percent": 0.7,
+      "off_streets": 8,
+      "off_settlements": 1,
+      "off_settlements_percent": 1.0
+    }
+  ],
   "repairs": {
-    "updated_at": "2026-12-17T04:33:32.593252+00:00",
+    "updated_at": "2026-12-17T04:51:25.613263+00:00",
     "summary": {
       "off_percent": 0.0,
       "off_streets": 0,
