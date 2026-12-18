@@ -1,6 +1,7 @@
 {
-  "updated_at": "2026-12-18T16:33:33.863632+00:00",
+  "updated_at": "2026-12-18T16:51:40.267616+00:00",
   "data": {
+    "житомир": 0.6,
     "болярка": 20.0,
     "холосне": 36.4,
     "злобичі": 100.0,
@@ -50,10 +51,10 @@
     "калинівка": 100.0
   },
   "summary": {
-    "off_percent": 3.0,
-    "off_streets": 617,
+    "off_percent": 3.1,
+    "off_streets": 623,
     "total_streets": 20239,
-    "off_settlements": 49
+    "off_settlements": 50
   },
   "raions": [
     {
@@ -71,6 +72,13 @@
       "off_settlements_percent": 15.0
     },
     {
+      "name": "Житомирський",
+      "off_percent": 0.2,
+      "off_streets": 6,
+      "off_settlements": 1,
+      "off_settlements_percent": 1.2
+    },
+    {
       "name": "Овруцький",
       "off_percent": 0.2,
       "off_streets": 4,
@@ -79,7 +87,7 @@
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-18T16:33:33.863613+00:00",
+    "updated_at": "2026-12-18T16:51:40.267600+00:00",
     "summary": {
       "off_percent": 0.0,
       "off_streets": 0,
