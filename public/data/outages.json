@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-18T20:27:30.040592+00:00",
+  "updated_at": "2026-12-18T20:45:48.561249+00:00",
   "data": {
     "привороття": 11.8,
     "житомир": 0.6,
-    "коростишів": 22.6,
+    "коростишів": 21.1,
     "красносілка": 100.0,
     "бондарі": 100.0,
     "малий кобилин": 12.5,
@@ -14,15 +14,15 @@
   },
   "summary": {
     "off_percent": 0.5,
-    "off_streets": 97,
+    "off_streets": 94,
     "total_streets": 20239,
     "off_settlements": 10
   },
   "raions": [
     {
       "name": "Коростишівський",
-      "off_percent": 7.4,
-      "off_streets": 43,
+      "off_percent": 6.9,
+      "off_streets": 40,
       "off_settlements": 1,
       "off_settlements_percent": 1.7
     },
@@ -49,7 +49,7 @@
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-18T20:27:30.040571+00:00",
+    "updated_at": "2026-12-18T20:45:48.561227+00:00",
     "summary": {
       "off_percent": 3.0,
       "off_streets": 606,
