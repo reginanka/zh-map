@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T11:27:37.503696+00:00",
+  "updated_at": "2026-12-18T11:45:35.522072+00:00",
   "data": {
     "привороття": 5.9,
     "осівці": 50.0,
@@ -14,7 +14,7 @@
     "раковичі": 100.0,
     "грабівка": 83.3,
     "зарічани": 46.2,
-    "житомир": 0.3,
+    "житомир": 0.1,
     "гуйва": 10.0,
     "болярка": 20.0,
     "холосне": 36.4,
@@ -84,7 +84,7 @@
   },
   "summary": {
     "off_percent": 4.9,
-    "off_streets": 990,
+    "off_streets": 988,
     "total_streets": 20239,
     "off_settlements": 82
   },
@@ -126,8 +126,8 @@
     },
     {
       "name": "Житомирський",
-      "off_percent": 1.9,
-      "off_streets": 53,
+      "off_percent": 1.8,
+      "off_streets": 51,
       "off_settlements": 4,
       "off_settlements_percent": 4.7
     },
@@ -147,12 +147,12 @@
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-18T11:27:37.503676+00:00",
+    "updated_at": "2026-12-18T11:45:35.522050+00:00",
     "summary": {
       "off_percent": 2.0,
-      "off_streets": 402,
+      "off_streets": 395,
       "total_streets": 20239,
-      "off_settlements": 63
+      "off_settlements": 61
     },
     "raions": [
       {
@@ -212,13 +212,6 @@
         "off_settlements_percent": 5.9
       },
       {
-        "name": "Попільнянський",
-        "off_percent": 0.7,
-        "off_streets": 10,
-        "off_settlements": 4,
-        "off_settlements_percent": 4.3
-      },
-      {
         "name": "Любарський",
         "off_percent": 0.6,
         "off_streets": 4,
@@ -231,6 +224,13 @@
         "off_streets": 4,
         "off_settlements": 1,
         "off_settlements_percent": 1.6
+      },
+      {
+        "name": "Попільнянський",
+        "off_percent": 0.2,
+        "off_streets": 3,
+        "off_settlements": 2,
+        "off_settlements_percent": 2.2
       },
       {
         "name": "Коростенський",
@@ -249,7 +249,6 @@
     ],
     "data": {
       "топори": 13.3,
-      "попільня": 6.7,
       "ставище": 11.1,
       "іванків": 28.6,
       "зороків": 100.0,
