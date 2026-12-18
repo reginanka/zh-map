@@ -1,6 +1,7 @@
 {
-  "updated_at": "2026-12-18T18:03:31.656507+00:00",
+  "updated_at": "2026-12-18T18:21:30.390266+00:00",
   "data": {
+    "привороття": 11.8,
     "житомир": 0.6,
     "болярка": 20.0,
     "холосне": 36.4,
@@ -52,9 +53,9 @@
   },
   "summary": {
     "off_percent": 3.1,
-    "off_streets": 623,
+    "off_streets": 625,
     "total_streets": 20239,
-    "off_settlements": 50
+    "off_settlements": 51
   },
   "raions": [
     {
@@ -72,6 +73,13 @@
       "off_settlements_percent": 15.0
     },
     {
+      "name": "Брусилівський",
+      "off_percent": 0.6,
+      "off_streets": 2,
+      "off_settlements": 1,
+      "off_settlements_percent": 3.3
+    },
+    {
       "name": "Житомирський",
       "off_percent": 0.2,
       "off_streets": 6,
@@ -87,7 +95,7 @@
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-18T18:03:31.656489+00:00",
+    "updated_at": "2026-12-18T18:21:30.390248+00:00",
     "summary": {
       "off_percent": 2.0,
       "off_streets": 400,
