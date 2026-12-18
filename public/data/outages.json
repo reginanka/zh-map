@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T15:57:58.691728+00:00",
+  "updated_at": "2026-12-18T16:15:47.868398+00:00",
   "data": {
     "болярка": 20.0,
     "холосне": 36.4,
@@ -79,50 +79,14 @@
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-18T15:57:58.691709+00:00",
+    "updated_at": "2026-12-18T16:15:47.868381+00:00",
     "summary": {
-      "off_percent": 0.3,
-      "off_streets": 55,
+      "off_percent": 0.0,
+      "off_streets": 0,
       "total_streets": 20239,
-      "off_settlements": 13
+      "off_settlements": 0
     },
-    "raions": [
-      {
-        "name": "Брусилівський",
-        "off_percent": 14.6,
-        "off_streets": 52,
-        "off_settlements": 11,
-        "off_settlements_percent": 36.7
-      },
-      {
-        "name": "Андрушівський",
-        "off_percent": 0.5,
-        "off_streets": 2,
-        "off_settlements": 1,
-        "off_settlements_percent": 2.8
-      },
-      {
-        "name": "Малинський",
-        "off_percent": 0.1,
-        "off_streets": 1,
-        "off_settlements": 1,
-        "off_settlements_percent": 1.0
-      }
-    ],
-    "data": {
-      "яроповичі": 18.2,
-      "лазарівка": 100.0,
-      "яструбенька": 33.3,
-      "брусилів": 13.4,
-      "ковганівка": 100.0,
-      "містечко": 100.0,
-      "костівці": 100.0,
-      "високе": 5.9,
-      "старицьке": 50.0,
-      "яструбна": 100.0,
-      "йосипівка": 14.3,
-      "ставище": 11.1,
-      "стара гута": 100.0
-    }
+    "raions": [],
+    "data": {}
   }
 }
