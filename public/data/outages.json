@@ -1,26 +1,31 @@
 {
-  "updated_at": "2026-12-18T03:39:32.538535+00:00",
+  "updated_at": "2026-12-18T03:57:29.360309+00:00",
   "data": {
+    "коростишів": 6.3,
+    "високий камінь": 100.0,
+    "козіївка": 100.0,
+    "бобрик": 25.0,
+    "городське": 100.0,
     "новогородецьке": 100.0,
     "царівка": 100.0
   },
   "summary": {
-    "off_percent": 0.0,
-    "off_streets": 7,
+    "off_percent": 0.2,
+    "off_streets": 45,
     "total_streets": 20239,
-    "off_settlements": 2
+    "off_settlements": 7
   },
   "raions": [
     {
       "name": "Коростишівський",
-      "off_percent": 1.2,
-      "off_streets": 7,
-      "off_settlements": 2,
-      "off_settlements_percent": 3.4
+      "off_percent": 7.7,
+      "off_streets": 45,
+      "off_settlements": 7,
+      "off_settlements_percent": 12.1
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-18T03:39:32.538517+00:00",
+    "updated_at": "2026-12-18T03:57:29.360289+00:00",
     "summary": {
       "off_percent": 0.0,
       "off_streets": 0,
