@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T12:21:29.741410+00:00",
+  "updated_at": "2026-12-19T12:39:27.687808+00:00",
   "data": {
     "андрушівка": 85.1,
     "зарубинці": 100.0,
@@ -35,15 +35,6 @@
     "старосілля": 100.0,
     "степок": 62.5,
     "борок": 100.0,
-    "іванопіль": 97.6,
-    "жеребки": 76.9,
-    "польова слобідка": 100.0,
-    "медведиха": 100.0,
-    "дібрівка": 60.0,
-    "мала волиця": 100.0,
-    "галіївка": 50.0,
-    "андріяшівка": 8.3,
-    "буряки": 100.0,
     "тетерівка": 7.4,
     "житомир": 1.2,
     "коростишів": 21.6,
@@ -56,10 +47,10 @@
     "мала хайча": 100.0
   },
   "summary": {
-    "off_percent": 3.3,
-    "off_streets": 673,
+    "off_percent": 2.9,
+    "off_streets": 588,
     "total_streets": 20239,
-    "off_settlements": 56
+    "off_settlements": 46
   },
   "raions": [
     {
@@ -68,13 +59,6 @@
       "off_streets": 481,
       "off_settlements": 36,
       "off_settlements_percent": 100.0
-    },
-    {
-      "name": "Чуднівський",
-      "off_percent": 10.2,
-      "off_streets": 72,
-      "off_settlements": 9,
-      "off_settlements_percent": 15.0
     },
     {
       "name": "Коростишівський",
@@ -91,13 +75,6 @@
       "off_settlements_percent": 3.8
     },
     {
-      "name": "Бердичівський",
-      "off_percent": 1.1,
-      "off_streets": 13,
-      "off_settlements": 3,
-      "off_settlements_percent": 4.8
-    },
-    {
       "name": "Житомирський",
       "off_percent": 0.7,
       "off_streets": 20,
@@ -106,7 +83,7 @@
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-19T12:21:29.741389+00:00",
+    "updated_at": "2026-12-19T12:39:27.687791+00:00",
     "summary": {
       "off_percent": 0.0,
       "off_streets": 4,
