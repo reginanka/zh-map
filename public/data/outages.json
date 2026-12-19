@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T09:21:27.202774+00:00",
+  "updated_at": "2026-12-19T09:39:26.450163+00:00",
   "data": {
     "андрушівка": 85.1,
     "зарубинці": 100.0,
@@ -46,8 +46,8 @@
     "буряки": 100.0,
     "привороття": 11.8,
     "тетерівка": 7.4,
-    "житомир": 11.1,
-    "коростишів": 22.1,
+    "житомир": 11.2,
+    "коростишів": 21.1,
     "красносілка": 100.0,
     "бондарі": 100.0,
     "малий кобилин": 12.5,
@@ -58,7 +58,7 @@
   },
   "summary": {
     "off_percent": 3.8,
-    "off_streets": 775,
+    "off_streets": 774,
     "total_streets": 20239,
     "off_settlements": 57
   },
@@ -79,15 +79,15 @@
     },
     {
       "name": "Коростишівський",
-      "off_percent": 7.2,
-      "off_streets": 42,
+      "off_percent": 6.9,
+      "off_streets": 40,
       "off_settlements": 1,
       "off_settlements_percent": 1.7
     },
     {
       "name": "Житомирський",
       "off_percent": 4.3,
-      "off_streets": 119,
+      "off_streets": 120,
       "off_settlements": 2,
       "off_settlements_percent": 2.4
     },
@@ -114,7 +114,7 @@
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-19T09:21:27.202755+00:00",
+    "updated_at": "2026-12-19T09:39:26.450145+00:00",
     "summary": {
       "off_percent": 0.0,
       "off_streets": 7,
