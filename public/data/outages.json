@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-19T12:57:30.713214+00:00",
+  "updated_at": "2026-12-19T13:15:28.206637+00:00",
   "data": {
     "тетерівка": 7.4,
-    "житомир": 1.2,
+    "житомир": 3.8,
     "коростишів": 21.6,
     "красносілка": 100.0,
     "бондарі": 100.0,
@@ -13,8 +13,8 @@
     "мала хайча": 100.0
   },
   "summary": {
-    "off_percent": 0.5,
-    "off_streets": 107,
+    "off_percent": 0.7,
+    "off_streets": 133,
     "total_streets": 20239,
     "off_settlements": 10
   },
@@ -35,14 +35,14 @@
     },
     {
       "name": "Житомирський",
-      "off_percent": 0.7,
-      "off_streets": 20,
+      "off_percent": 1.7,
+      "off_streets": 46,
       "off_settlements": 2,
       "off_settlements_percent": 2.4
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-19T12:57:30.713195+00:00",
+    "updated_at": "2026-12-19T13:15:28.206618+00:00",
     "summary": {
       "off_percent": 0.0,
       "off_streets": 4,
