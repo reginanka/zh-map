@@ -1,8 +1,7 @@
 {
-  "updated_at": "2026-12-19T05:09:31.145449+00:00",
+  "updated_at": "2026-12-19T05:27:28.492042+00:00",
   "data": {
     "привороття": 11.8,
-    "житомир": 0.6,
     "красносілка": 100.0,
     "бондарі": 100.0,
     "малий кобилин": 12.5,
@@ -12,10 +11,10 @@
     "мала хайча": 100.0
   },
   "summary": {
-    "off_percent": 0.3,
-    "off_streets": 54,
+    "off_percent": 0.2,
+    "off_streets": 48,
     "total_streets": 20239,
-    "off_settlements": 9
+    "off_settlements": 8
   },
   "raions": [
     {
@@ -31,17 +30,10 @@
       "off_streets": 2,
       "off_settlements": 1,
       "off_settlements_percent": 3.3
-    },
-    {
-      "name": "Житомирський",
-      "off_percent": 0.2,
-      "off_streets": 6,
-      "off_settlements": 1,
-      "off_settlements_percent": 1.2
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-19T05:09:31.145429+00:00",
+    "updated_at": "2026-12-19T05:27:28.492021+00:00",
     "summary": {
       "off_percent": 0.0,
       "off_streets": 0,
