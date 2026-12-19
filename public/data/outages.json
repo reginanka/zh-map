@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T10:51:28.535370+00:00",
+  "updated_at": "2026-12-19T11:09:30.701636+00:00",
   "data": {
     "степок": 27.8,
     "іванопіль": 97.6,
@@ -21,14 +21,13 @@
     "збраньки": 100.0,
     "велика хайча": 100.0,
     "папірня": 100.0,
-    "мала хайча": 100.0,
-    "любовичі": 38.5
+    "мала хайча": 100.0
   },
   "summary": {
     "off_percent": 1.5,
-    "off_streets": 303,
+    "off_streets": 298,
     "total_streets": 20239,
-    "off_settlements": 23
+    "off_settlements": 22
   },
   "raions": [
     {
@@ -72,17 +71,10 @@
       "off_streets": 2,
       "off_settlements": 1,
       "off_settlements_percent": 3.3
-    },
-    {
-      "name": "Малинський",
-      "off_percent": 0.4,
-      "off_streets": 5,
-      "off_settlements": 1,
-      "off_settlements_percent": 1.0
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-19T10:51:28.535350+00:00",
+    "updated_at": "2026-12-19T11:09:30.701596+00:00",
     "summary": {
       "off_percent": 0.0,
       "off_streets": 4,
