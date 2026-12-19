@@ -1,14 +1,40 @@
 {
-  "updated_at": "2026-12-19T16:15:25.658231+00:00",
-  "data": {},
-  "summary": {
-    "off_percent": 0.0,
-    "off_streets": 0,
-    "total_streets": 20239,
-    "off_settlements": 0
+  "updated_at": "2026-12-19T16:33:46.768200+00:00",
+  "data": {
+    "грабівка": 83.3,
+    "мамрин": 53.8,
+    "глибочок": 100.0,
+    "харитонівка": 100.0,
+    "трикопці": 100.0,
+    "кулішівка": 100.0,
+    "смолівка": 100.0,
+    "рудня": 60.0,
+    "розкидайлівка": 100.0
   },
+  "summary": {
+    "off_percent": 0.3,
+    "off_streets": 53,
+    "total_streets": 20239,
+    "off_settlements": 11
+  },
+  "raions": [
+    {
+      "name": "Коростишівський",
+      "off_percent": 8.2,
+      "off_streets": 48,
+      "off_settlements": 10,
+      "off_settlements_percent": 17.2
+    },
+    {
+      "name": "Житомирський",
+      "off_percent": 0.2,
+      "off_streets": 5,
+      "off_settlements": 1,
+      "off_settlements_percent": 1.2
+    }
+  ],
   "repairs": {
-    "updated_at": "2026-12-19T16:15:25.658221+00:00",
+    "updated_at": "2026-12-19T16:33:46.768182+00:00",
     "summary": {
       "off_percent": 0.0,
       "off_streets": 0,
