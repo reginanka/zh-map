@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T11:27:24.696370+00:00",
+  "updated_at": "2026-12-19T11:45:39.773837+00:00",
   "data": {
     "степок": 27.8,
     "іванопіль": 97.6,
@@ -11,7 +11,6 @@
     "галіївка": 50.0,
     "андріяшівка": 8.3,
     "буряки": 100.0,
-    "привороття": 11.8,
     "тетерівка": 7.4,
     "житомир": 12.8,
     "коростишів": 12.1,
@@ -25,9 +24,9 @@
   },
   "summary": {
     "off_percent": 1.4,
-    "off_streets": 291,
+    "off_streets": 289,
     "total_streets": 20239,
-    "off_settlements": 22
+    "off_settlements": 21
   },
   "raions": [
     {
@@ -64,17 +63,10 @@
       "off_streets": 13,
       "off_settlements": 3,
       "off_settlements_percent": 4.8
-    },
-    {
-      "name": "Брусилівський",
-      "off_percent": 0.6,
-      "off_streets": 2,
-      "off_settlements": 1,
-      "off_settlements_percent": 3.3
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-19T11:27:24.696350+00:00",
+    "updated_at": "2026-12-19T11:45:39.773817+00:00",
     "summary": {
       "off_percent": 0.0,
       "off_streets": 4,
