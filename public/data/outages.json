@@ -1,7 +1,6 @@
 {
-  "updated_at": "2026-12-19T14:09:29.289393+00:00",
+  "updated_at": "2026-12-19T14:27:32.229676+00:00",
   "data": {
-    "коростишів": 21.6,
     "красносілка": 100.0,
     "бондарі": 100.0,
     "малий кобилин": 12.5,
@@ -11,19 +10,12 @@
     "мала хайча": 100.0
   },
   "summary": {
-    "off_percent": 0.4,
-    "off_streets": 87,
+    "off_percent": 0.2,
+    "off_streets": 46,
     "total_streets": 20239,
-    "off_settlements": 8
+    "off_settlements": 7
   },
   "raions": [
-    {
-      "name": "Коростишівський",
-      "off_percent": 7.0,
-      "off_streets": 41,
-      "off_settlements": 1,
-      "off_settlements_percent": 1.7
-    },
     {
       "name": "Овруцький",
       "off_percent": 2.4,
@@ -33,12 +25,12 @@
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-19T14:09:29.289371+00:00",
+    "updated_at": "2026-12-19T14:27:32.229654+00:00",
     "summary": {
       "off_percent": 1.7,
-      "off_streets": 353,
+      "off_streets": 352,
       "total_streets": 20239,
-      "off_settlements": 33
+      "off_settlements": 32
     },
     "raions": [
       {
@@ -54,17 +46,9 @@
         "off_streets": 3,
         "off_settlements": 1,
         "off_settlements_percent": 1.7
-      },
-      {
-        "name": "Малинський",
-        "off_percent": 0.1,
-        "off_streets": 1,
-        "off_settlements": 1,
-        "off_settlements_percent": 1.0
       }
     ],
     "data": {
-      "стара гута": 100.0,
       "дриглів": 30.0,
       "гута-забілоцька": 100.0,
       "спірне": 100.0,
