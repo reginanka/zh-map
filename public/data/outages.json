@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T08:45:30.819128+00:00",
+  "updated_at": "2026-12-19T09:03:32.303729+00:00",
   "data": {
     "андрушівка": 85.1,
     "зарубинці": 100.0,
@@ -114,14 +114,21 @@
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-19T08:45:30.819111+00:00",
+    "updated_at": "2026-12-19T09:03:32.303713+00:00",
     "summary": {
       "off_percent": 0.0,
-      "off_streets": 4,
+      "off_streets": 7,
       "total_streets": 20239,
-      "off_settlements": 2
+      "off_settlements": 3
     },
     "raions": [
+      {
+        "name": "Пулинський",
+        "off_percent": 0.6,
+        "off_streets": 3,
+        "off_settlements": 1,
+        "off_settlements_percent": 1.6
+      },
       {
         "name": "Чуднівський",
         "off_percent": 0.4,
@@ -138,8 +145,9 @@
       }
     ],
     "data": {
+      "стара гута": 100.0,
       "дриглів": 30.0,
-      "стара гута": 100.0
+      "корчівка": 33.3
     }
   }
 }
