@@ -1,9 +1,8 @@
 {
-  "updated_at": "2026-12-20T11:27:32.228103+00:00",
+  "updated_at": "2026-12-20T11:45:26.492340+00:00",
   "data": {
-    "житомир": 2.4,
-    "світин": 5.9,
-    "вереси": 64.7,
+    "житомир": 1.8,
+    "вереси": 49.4,
     "болярка": 20.0,
     "лісівщина": 100.0,
     "холосне": 100.0,
@@ -58,10 +57,10 @@
     "калинівка": 100.0
   },
   "summary": {
-    "off_percent": 4.2,
-    "off_streets": 860,
+    "off_percent": 4.1,
+    "off_streets": 839,
     "total_streets": 20239,
-    "off_settlements": 60
+    "off_settlements": 58
   },
   "raions": [
     {
@@ -73,10 +72,10 @@
     },
     {
       "name": "Житомирський",
-      "off_percent": 2.9,
-      "off_streets": 82,
-      "off_settlements": 5,
-      "off_settlements_percent": 5.9
+      "off_percent": 2.2,
+      "off_streets": 61,
+      "off_settlements": 3,
+      "off_settlements_percent": 3.5
     },
     {
       "name": "Малинський",
@@ -94,7 +93,7 @@
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-20T11:27:32.228083+00:00",
+    "updated_at": "2026-12-20T11:45:26.492321+00:00",
     "summary": {
       "off_percent": 0.0,
       "off_streets": 4,
