@@ -1,8 +1,9 @@
 {
-  "updated_at": "2026-12-20T15:21:33.785473+00:00",
+  "updated_at": "2026-12-20T15:39:31.148604+00:00",
   "data": {
-    "житомир": 0.4,
+    "житомир": 2.2,
     "оліївка": 9.4,
+    "вереси": 49.4,
     "болярка": 20.0,
     "лісівщина": 100.0,
     "холосне": 100.0,
@@ -56,10 +57,10 @@
     "калинівка": 100.0
   },
   "summary": {
-    "off_percent": 3.9,
-    "off_streets": 787,
+    "off_percent": 4.2,
+    "off_streets": 848,
     "total_streets": 20239,
-    "off_settlements": 56
+    "off_settlements": 58
   },
   "raions": [
     {
@@ -71,10 +72,10 @@
     },
     {
       "name": "Житомирський",
-      "off_percent": 0.4,
-      "off_streets": 12,
-      "off_settlements": 2,
-      "off_settlements_percent": 2.4
+      "off_percent": 2.6,
+      "off_streets": 73,
+      "off_settlements": 4,
+      "off_settlements_percent": 4.7
     },
     {
       "name": "Овруцький",
@@ -85,7 +86,7 @@
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-20T15:21:33.785457+00:00",
+    "updated_at": "2026-12-20T15:39:31.148586+00:00",
     "summary": {
       "off_percent": 0.0,
       "off_streets": 0,
