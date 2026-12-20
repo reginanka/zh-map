@@ -1,6 +1,9 @@
 {
-  "updated_at": "2026-12-20T10:33:34.423349+00:00",
+  "updated_at": "2026-12-20T10:51:30.692514+00:00",
   "data": {
+    "житомир": 2.4,
+    "світин": 5.9,
+    "вереси": 64.7,
     "болярка": 20.0,
     "лісівщина": 100.0,
     "холосне": 100.0,
@@ -49,18 +52,14 @@
     "сингаї": 68.2,
     "нивки": 100.0,
     "субине": 100.0,
-    "миролюбівка": 62.5,
-    "квітневе": 91.7,
-    "єрчики": 100.0,
-    "велика чернявка": 100.0,
-    "чернявка": 28.6,
+    "малин": 1.0,
     "гута-ксаверівська": 100.0,
     "рудня-кам'янка": 100.0,
     "калинівка": 100.0
   },
   "summary": {
-    "off_percent": 4.1,
-    "off_streets": 831,
+    "off_percent": 4.2,
+    "off_streets": 860,
     "total_streets": 20239,
     "off_settlements": 60
   },
@@ -73,11 +72,18 @@
       "off_settlements_percent": 35.9
     },
     {
-      "name": "Попільнянський",
-      "off_percent": 3.9,
-      "off_streets": 56,
-      "off_settlements": 6,
-      "off_settlements_percent": 6.5
+      "name": "Житомирський",
+      "off_percent": 2.9,
+      "off_streets": 82,
+      "off_settlements": 5,
+      "off_settlements_percent": 5.9
+    },
+    {
+      "name": "Малинський",
+      "off_percent": 0.3,
+      "off_streets": 3,
+      "off_settlements": 1,
+      "off_settlements_percent": 1.0
     },
     {
       "name": "Овруцький",
@@ -88,7 +94,7 @@
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-20T10:33:34.423333+00:00",
+    "updated_at": "2026-12-20T10:51:30.692497+00:00",
     "summary": {
       "off_percent": 0.0,
       "off_streets": 4,
