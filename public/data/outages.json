@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T12:57:31.600723+00:00",
+  "updated_at": "2026-12-20T13:15:32.747638+00:00",
   "data": {
     "житомир": 1.8,
     "вереси": 49.4,
@@ -53,16 +53,15 @@
     "сингаї": 100.0,
     "нивки": 100.0,
     "субине": 100.0,
-    "малин": 1.0,
     "гута-ксаверівська": 100.0,
     "рудня-кам'янка": 100.0,
     "калинівка": 100.0
   },
   "summary": {
     "off_percent": 4.4,
-    "off_streets": 885,
+    "off_streets": 882,
     "total_streets": 20239,
-    "off_settlements": 60
+    "off_settlements": 59
   },
   "raions": [
     {
@@ -80,13 +79,6 @@
       "off_settlements_percent": 3.5
     },
     {
-      "name": "Малинський",
-      "off_percent": 0.3,
-      "off_streets": 3,
-      "off_settlements": 1,
-      "off_settlements_percent": 1.0
-    },
-    {
       "name": "Овруцький",
       "off_percent": 0.2,
       "off_streets": 4,
@@ -95,7 +87,7 @@
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-20T12:57:31.600709+00:00",
+    "updated_at": "2026-12-20T13:15:32.747621+00:00",
     "summary": {
       "off_percent": 0.0,
       "off_streets": 4,
