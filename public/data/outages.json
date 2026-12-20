@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T05:45:25.246030+00:00",
+  "updated_at": "2026-12-20T06:03:26.817221+00:00",
   "data": {},
   "summary": {
     "off_percent": 0.0,
@@ -8,14 +8,32 @@
     "off_settlements": 0
   },
   "repairs": {
-    "updated_at": "2026-12-20T05:45:25.246007+00:00",
+    "updated_at": "2026-12-20T06:03:26.817204+00:00",
     "summary": {
       "off_percent": 0.0,
-      "off_streets": 0,
+      "off_streets": 4,
       "total_streets": 20239,
-      "off_settlements": 0
+      "off_settlements": 2
     },
-    "raions": [],
-    "data": {}
+    "raions": [
+      {
+        "name": "Чуднівський",
+        "off_percent": 0.4,
+        "off_streets": 3,
+        "off_settlements": 1,
+        "off_settlements_percent": 1.7
+      },
+      {
+        "name": "Малинський",
+        "off_percent": 0.1,
+        "off_streets": 1,
+        "off_settlements": 1,
+        "off_settlements_percent": 1.0
+      }
+    ],
+    "data": {
+      "дриглів": 30.0,
+      "стара гута": 100.0
+    }
   }
 }
