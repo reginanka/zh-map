@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T11:45:31.233749+00:00",
+  "updated_at": "2026-12-21T12:03:37.358788+00:00",
   "data": {
     "калинівка": 100.0,
     "левків": 100.0,
@@ -49,12 +49,12 @@
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-21T11:45:31.233730+00:00",
+    "updated_at": "2026-12-21T12:03:37.358773+00:00",
     "summary": {
       "off_percent": 1.1,
-      "off_streets": 226,
+      "off_streets": 214,
       "total_streets": 20239,
-      "off_settlements": 29
+      "off_settlements": 25
     },
     "raions": [
       {
@@ -86,20 +86,6 @@
         "off_settlements_percent": 3.3
       },
       {
-        "name": "Андрушівський",
-        "off_percent": 1.6,
-        "off_streets": 7,
-        "off_settlements": 2,
-        "off_settlements_percent": 5.6
-      },
-      {
-        "name": "Пулинський",
-        "off_percent": 1.5,
-        "off_streets": 8,
-        "off_settlements": 2,
-        "off_settlements_percent": 3.2
-      },
-      {
         "name": "Звягельський",
         "off_percent": 1.2,
         "off_streets": 30,
@@ -112,6 +98,13 @@
         "off_streets": 4,
         "off_settlements": 1,
         "off_settlements_percent": 3.3
+      },
+      {
+        "name": "Пулинський",
+        "off_percent": 1.0,
+        "off_streets": 5,
+        "off_settlements": 1,
+        "off_settlements_percent": 1.6
       },
       {
         "name": "Овруцький",
@@ -128,18 +121,18 @@
         "off_settlements_percent": 3.3
       },
       {
-        "name": "Романівський",
-        "off_percent": 0.7,
-        "off_streets": 4,
-        "off_settlements": 2,
-        "off_settlements_percent": 3.3
-      },
-      {
         "name": "Попільнянський",
         "off_percent": 0.4,
         "off_streets": 6,
         "off_settlements": 2,
         "off_settlements_percent": 2.2
+      },
+      {
+        "name": "Романівський",
+        "off_percent": 0.4,
+        "off_streets": 2,
+        "off_settlements": 1,
+        "off_settlements_percent": 1.7
       }
     ],
     "data": {
@@ -153,8 +146,6 @@
       "попільня": 5.8,
       "радомишль": 15.8,
       "спірне": 100.0,
-      "врублівка": 10.5,
-      "старочуднівська гута": 16.7,
       "суховоля": 100.0,
       "калинівка": 100.0,
       "партизанське": 100.0,
@@ -162,10 +153,9 @@
       "радчиці": 57.1,
       "дриглів": 40.0,
       "дубище": 5.9,
-      "червоне": 7.0,
-      "ярешки": 40.0,
       "олевськ": 8.7,
       "соснівка": 20.0,
+      "старочуднівська гута": 16.7,
       "зелена діброва": 55.6
     }
   }
