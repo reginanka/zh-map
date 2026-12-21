@@ -1,23 +1,15 @@
 {
-  "updated_at": "2026-12-21T13:51:36.831958+00:00",
+  "updated_at": "2026-12-21T14:09:29.960175+00:00",
   "data": {
-    "грабівка": 83.3,
     "житомир": 2.8,
-    "коростишів": 9.5,
-    "мамрин": 53.8,
-    "глибочок": 100.0,
+    "коростишів": 7.4,
+    "мамрин": 7.7,
     "шахворостівка": 100.0,
-    "харитонівка": 100.0,
     "машина": 100.0,
     "горіхове": 100.0,
     "осикове": 100.0,
     "осиковий копець": 100.0,
-    "трикопці": 100.0,
-    "кулішівка": 100.0,
     "видумка": 100.0,
-    "смолівка": 100.0,
-    "рудня": 60.0,
-    "розкидайлівка": 100.0,
     "продубіївка": 33.3,
     "булдичів": 87.5,
     "миропіль": 44.1,
@@ -40,25 +32,25 @@
     "малин": 1.0
   },
   "summary": {
-    "off_percent": 1.5,
-    "off_streets": 296,
+    "off_percent": 1.2,
+    "off_streets": 245,
     "total_streets": 20239,
-    "off_settlements": 39
+    "off_settlements": 30
   },
   "raions": [
-    {
-      "name": "Коростишівський",
-      "off_percent": 14.4,
-      "off_streets": 84,
-      "off_settlements": 17,
-      "off_settlements_percent": 29.3
-    },
     {
       "name": "Романівський",
       "off_percent": 12.5,
       "off_streets": 70,
       "off_settlements": 8,
       "off_settlements_percent": 13.3
+    },
+    {
+      "name": "Коростишівський",
+      "off_percent": 6.5,
+      "off_streets": 38,
+      "off_settlements": 9,
+      "off_settlements_percent": 15.5
     },
     {
       "name": "Коростенський",
@@ -69,10 +61,10 @@
     },
     {
       "name": "Житомирський",
-      "off_percent": 1.2,
-      "off_streets": 33,
-      "off_settlements": 2,
-      "off_settlements_percent": 2.4
+      "off_percent": 1.0,
+      "off_streets": 28,
+      "off_settlements": 1,
+      "off_settlements_percent": 1.2
     },
     {
       "name": "Малинський",
@@ -83,12 +75,12 @@
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-21T13:51:36.831938+00:00",
+    "updated_at": "2026-12-21T14:09:29.960156+00:00",
     "summary": {
       "off_percent": 0.8,
-      "off_streets": 171,
+      "off_streets": 164,
       "total_streets": 20239,
-      "off_settlements": 18
+      "off_settlements": 17
     },
     "raions": [
       {
@@ -100,8 +92,8 @@
       },
       {
         "name": "Радомишльський",
-        "off_percent": 4.4,
-        "off_streets": 32,
+        "off_percent": 4.1,
+        "off_streets": 30,
         "off_settlements": 2,
         "off_settlements_percent": 2.5
       },
@@ -134,13 +126,6 @@
         "off_settlements_percent": 3.3
       },
       {
-        "name": "Пулинський",
-        "off_percent": 1.0,
-        "off_streets": 5,
-        "off_settlements": 1,
-        "off_settlements_percent": 1.6
-      },
-      {
         "name": "Чуднівський",
         "off_percent": 0.7,
         "off_streets": 5,
@@ -161,16 +146,15 @@
       "вишпіль": 100.0,
       "житомир": 3.4,
       "оліївка": 7.1,
-      "радомишль": 15.8,
-      "спірне": 100.0,
       "суховоля": 100.0,
       "калинівка": 100.0,
       "партизанське": 100.0,
+      "спірне": 100.0,
+      "радомишль": 14.7,
       "дриглів": 40.0,
       "дубище": 5.9,
-      "соснівка": 20.0,
       "олевськ": 8.7,
-      "зелена діброва": 55.6,
+      "соснівка": 20.0,
       "старочуднівська гута": 16.7
     }
   }
