@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-12-21T12:39:53.714725+00:00",
+  "updated_at": "2026-12-21T12:57:34.664382+00:00",
   "data": {
-    "калинівка": 100.0,
-    "левків": 100.0,
-    "житомир": 7.2,
+    "грабівка": 83.3,
+    "житомир": 6.9,
     "оліївка": 10.6,
-    "глибочиця": 82.4,
-    "нова вигода": 100.0,
-    "березина": 100.0,
-    "гадзинка": 93.8,
-    "бистрі": 100.0,
-    "клітчин": 85.7,
-    "коростишів": 7.4,
-    "мамрин": 7.7,
+    "коростишів": 9.5,
+    "мамрин": 53.8,
+    "глибочок": 100.0,
     "шахворостівка": 100.0,
+    "харитонівка": 100.0,
     "машина": 100.0,
     "горіхове": 100.0,
     "осикове": 100.0,
     "осиковий копець": 100.0,
+    "трикопці": 100.0,
+    "кулішівка": 100.0,
     "видумка": 100.0,
+    "смолівка": 100.0,
+    "рудня": 60.0,
+    "розкидайлівка": 100.0,
     "продубіївка": 33.3,
     "булдичів": 87.5,
     "миропіль": 44.1,
@@ -41,12 +41,19 @@
     "малин": 1.0
   },
   "summary": {
-    "off_percent": 2.4,
-    "off_streets": 477,
+    "off_percent": 1.7,
+    "off_streets": 348,
     "total_streets": 20239,
-    "off_settlements": 42
+    "off_settlements": 41
   },
   "raions": [
+    {
+      "name": "Коростишівський",
+      "off_percent": 14.4,
+      "off_streets": 84,
+      "off_settlements": 17,
+      "off_settlements_percent": 29.3
+    },
     {
       "name": "Романівський",
       "off_percent": 12.5,
@@ -55,25 +62,18 @@
       "off_settlements_percent": 13.3
     },
     {
-      "name": "Житомирський",
-      "off_percent": 9.3,
-      "off_streets": 260,
-      "off_settlements": 13,
-      "off_settlements_percent": 15.3
-    },
-    {
-      "name": "Коростишівський",
-      "off_percent": 6.5,
-      "off_streets": 38,
-      "off_settlements": 9,
-      "off_settlements_percent": 15.5
-    },
-    {
       "name": "Коростенський",
       "off_percent": 6.3,
       "off_streets": 106,
       "off_settlements": 11,
       "off_settlements_percent": 7.7
+    },
+    {
+      "name": "Житомирський",
+      "off_percent": 3.1,
+      "off_streets": 85,
+      "off_settlements": 4,
+      "off_settlements_percent": 4.7
     },
     {
       "name": "Малинський",
@@ -84,12 +84,12 @@
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-21T12:39:53.714680+00:00",
+    "updated_at": "2026-12-21T12:57:34.664364+00:00",
     "summary": {
       "off_percent": 0.9,
-      "off_streets": 192,
+      "off_streets": 173,
       "total_streets": 20239,
-      "off_settlements": 21
+      "off_settlements": 19
     },
     "raions": [
       {
@@ -107,18 +107,18 @@
         "off_settlements_percent": 2.5
       },
       {
-        "name": "Житомирський",
-        "off_percent": 2.1,
-        "off_streets": 59,
-        "off_settlements": 4,
-        "off_settlements_percent": 4.7
-      },
-      {
         "name": "Олевський",
         "off_percent": 2.1,
         "off_streets": 19,
         "off_settlements": 2,
         "off_settlements_percent": 3.3
+      },
+      {
+        "name": "Житомирський",
+        "off_percent": 1.4,
+        "off_streets": 40,
+        "off_settlements": 2,
+        "off_settlements_percent": 2.4
       },
       {
         "name": "Звягельський",
@@ -162,7 +162,6 @@
       "вишпіль": 100.0,
       "дівочки": 20.0,
       "житомир": 3.4,
-      "гуйва": 75.0,
       "оліївка": 7.1,
       "радомишль": 15.8,
       "спірне": 100.0,
