@@ -1,10 +1,9 @@
 {
-  "updated_at": "2026-12-21T11:09:31.751923+00:00",
+  "updated_at": "2026-12-21T11:27:32.170397+00:00",
   "data": {
-    "любимівка": 9.1,
     "калинівка": 100.0,
     "левків": 100.0,
-    "житомир": 3.1,
+    "житомир": 3.7,
     "глибочиця": 82.4,
     "нова вигода": 100.0,
     "березина": 100.0,
@@ -22,15 +21,15 @@
   },
   "summary": {
     "off_percent": 1.4,
-    "off_streets": 279,
+    "off_streets": 284,
     "total_streets": 20239,
-    "off_settlements": 21
+    "off_settlements": 20
   },
   "raions": [
     {
       "name": "Житомирський",
-      "off_percent": 7.5,
-      "off_streets": 208,
+      "off_percent": 7.7,
+      "off_streets": 214,
       "off_settlements": 11,
       "off_settlements_percent": 12.9
     },
@@ -54,17 +53,10 @@
       "off_streets": 3,
       "off_settlements": 1,
       "off_settlements_percent": 1.0
-    },
-    {
-      "name": "Андрушівський",
-      "off_percent": 0.2,
-      "off_streets": 1,
-      "off_settlements": 1,
-      "off_settlements_percent": 2.8
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-21T11:09:31.751901+00:00",
+    "updated_at": "2026-12-21T11:27:32.170375+00:00",
     "summary": {
       "off_percent": 1.1,
       "off_streets": 226,
