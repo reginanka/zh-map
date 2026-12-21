@@ -1,11 +1,12 @@
 {
-  "updated_at": "2026-12-21T08:27:49.179981+00:00",
+  "updated_at": "2026-12-21T08:45:47.366084+00:00",
   "data": {
+    "любимівка": 9.1,
     "калинівка": 100.0,
     "левків": 100.0,
-    "житомир": 4.0,
-    "вереси": 17.6,
-    "глибочиця": 90.6,
+    "житомир": 4.9,
+    "вереси": 51.8,
+    "глибочиця": 83.5,
     "нова вигода": 100.0,
     "березина": 100.0,
     "гадзинка": 93.8,
@@ -25,13 +26,15 @@
     "видумка": 100.0,
     "городське": 100.0,
     "новогородецьке": 33.3,
-    "продубіївка": 33.3
+    "продубіївка": 33.3,
+    "старочуднівська гута": 25.0,
+    "малин": 1.0
   },
   "summary": {
-    "off_percent": 2.0,
-    "off_streets": 397,
+    "off_percent": 2.2,
+    "off_streets": 436,
     "total_streets": 20239,
-    "off_settlements": 26
+    "off_settlements": 29
   },
   "raions": [
     {
@@ -43,14 +46,35 @@
     },
     {
       "name": "Житомирський",
-      "off_percent": 8.5,
-      "off_streets": 237,
+      "off_percent": 9.7,
+      "off_streets": 269,
       "off_settlements": 11,
       "off_settlements_percent": 12.9
+    },
+    {
+      "name": "Романівський",
+      "off_percent": 0.5,
+      "off_streets": 3,
+      "off_settlements": 1,
+      "off_settlements_percent": 1.7
+    },
+    {
+      "name": "Малинський",
+      "off_percent": 0.3,
+      "off_streets": 3,
+      "off_settlements": 1,
+      "off_settlements_percent": 1.0
+    },
+    {
+      "name": "Андрушівський",
+      "off_percent": 0.2,
+      "off_streets": 1,
+      "off_settlements": 1,
+      "off_settlements_percent": 2.8
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-21T08:27:49.179955+00:00",
+    "updated_at": "2026-12-21T08:45:47.366063+00:00",
     "summary": {
       "off_percent": 1.9,
       "off_streets": 390,
