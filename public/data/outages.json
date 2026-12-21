@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T06:21:34.396309+00:00",
+  "updated_at": "2026-12-21T06:39:29.361377+00:00",
   "data": {},
   "summary": {
     "off_percent": 0.0,
@@ -8,12 +8,12 @@
     "off_settlements": 0
   },
   "repairs": {
-    "updated_at": "2026-12-21T06:21:34.396286+00:00",
+    "updated_at": "2026-12-21T06:39:29.361356+00:00",
     "summary": {
-      "off_percent": 2.0,
-      "off_streets": 406,
+      "off_percent": 2.1,
+      "off_streets": 425,
       "total_streets": 20239,
-      "off_settlements": 55
+      "off_settlements": 57
     },
     "raions": [
       {
@@ -43,6 +43,13 @@
         "off_streets": 78,
         "off_settlements": 14,
         "off_settlements_percent": 6.3
+      },
+      {
+        "name": "Олевський",
+        "off_percent": 2.1,
+        "off_streets": 19,
+        "off_settlements": 2,
+        "off_settlements_percent": 3.3
       },
       {
         "name": "Овруцький",
@@ -125,7 +132,9 @@
       "дриглів": 40.0,
       "мотовилівка": 6.7,
       "нова чортория": 5.6,
-      "червоне": 7.0
+      "червоне": 7.0,
+      "соснівка": 20.0,
+      "олевськ": 8.7
     }
   }
 }
