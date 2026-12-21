@@ -1,7 +1,9 @@
 {
-  "updated_at": "2026-12-21T15:03:33.376919+00:00",
+  "updated_at": "2026-12-21T15:16:03.605095+00:00",
   "data": {
     "грабівка": 83.3,
+    "світин": 5.9,
+    "вереси": 10.6,
     "мамрин": 53.8,
     "глибочок": 100.0,
     "харитонівка": 100.0,
@@ -22,10 +24,10 @@
     "химрич": 16.7
   },
   "summary": {
-    "off_percent": 0.6,
-    "off_streets": 130,
+    "off_percent": 0.7,
+    "off_streets": 141,
     "total_streets": 20239,
-    "off_settlements": 21
+    "off_settlements": 24
   },
   "raions": [
     {
@@ -44,21 +46,28 @@
     },
     {
       "name": "Житомирський",
-      "off_percent": 0.2,
-      "off_streets": 5,
-      "off_settlements": 1,
-      "off_settlements_percent": 1.2
+      "off_percent": 0.6,
+      "off_streets": 16,
+      "off_settlements": 4,
+      "off_settlements_percent": 4.7
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-21T15:03:33.376902+00:00",
+    "updated_at": "2026-12-21T15:16:03.605002+00:00",
     "summary": {
-      "off_percent": 0.1,
-      "off_streets": 30,
+      "off_percent": 0.3,
+      "off_streets": 64,
       "total_streets": 20239,
-      "off_settlements": 2
+      "off_settlements": 6
     },
     "raions": [
+      {
+        "name": "Черняхівський",
+        "off_percent": 4.5,
+        "off_streets": 34,
+        "off_settlements": 4,
+        "off_settlements_percent": 7.0
+      },
       {
         "name": "Радомишльський",
         "off_percent": 4.1,
@@ -68,6 +77,9 @@
       }
     ],
     "data": {
+      "іванків": 28.6,
+      "зороків": 100.0,
+      "вишпіль": 100.0,
       "радомишль": 14.7,
       "спірне": 100.0
     }
