@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T10:51:38.155845+00:00",
+  "updated_at": "2026-12-21T11:09:31.751923+00:00",
   "data": {
     "любимівка": 9.1,
     "калинівка": 100.0,
@@ -64,12 +64,12 @@
     }
   ],
   "repairs": {
-    "updated_at": "2026-12-21T10:51:38.155824+00:00",
+    "updated_at": "2026-12-21T11:09:31.751901+00:00",
     "summary": {
-      "off_percent": 1.2,
-      "off_streets": 238,
+      "off_percent": 1.1,
+      "off_streets": 226,
       "total_streets": 20239,
-      "off_settlements": 30
+      "off_settlements": 29
     },
     "raions": [
       {
@@ -101,13 +101,6 @@
         "off_settlements_percent": 3.3
       },
       {
-        "name": "Звягельський",
-        "off_percent": 1.8,
-        "off_streets": 45,
-        "off_settlements": 5,
-        "off_settlements_percent": 2.3
-      },
-      {
         "name": "Андрушівський",
         "off_percent": 1.6,
         "off_streets": 7,
@@ -115,18 +108,25 @@
         "off_settlements_percent": 5.6
       },
       {
+        "name": "Пулинський",
+        "off_percent": 1.5,
+        "off_streets": 8,
+        "off_settlements": 2,
+        "off_settlements_percent": 3.2
+      },
+      {
+        "name": "Звягельський",
+        "off_percent": 1.2,
+        "off_streets": 30,
+        "off_settlements": 3,
+        "off_settlements_percent": 1.4
+      },
+      {
         "name": "Брусилівський",
         "off_percent": 1.1,
         "off_streets": 4,
         "off_settlements": 1,
         "off_settlements_percent": 3.3
-      },
-      {
-        "name": "Пулинський",
-        "off_percent": 1.0,
-        "off_streets": 5,
-        "off_settlements": 1,
-        "off_settlements_percent": 1.6
       },
       {
         "name": "Овруцький",
@@ -173,8 +173,6 @@
       "суховоля": 100.0,
       "калинівка": 100.0,
       "партизанське": 100.0,
-      "михіївка": 25.0,
-      "звягель": 3.1,
       "овруч": 2.0,
       "радчиці": 57.1,
       "дриглів": 40.0,
